@@ -1,18 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T08:14:28.705359",
-    "total_count": 18496,
+    "last_updated": "2026-11-30T09:22:06.167833",
+    "total_count": 18569,
     "ai_summary": "§ SYSTEM_ERROR: AI_LINK_UNAVAILABLE (Key Missing)"
   },
   "items": [
-    {
-      "title": "翻开 2027， 值得入手的新年日历推荐",
-      "link": "https://sspai.com/post/119264",
-      "source": "少数派",
-      "time": "Wed, 25 Nov 2026 17:48:34 +0800",
-      "content": "按照中国的农历纪年法，2027年是羊年，《说文解字》说「羊，祥也」。《诗经・小雅・无羊》云「尔羊来思，其角濈濈」，写羊群缓缓归野，安然相聚，恰合丁未岁的平和气象。一只吉羊，一册日历，便是收纳这一年日常 ...查看全文",
-      "comments": []
-    },
     {
       "title": "华纳竟然开始管制“性转马尔福”了",
       "link": "https://www.yystv.cn/p/14676",
@@ -38,30 +30,6 @@
       "comments": []
     },
     {
-      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "link": "https://sspai.com/post/119563",
-      "source": "少数派",
-      "time": "Thu, 26 Nov 2026 15:00:00 +0800",
-      "content": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。查看全文",
-      "comments": []
-    },
-    {
-      "title": "我用AI做了一张两千年的中国历史地图",
-      "link": "https://sspai.com/post/117510",
-      "source": "少数派",
-      "time": "Thu, 26 Nov 2026 11:13:53 +0800",
-      "content": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。查看全文",
-      "comments": []
-    },
-    {
-      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-      "link": "https://sspai.com/post/119560",
-      "source": "少数派",
-      "time": "Thu, 26 Nov 2026 08:08:07 +0800",
-      "content": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文",
-      "comments": []
-    },
-    {
       "title": "“大葱哥”泄出GTA6完整文件包，结果成了PC版破解竞速大赛",
       "link": "https://www.yystv.cn/p/14674",
       "source": "Gaming | 游研社",
@@ -83,6 +51,38 @@
       "source": "Gaming | 游研社",
       "time": "Thu, 26 Nov 2026 00:00:00 +0800",
       "content": "去年《空洞骑士：丝之歌》发售时，在简中区曾闹出过一场不小的风波。明明英文原版文本走的是简洁平实的路子，但丝之歌最初的简中译本，却硬给主角大黄蜂塞了一嘴莫名其妙的文言腔，这也成为了上线初期丝之歌“环中国好评”（简中好评率一度跌到52%）的原因之一。本地化圈子里有句共识，叫“好的本地化必须是隐形的”——而这场风波，恰恰源于译者过度追求“雅”的炫技。无独有偶，无论是“外翻中”还是“中翻外”，这些年大家见过的本地化翻车案例并不少。而且，在更多的案例里，不少游戏团队踩的坑，甚至还没轮到拼文采的地步：有时候要么就是同一个名词前后翻译不一致，要么是字数太长直接撑破UI边框，要么是各种字体颜色的标签不统一……说起来挺割裂的：如今国内游戏圈的研发管线，早就成长到了高度工业化的地步，但直接决定非母语玩家第一观感的本地化，在许多团队里依然是在靠“手工作坊”维系。即便是行业头部的大型公司，过去也同样深受其扰。近期天美王者团队联合腾讯混元翻译团队，开源了一套面向游戏行业的本地化整体解决方案，包含腾讯混元最新发布的Hy MT3翻译模型，以及天美王者自研的自动化翻译及LQA（本地化质量保证） 工具链。Github搜索TiMiHOKGameTranslator、Hy MT3即可查看这两个开源项目这套方案之所以能诞生，恰恰是因为《王者荣耀》海外版（HOK）和《传说对决》（AOV），也曾实打实地在本地化的苦海里挣扎过。一、告别“古法本地化”这套方案是干什么的？如果只看公布信息里的一长串技术词汇，你可能会被弄得有点懵。但只要放进实际的游戏开发场景里，逻辑其实很好理解。即便是一款体量不小的全球发行产品，在本地化的几乎每一个环节上都可能掉链子。除了文本本身的“信达雅”，还常因为工程疏漏冒出各种基础事故，字体问题、文本丢失、剧情对话里夹杂着一串乱码标签，都很常见。还是丝之歌，部分通用本地化插件导致的“用日文字体显示中文”问题，很多其它独游中也十分常见长期以来，本地化质量往往高度依赖外部供应商的专业度与责任心——而在版本高频迭代的长线运营游戏中，后者往往比前者更难保证。这背后的根源，在于传统流程中，研发与翻译的协作方式实在太原始了。在常规流程里，策划需要在配表里写好中文文本后，研发导出一份离线表格发给外部译员；译员在看不到游戏画面的情况下盲翻，交稿后研发再手工合入工程并打出多语种游戏包，随后交由 LQA人员逐个语种、逐个界面打开游戏，用截图或录屏的方式人工肉眼排查超框、漏译和错译，再把问题单回传给译员修改。只要改了一处，整套“翻译—合入—出包—测试”的循环就得重走一遍，往往需要往复两三轮才能勉强达到外发标准。在与天美王者团队的研发同学交流时，对方表达了几乎一致的感受。在他看来，传统游戏本地化之所以效率低下，本质上是一个结构性的断层问题：研发团队不了解翻译团队是如何生产的，翻译团队也不知道游戏引擎与版本库是怎么运作的。研发和翻译缺乏有效沟通会大大影响最终译本质量例如上图，《上古卷轴OL》早年间存在大量不知所云的简中翻译那么，有没有一套方案能够打破这种前AI时代的协作困境？天美王者团队给出的答案，是一套在内部打磨了五六年、并在HOK与AOV上稳定运行了两三年的自动化翻译及 LQA 工具链。这套方案的底层思路，简单来说就是：既然问题出在研发与翻译脱节，那就用工程手段把上下游彻底焊死在同一条流水线上。首先是在最容易出事故的 UI 显示环节做“前置排雷”。传统LQA必须等人眼看到文本溢出屏幕才去提单修改，而天美王者团队直接把工具链的插件嵌进了 Unity 和 UE 引擎之中。只需采集一次中文基线，系统就能一键抓取整个界面的UI树、文本位置、字号与文本框高度，并将这些约束条件前置同步给翻译环节。而在日常的文本流转中，人不再需要充当“文件搬运工”。后台流水线在静默状态下自动拉取 SVN配置表，把提取出的文本连同前置的术语规则与界面限制，一并交给这次联合开源的另一半主角——Hy MT3翻译模型进行高并发预翻译。等到初稿生成后，编辑器可以直接按任意目标语种重新渲染界面，无需测试人员为每个语种重复跑一遍游戏截图，而是由平台的图像识别与算法自动扫描出超框、漏译乃至文字重叠的问题，并自动向缺陷管理系统提单，触发AI重译或缩写以适配边框。而在日常的文本流转中，这套工具链几乎接管了所有繁琐的“体力活”。翻译完成后，系统不再需要人工导出Excel满世界发邮件，而是通过API直接对接外部专业本地化审核平台，自动创建任务并上传初稿。在审核阶段，工具链会持续轮询平台进度，一审通过后自动合并数据并流转至当地二审；等到全部人工审核结束，系统自动将多语种文本导回XML或Excel格式，直接拷贝回工作目录准备提交。整个过程中，研发人员几乎实现了“零介入”，只需拉取最新代码即可打包。为了让这套自动化管线真正融入团队的",
+      "comments": []
+    },
+    {
+      "title": "我在这里干什么呢，我不属于这：读书节目《虚拟偶像爱朵露》Vol.1",
+      "link": "https://www.gcores.com/radios/222592",
+      "source": "Gaming | 机核网",
+      "time": "Sun, 29 Nov 2026 23:00:00 +0800",
+      "content": "本期时间轴制作：猪猪米 我们开始读威廉·吉布森的赛博朋克科幻作品《虚拟偶像爱朵露》，这是“桥三部曲”的第二部。在这部作品中，吉布森描绘了一种有趣的处于技术奇点前的人类社会状态，在这里，著名摇滚明星会爱上网络中诞生的智能，高科技低生活的混乱日常，会呈现出不同的质感。为了理解这一本成书于1996年的作品，我们可能还需要理解威廉·吉布森的文本风格和他的表达特点，在导读之后，我们会开启这个扑朔迷离的故事，开始我们稀里糊涂的第一期。",
+      "comments": []
+    },
+    {
+      "title": "Vol.272.今年最好恐怖新番霸权的10月番",
+      "link": "https://www.gcores.com/radios/222905",
+      "source": "Gaming | 机核网",
+      "time": "Sun, 29 Nov 2026 22:38:43 +0800",
+      "content": "10月新番千千万，唯有韭姐成霸权每周四都戏里戏外带给人背脊发凉的魄力大概很难再找到这样的新番了",
+      "comments": []
+    },
+    {
+      "title": "玩游戏最爽的，是在游戏里当日子人？【视频播客音频版】",
+      "link": "https://www.gcores.com/radios/222892",
+      "source": "Gaming | 机核网",
+      "time": "Sun, 29 Nov 2026 17:48:23 +0800",
+      "content": "欢迎回到“核电波”！今天来聊聊为什么我们喜欢在游戏里过日子？本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【核电波】 本期主播：Nadya / 西蒙 / Ryoma",
+      "comments": []
+    },
+    {
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "link": "https://sspai.com/post/119133",
+      "source": "少数派",
+      "time": "Sun, 29 Nov 2026 15:54:33 +0800",
+      "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
       "comments": []
     },
     {
@@ -158,6 +158,94 @@
       "comments": []
     },
     {
+      "title": "提灯上班，录音笔VOL.836",
+      "link": "https://www.gcores.com/radios/222913",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 17:00:00 +0800",
+      "content": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+      "comments": []
+    },
+    {
+      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+      "link": "https://sspai.com/post/119669",
+      "source": "少数派",
+      "time": "Mon, 30 Nov 2026 14:57:52 +0800",
+      "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+      "comments": []
+    },
+    {
+      "title": "《一起搬家吧！Carry On Together》现已上线 Steam，最多四人合伙接单",
+      "link": "https://www.gcores.com/articles/222908",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 13:57:05 +0800",
+      "content": "由 Butiq Games 开发、Red Axe Games 发行的物理模拟合作搬家游戏《一起搬家吧！Carry On Together》已于北京时间 2026 年 11 月 27 日晚正式登陆 Steam。游戏支持单人游玩及最多四人在线合作，并提供简体中文界面与字幕，邀请玩家和朋友一起接下搬家订单，经营自己的小型配送公司。从把沙发抬出房门，到开着满载家具的卡车穿过城镇，一趟搬家能不能顺利完成，得看全队的配合。沉重的家具需要有人搭把手，狭窄的过道需要一起找角度，装车之后还得选出一位靠谱的司机。订单收入能剩下多少，就看大家能把多少家具完好地送到客户手里了。 https://store.steampowered.com/app/4776500/Carry_On_Together/?l=schinese● 两个人抬得动，四个人搬得顺吗？面对沙发、冰箱和钢琴这样的大件家具，光靠一个人使劲可不够。玩家需要伸出双臂，与队友一起抬起物品，在物理模拟的搬运过程中协调动作。什么时候往前走，什么时候转个方向，最好先说清楚——尤其要防着那个准备突然松手的朋友。不同地点也给搬家出了不同的难题。公寓走廊窄，办公楼要乘电梯，郊区住宅还得过花园大门；到了山路上，挡道的石头也得先挪开。沙发已经到了门口，却怎么都转不过弯？先别急着怪家具太大，和队友换个角度试试。 合力抬起沙发，搬运时需要协调动作与方向。 游戏实机画面：狭窄通道让搬运路线更具挑战。 ● 货装好了，谁来开车？把家具搬上车，工作还只完成了一部分。接下来，玩家还要驾驶配送卡车，把这一车货送到目的地。城镇道路和山间土路各有难处，尤其在转弯时，方向盘稍微打急一点，刚刚费力装好的家具就可能飞出车厢。负责开车的队友想早点到站，负责搬货的人惦记着后面的沙发，这趟运输很容易变成一场现场指挥。出发前，最好先问一句：这位司机，真的靠得住吗？ 满载家具的卡车驶上山路，运输途中也要留意货物。 ● 一单接一单，把搬家公司经营下去搬得热闹，也得算算这单到底赚了多少。顺利完成配送可以获得收入，损坏物品则要付出代价。磕坏的家具、失控的卡车，都可能让原本可观的收入打了折扣。随着业务推进，玩家可以升级公司、承接更大的订单。愿意认真配合的朋友，可以一起琢磨更稳妥的搬运办法；喜欢临场发挥的队友，也会让每次出车多几分意外。公司能不能越做越大，要靠大家一单一单搬出来。 通过订单信息查看配送要求，与队友分工完成工作。 《一起搬家吧！Carry On Together》现已登陆 Steam。叫上朋友，把第一单接起来——出发前记得商量好，谁抬家具，谁来开车。",
+      "comments": []
+    },
+    {
+      "title": "《想要成为影之实力者！Phantom Echoes》简体中文版决定于2027年5月14日发售",
+      "link": "https://www.gcores.com/articles/222903",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 11:17:14 +0800",
+      "content": "云豹娱乐股份有限公司今日宣布，由Aiming Inc.（总公司：东京都涩谷区。董事长兼社长：椎葉忠志）所开发的《想要成为影之实力者！》首款家机游戏《想要成为影之实力者！ Phantom Echoes》（以下简称《影之实力者PE》的简体中文版、繁体中文版决定在2027年5月14日与日文版同步发售，并于即日起开放预购。 ▼《想要成为影之实力者！Phantom Echoes》官方网站https://www.cloudedleopardent.com/game/shadow-garden-pe/zh-hans■决定于2027年5月14日发售！即日起开放预购！ 以知名动画《想要成为影之实力者！》为题材的首款家机正统轻度肉鸽动作游戏《想要成为影之实力者！Phantom Echoes》决定于2027年5月14日（五）发售。同时，即日起实体版与数字版的各种商品版本也将依序开放预购。另外更有附赠大量豪华特典的“典藏版”。最新PV、主视觉图与各种版本及特典情报皆已公开，敬请参阅官方网站。■最新PV、主视觉图皆已公开！ 收录了与剧场版《残响篇》联动，由逢沢大介老师完全监修的游戏原创故事！配合开放预购，最新PV与主视觉图皆已公开。本作与预计于2027年5月于日本公开的剧场版《想要成为影之实力者！残响篇》联动，在由原作者完全监修的原创故事中，描写了被留下的“七影”成员们的精彩行动。在最新PV中不只能窥见故事片段，亦公开了本作中可操作角色“阿尔法”、“德尔塔”、“伊普西龙”以及“泽塔”的战斗画面。请不要错过！ ▼《想要成为影之实力者！Phantom Echoes》开放预购PV &lt;内嵌内容，请前往机核查看&gt;▼游戏介绍追寻暗影的阿尔法，来到了神秘的圣域。然而，再度相见的暗影，竟对阿尔法兵刃相向。暗影令人费解的行动背后，究竟隐藏着什么真意？圣域的目的又是什么――▼主视觉图 ■商品阵容及各版本信息 本作商品阵容包含2种实体版及2种数字版商品。“典藏版”不仅包含共22种全新绘制塔罗牌，并包含许多此版本才有的商品。数量有限，敬请把握机会尽早预购！＜实体版（支持平台：PlayStation®5 / Nintendo Switch 2）＞ 一般版售价： 333港币 典藏版（限量） 售价：585港币 特典内容：角色通行证vol.1追加角色“贝塔”+ 追加外观包追加角色“暗影”+ 追加外观包研究点数×1,000追加外观“史莱姆战斗服/白（阿尔法）”追加外观“史莱姆战斗服/白（德尔塔）”追加外观“史莱姆战斗服/白（伊普西龙）”追加外观“史莱姆战斗服/白（泽塔）”《想要成为影之实力者！Phantom Echoes》原创音乐原声带全新绘制塔罗牌（全22种）透明书签（全8种） ＜数字版（支持平台：PlayStation®5 / Nintendo Switch 2＞ 一般版售价：333港币 预购特典（PlayStation5 / Nintendo Switch 2）研究点数×2,000 数字豪华版 售价：424港币 特典内容：48小时抢先体验资格（仅限PlayStation5）角色通行证vol.1、追加角色“贝塔”+ 追加外观包追加角色“暗影”+ 追加外观包研究点数×1,000、追加外观“史莱姆战斗服/白（阿尔法）”、追加外观“史莱姆战斗服/白（德尔塔）”、追加外观“史莱姆战斗服/白（伊普西龙）”、追加外观“史莱姆战斗服/白（泽塔）” 预购特典（PlayStation5 / Nintendo Switch 2）研究点数×2,000 ＜早期购买特典＞ 研究点数×1,000 《想要成为影之实力者！Master of Garden》特别道具套组 [Phantom Echoes]切换魔镜兑换券×1张芝士“金枪门汉堡”×50个最高级魔汁软糖×1000个 早期预约或购买本游戏的玩家将会获赠特典，包含可于游戏内强化角色的“研究点数×1,000”，以及内含《想要成为影之实力者！Master of Garden》之道具的“《影之实力者》特别道具套组”。实体版仅首批生产中含有特典，数字版则仅限于在2027年6月10日之前完成预购／购买之玩家可获赠特典，敬请把握机会尽早预购。■游戏简介本作是知名动画《想要成为影之实力者！》首款家机正统轻度肉鸽动作游戏。由七影之中的4位里挑选角色，从敌人身上或宝箱之中获得的道具强化技能与被动技能。每次游玩都可创造出不同的战术来挑战圣域！▼各角色皆拥有不同战斗风格能够平衡运用普通攻击与技能，攻守兼备的“阿尔法”。闪避敌人的同时发动攻势进而强化能力的“德尔塔”。以技能为攻击主体，擅长远程离攻击的“伊普西龙”。交替使用短剑与圆月轮进行战斗，临机应变发动攻势的“泽塔”等，每个角色都拥有不同的战斗风格。▼超过50种技能强化×育成树创造出別具一格的战斗组合在战斗中获得的道具",
+      "comments": []
+    },
+    {
+      "title": "思维导图：要自己「画」，不要「读」别人的",
+      "link": "https://sspai.com/post/119533",
+      "source": "少数派",
+      "time": "Mon, 30 Nov 2026 11:13:36 +0800",
+      "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+      "comments": []
+    },
+    {
+      "title": "B社确认全力投入《上古卷轴6：哨兵》制作，Todd Howard表示进展顺利",
+      "link": "https://www.gcores.com/articles/222898",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 10:11:00 +0800",
+      "content": "时值贝塞斯达成立40周年之际，贝塞斯达游戏工作室负责人 Todd Howard 确认《上古卷轴6：哨兵》已进入全面制作阶段，工作室绝大部分人员都已投入这款角色扮演游戏的开发。他表示，工作室每天都在推进这款游戏的开发。 据悉，目前开发团队的内容产出节奏良好，每天都会试玩游戏。《上古卷轴6：哨兵》的故事发生在落锤省，时间线紧接《天际》之后。他表示，贝塞斯达早在很久以前就敲定了新作的背景设定、主题和剧情。 不过，Todd Howard 拒绝透露具体玩法、登陆平台和发售窗口，也未证实有关该作距离发售仍有两年以上的传闻。他表示，自己只能透露目前的进度符合工作室的预期，同时玩家还要再等上很长一段时间才能看到更多消息。",
+      "comments": []
+    },
+    {
+      "title": "免费游玩《绘图方块 PICROSS S》：NS会员限定活动“试玩同乐会”今日再度开启",
+      "link": "https://www.gcores.com/articles/222897",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 10:00:00 +0800",
+      "content": "任天堂香港将于今日12时开启最新一期试玩同乐会，订阅了 Nintendo Switch Online 服务的玩家都可以在 eShop 中免费下载并游玩 Jupiter 发行的《绘图方块 PICROSS S》。据悉，本次体验活动将于12月6日结束，玩家有一周左右的时间慢慢体验本作。活动期间，游戏也仅需29港币即可入手。 《绘图方块PICROSS》是以数字为线索来完成图案的「图片填空益智游戏」。本作收录绘图方块与超级绘图方块两种模式，备有丰富且多样的难度，实际谜题数量总计300题。同时设有方便的辅助功能和充实的教学内容，初次接触绘图方块的玩家也能放心游玩。Nintendo Switch版更独具2人同时游玩的功能，玩家可以和朋友或家人一起享受游戏的乐趣。 同时，系列最新作品《PICROSS S CLIMAX》预定于12月10日发售。 无论是初次接触本系列的玩家，还是长年游玩本系列的爱好者，都十分适合游玩此精选版。透过这次「试玩同乐会」对本系列产生兴趣的玩家，不妨也留意一下本作。",
+      "comments": []
+    },
+    {
+      "title": "在音乐与故事之间，寻找“韵律”的可能性：机核专访 《韵律源点》开发团队",
+      "link": "https://www.gcores.com/articles/222175",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 10:00:00 +0800",
+      "content": "自2017年推出以来，由 lowiro 开发的音乐游戏《Arcaea 韵律源点》（以下简称《Arcaea》）已经走过了近十年的时间。与许多以音乐曲库和谱面挑战为核心的音游不同，《Arcaea》通过三维立体的音符轨道、丰富多样的音乐风格，以及与歌曲、角色和游戏机制紧密结合的故事内容，共同构成了一种音游的全新体验。 随着时间推移，游戏不仅积累了越来越丰富的曲目和角色，也逐渐形成了自己的世界观与玩家社区。从最初的设计理念，到如今不断扩展的游戏内容，开发团队 lowiro 对于音游的理解也在持续发生变化。前不久，我们与《Arcaea》的开发团队进行了一次交流，聊了聊游戏最初的设计灵感、谱面创作的理念、音乐与故事之间的联系，以及团队在多年持续开发过程中积累的经验。以下为采访正文 Q1. 《Arcaea》最容易让人记住的地方，就是它独特的立体轨道设计。当初为什么会想到用这种方式来呈现音乐游戏？在你们看来，这种设计给玩家带来了怎样的游戏体验呢？ A. 大约十年前，当我们最初构思《Arcaea》时，市面上还没有多少能够提供令人满意的3D玩法体验的游戏。音乐游戏领域尤其如此，而当时手机平台上的3D游戏也远没有今天这么普遍。因此，尝试在智能手机上实现一套能够正常游玩的3D玩法系统，对当时的我们来说是一件非常新颖、也令人兴奋的事情。这也是我个人一直很想尝试的方向。 Q2. 《Arcaea》的难度跨度很大，既有适合新手的曲目，也有让老玩家反复挑战的高难度谱面。在设计一首歌曲的谱面时，你们是如何考虑“难度”这一维度的？ A. 我们在设计难度时，最重要的考量始终是让所有玩家都能参与其中。而这里所说的“所有玩家”，并不只是指低难度谱面。《Arcaea》的谱面设计遵循一种理念，我们称之为“从下往上也能接近”（approachable from under）。也就是说，当玩家尝试一张超出自己当前能力范围的谱面时，我们希望他们依然能够感受到学习和进步的可能，而不是直接面对一道无法逾越的技术壁垒。因此，即使一张谱面拥有相当复杂的设计和较高的挑战性，我们也希望即便玩家最终没有取得很高的成绩，依然能够从游玩过程中获得满足感。 Q3. 对于一款已经运营多年的音游来说，玩家的技术水平也在不断提高。你们在制作新谱面时，会不会有意去挑战玩家已经习惯的操作方式？在创新和保持游戏乐趣之间，这种平衡又是如何去把握的呢？ A. 这确实是一件需要谨慎处理的事情。其中一个重要的方法，就是有意识地选择哪些地方应该保留玩家熟悉的设计，哪些地方则可以进行创新。我们始终希望保留一套属于《Arcaea》的基础玩法，让玩家在游玩时能够感受到熟悉和舒适。至于那些突破常规、尝试全新设计的内容，我们通常会比较克制地使用。我们往往会把这些新颖的谱面设计留给那些值得特别对待的内容。这样一来，当玩家遇到这些特别的设计时，也能感受到它们所具有的独特意义。 Q4. 《Arcaea》中的不同搭档（Partner）拥有各自的特殊技能，有时甚至会影响玩家的游玩方式。当初为什么会想到在音乐游戏中加入角色成长与技能系统？在设计这些角色时，是如何考虑她们的技能与实际游戏体验之间的关系的？ A. 《Arcaea》中的角色之所以拥有技能，其中一个最初的灵感其实就来自“搭档”（Partner）这个称呼。在《Arcaea》的设定中，这些角色是陪伴玩家一同踏上旅程的伙伴。我们并不希望他们仅仅是游戏中的外观装饰，或者单纯用来代表某种主题的形象，而是希望他们能够成为生活在《Arcaea》世界中的真实角色。这一理念也延伸到了角色技能的设计上。每个角色所拥有的技能类型，以及这些技能给玩家带来的挑战，都与角色在《Arcaea》世界观中的定位和影响有所联系。 Q5. 目前《Arcaea》已经收录了大量来自不同音乐创作者的作品，音乐风格也相当丰富。你们是通过什么方式去寻找新的合作音乐人的？在挑选歌曲时，最看重的是音乐本身的质量，还是它是否符合游戏的整体风格？A. 对于我们来说，音乐本身的质量，以及它与《Arcaea》的契合程度，两者都非常重要。一首歌曲能否讲述某种特定的故事，或者能否唤起玩家某种特别的感受，都是《Arcaea》音乐体验中非常重要的部分。不过，我们也不希望在接近十年的发展过程中，让游戏始终停留在同一种声音和风格里。《Arcaea》一直希望能够为玩家带来新的声音、新的音乐类型，并在这个过程中不断发展。我们既希望玩家能够听到自己期待的音乐，也希望通过不断尝试，让他们意外地发现一些原本可能从未接触过、却最终会爱上的音乐。 Q6. 一些音乐游戏会将音乐曲库作为最核心的内容，而《Arcaea》除了歌曲本身，还为许多曲目设计了对应的角色、插画和故事内容。你们当初为什么会选择这样的呈现方式？A. 从项目最初诞生的时候，我和《Arcaea》的编剧 Sw",
+      "comments": []
+    },
+    {
+      "title": "借助PSSR2，PS5 Pro越狱主机实现4K120帧游玩《GTA6》",
+      "link": "https://www.gcores.com/articles/222896",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 09:10:00 +0800",
+      "content": "近日，自制软件开发者 Sword 利用解密的游戏转储文件，成功在 PS5 Pro 上突破了R星原本设置的30帧上限，让《GTA6》以4K120帧运行。他驾驶一辆汽车在繁华的街道上高速行驶作为演示，结果可以说是相当不错。 据悉，虽然帧率未能全程维持在120帧，但大部分时间都保持在100帧以上，只有在驶入车流密集的繁华城区时才会出现掉帧。 Sword 强调，本次的画面直接录制于 PS5 Pro 主机，并未借助PC采集卡插帧。 &lt;内嵌内容，请前往机核查看&gt;技术层面上， Sword 利用 PS5 独占的 PSSR 2 先将较低的原生分辨率提升至4K，从而减轻 GPU 负担。然后借助 Lossless Scaling 帧生成技术的兼容层为游戏插入额外画面，将解锁至60帧的运行速率翻倍至120帧。 值得一提的是，后台性能数据显示主机的 CPU 频率整体正常，仅在高负载下偶有波动。同时，GPU温度也处于合理范围。不过整机功耗偏高，这也是一些本身有暗病的 PS5 主机近期正常游玩游戏后不得不送修的原因之一。虽然游戏操作手感依然流畅，但帧生成带来的额外延迟很可能会增加车辆转向的操控难度。一些玩家也指出，演示画面的细节层级有明显削减，部分视觉特效似乎被关闭。尽管存在这些缺陷，越狱后的版本仍是不少玩家所期待的体验。不少 PS5 Pro 玩家对《GTA6》首发未提供40帧模式感到遗憾。R星认为当前的画质设置和30帧最能还原开发团队心目中的世界，但也有不少玩家表示愿意牺牲画质以换取更高帧率。此前，R星坚称主机版无法实现40帧及60帧模式。技术制作总监 Marc Chambers 曾解释称，PS5 Pro 的CPU只比标准版略强，不足以支撑复杂的模拟系统在更高帧率下运行。然而，Sword 不仅在PS5 Pro上解锁了60帧的基础帧率，还通过现成的帧生成技术进一步拉高了画面流畅度。这一演示引发了部分玩家的质疑。一些玩家在 Sword 的评论区猜测，R星为了保证未来PC版的销量而刻意限制主机表现。",
+      "comments": []
+    },
+    {
+      "title": "《我带过的最差一届》销量破百万",
+      "link": "https://www.gcores.com/articles/222895",
+      "source": "Gaming | 机核网",
+      "time": "Mon, 30 Nov 2026 09:00:00 +0800",
+      "content": "游戏工作室顽核社宣布，旗下支持最多8人联机的非对称派对游戏《我带过的最差一届》销量突破一百万份。开发团队表示:「从最初小小的上课偷吃创意，到 Steam 新品节夺冠，再到正式发售迎来超100万位玩家，我们从来没有想过，这间小小的教室，竟然能创造出这么大的奇迹！ &lt;内嵌内容，请前往机核查看&gt;感谢每一位玩家！是你们的每一次游玩、每一声欢笑、每一条评论与建议，让这间教室真正有了生命力。100万份销量，对我们来说不仅是一份成绩，更是一份沉甸甸的信任。而我们能做的，就是继续努力把游戏做得更好！」 除了持续修复问题、优化联机与游戏体验之外，团队还准备了更多有趣的新内容。更新路线图如下：",
+      "comments": []
+    },
+    {
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "link": "https://sspai.com/post/119766",
+      "source": "少数派",
+      "time": "Mon, 30 Nov 2026 07:29:35 +0800",
+      "content": "Anthropic 否认 Claude 故意破坏行为OpenAI 反诉苹果窃密SpaceX 与特斯拉接近达成合并华为以特朗普命名总部走廊Starlink 限速制约乌军无人机作战多家电动自行车企业被约谈要求妥善处理退车看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
+      "comments": []
+    },
+    {
       "title": "科技爱好者周刊（第 417 期）：不要让 AI 代表你",
       "link": "http://www.ruanyifeng.com/blog/2026/10/weekly-issue-417.html",
       "source": "阮一峰的网志",
@@ -198,22 +286,6 @@
       "comments": []
     },
     {
-      "title": "合力一击，无所不用其极 | 和薄彩生一起盘点《影之刃零》音乐的精彩瞬间",
-      "link": "https://www.gcores.com/videos/222855",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 18:23:55 +0800",
-      "content": "重轻老师对话《影之刃零》配乐薄彩生，逐轨剖开白赤练、榕树连战的 BOSS 战配乐，探讨乐谱如何平衡战斗压迫感与演奏可行性，细细梳理曲目里的编曲巧思与高能瞬间。咪咕游戏x机核x灵游坊联合出品，本期视频我们一同感受东方武侠配乐独有的张力，一次聊透创作取舍与幕后巧思！",
-      "comments": []
-    },
-    {
-      "title": "聊聊在北京租房的感受，录音笔VOL.835",
-      "link": "https://www.gcores.com/radios/222853",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 17:47:48 +0800",
-      "content": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
-      "comments": []
-    },
-    {
       "title": "本周看什么 | 最近值得一看的 8 部作品",
       "link": "https://sspai.com/post/119658",
       "source": "少数派",
@@ -222,83 +294,11 @@
       "comments": []
     },
     {
-      "title": "合作经营模拟《鲨鱼超市》今日正式发售",
-      "link": "https://www.gcores.com/articles/222848",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 15:07:35 +0800",
-      "content": "《鲨鱼超市》今日正式发售！这款由stre1itzia与Andryash联合开发、Polden Publishing发行的多人合作经营模拟游戏，已于北京时间11月27日0:00在Steam正式解锁，支持最多4人在线组队。原价42元，首发8折特惠。售价21.39元的支持者礼包同步上线，内含3款外观皮肤。 珊瑚礁旁有一家破旧的水下超市，它的新主人有牙齿，也戴海豚面具。你和朋友们化身伪装成友好海豚的鲨鱼，一边招呼懵懂的小鱼顾客，一边在暗处计划另一件事。规矩简单得近乎荒诞。一只鲨鱼守收银台，一只负责补货上架，一只给路过的鲸鱼刷洗肚皮和鱼鳍，直到它们闪闪发光。货架上的贝壳、海藻和鱼虫摆得越满，桌子上的收获就越多。而当鱼警的鼻子凑近你的生意，你总有办法让他们闭嘴。 各司其职的掩护之下，真正的主菜在地下室。掳走顾客，用球棒和鱼竿处理掉多余的麻烦，再把战利品做成珍馐佳肴。楼上照常营业，楼下照常开席。多人合作需要联机服务器撑腰，单人模式则能完整通关，一个人也能把这家店开起来。核心特色深海伪装：戴上海豚面具，挑顶帽子，抹上迷彩漆，然后对每一条游过的小鱼露出营业微笑。在这片卡通化的珊瑚礁上，小鱼们信海豚，信得毫无戒心。分工合作：和同伴把班次排开。一只鲨鱼守着收银台，顺手把货架补满；一只负责打扫，给鲸鱼刷洗得干干净净；总得有人抽空出去，带点货回来。鱼摊生意：用球棒或鱼竿把顾客请到一边，找零时递出假钞。等虎鲸警察开始疑神疑鬼，就往他们身上塞点违禁品，让他们自己把注意力挪开。 贿赂大鱼：接下任务，去打点这片海域最有分量的几条鱼，把鲨鱼家族的势力一步步撑起来。名单上的人越多，这门生意就越稳。 自动化扩张：重新刷墙，挂上霓虹灯，一路升级鲸鱼洗浴设备，直到它自己就能转起来。螃蟹会替你捡垃圾，剩下的时间全留给狩猎。当洗浴装置自己转起来，后厨的产能才跟得上。《鲨鱼超市》现已正式登陆Steam，首发8折特惠。支持者礼包同步上线，内含3款外观皮肤，其中那把皮革握柄铂金球棒，用途写得很清楚：客户关系维护。想要撑起门面，那套烫金桃花心木办公桌也一并备好。现在就前往Steam商店页购买，拉上好友一起把这家超市开起来。游戏现已支持简体中文界面，无论是四人组队还是独自solo，都能在这片珊瑚礁上玩上一阵。和朋友分工轮班，你负责招呼客人，他负责后厨，剩下那位去应付鱼警。 记得保持微笑，只是别笑得太开。牙齿露出来的那一刻，生意就换了一种做法。首发8折还在，叫上朋友，今晚这桌客人就等你们上菜了。",
-      "comments": []
-    },
-    {
-      "title": "多人深海恐怖生存游戏《潜渊症》“港以为家”DLC将于12.2发布",
-      "link": "https://www.gcores.com/articles/222842",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 12:46:44 +0800",
-      "content": "Daedalic Entertainment 欣然宣布，《潜渊症》即将推出的“港以为家”DLC第三期开发者日志现已上线。DLC将于12月2日推出，开发者 FakeFish 与 Undertow Games 将带玩家进一步了解神秘的“遗族”派系，以及他们的故事、外观设计与技术。 《潜渊症》Steam地址：https://store.steampowered.com/app/602960/《潜渊症》“港以为家”DLC Steam地址：https://store.steampowered.com/app/3714450/Barotrauma__Home__Harbor_Expansion/观看《潜渊症》“港以为家”DLC第三期开发者日志： &lt;内嵌内容，请前往机核查看&gt;“遗族”是欧罗巴最初的派系之一，与木星人民运动和欧罗巴联盟齐名。他们在地球失联前后神秘消失，没有留下尸体，也没有任何暴力冲突的迹象。而在“港以为家”DLC中，他们突然重现，玩家也因此被卷入其中。本期开发者日志还介绍了该派系背后的设计理念，包括其 NASA 朋克风格的美术方向、全新的高风险高回报能源装置“奇点反应堆”，以及他们用于强化自身和役使生物的赛博格技术。奇点反应堆能够为“遗族”耗能更高的设备提供动力。 “港以为家”DLC将为这款广受好评的科幻潜艇模拟游戏加入玩家专属前哨站。玩家可以拥有、建造、定制、管理并保卫自己的家园。DLC还将引入神秘的技术官僚派系“遗族”，带来全新的故事、玩法、背景设定、武器与潜艇。“港以为家”DLC将于12月2日推出。面向所有玩家的免费更新将于今日上线，为游戏本体增加更多故事内容与玩法选择。",
-      "comments": []
-    },
-    {
-      "title": "《Hela：鼠鼠奇旅》\"游乐场\"深度解析视频发布",
-      "link": "https://www.gcores.com/articles/222841",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 12:42:47 +0800",
-      "content": "由 Windup Games 开发、Knights Peak 全球发行、Boltray Games 中国市场发行的治愈系冒险游戏《Hela：鼠鼠奇旅》近日发布全新深度解析视频，本期内容将聚焦游戏中充满乐趣的\"游乐场\"式玩法——除了通过微小善举恢复大地和谐的暖心故事之外，游戏还呈现为一个广阔的开放式游乐场，遍布任务、趣味挑战和互动物件，等待玩家尽情探索。 &lt;内嵌内容，请前往机核查看&gt;《Hela：鼠鼠奇旅》将于 2026年12月1日 正式发售，PC平台将推出数字版，玩家可通过Steam和Epic平台体验这场充满温情与奇幻色彩的冒险。 一封求助信寄到女巫小屋，或许就会让她的微型鼠鼠魔宠们穿越森林，赶去帮助需要援手的生灵。一路上，哪怕只是一根低垂的树枝，对背着魔法青蛙背包的小鼠来说，也能变成一条捷径。在《Hela》里，用来赶路、完成任务的道具，都能衍生出全新的玩法。 搭配好友、唤出魔法灰影，再添一点奇思妙想，寻常动作也能充满新意。就拿滑翔来说吧——独自滑翔时，你可以悠哉漫游，饱览风光；不过，何不抓住好友或是自己的灰影，搭上一程？想来一场冒险？不妨大胆走上两位好友滑翔时拉紧的高空绳索！ 至于荡跃：这也是你借助青蛙背包四处探索的一种方式。若是约上几位好友，算准时机一起出动，那场面可就壮观了！吹泡泡本来是件挺悠闲的事儿……可当一只小鼠同时旋转，周围就变成了泡泡障碍赛场！踩着滑板下坡，简直不要太稳妥……什么？滑板竟然还能腾空飞起？你可以坐上木筏，顺流而下，欣赏美景……也能和好友在开阔水面上来一场速度与激情！ 这便是《Hela》这片鲜活乐园的绝妙之处：世界予你工具，好奇由你造趣。无论你是独自出发、借助创新的灰影系统召唤魔法分身来克服挑战，还是与朋友全程结伴同行——每一次踏上旅程，都是一份邀请。大胆尝试，随意发挥，静待惊喜发生！一段关于善意与陪伴的奇幻旅程在《Hela：鼠鼠奇旅》中，你将化身一只灵活小巧的老鼠，陪在一位善良而谨慎的女巫身边，守护她世代照料的土地。森林、草地、湿地与洞穴——各种环境，既可以独自探索，也可以结伴同行。女巫会为你备好一只注入魔力的背包。有了它，小鼠能走到更远、爬得更高，和世界互动的方式也会更新奇、也更惬意。 正式版支持四人跨平台联机，完整剧情均可合作体验场景探索、谜题挑战、完整剧情——所有冒险内容都支持合作，最多四人同行。本地分屏可以并肩同玩，线上也能跨平台联机。从旅程的第一程到最后一程，全程都有人相伴。 喜欢独自探索的玩家，也有专属玩法——独特的灰影系统。你可以召唤出自己的魔法分身，让它协助你解开谜题、跨过障碍。单人上路，同样有伴。2026年12月1日正式发售《Hela：鼠鼠奇旅》将于 2026年12月1日 正式发售，PC平台将推出数字版。登陆PC平台包括：Steam和Epic Games Store",
-      "comments": []
-    },
-    {
-      "title": "【会员抽奖】走位就是进攻！Roguelike策略战棋游戏《天外来袭》今日发售",
-      "link": "https://www.gcores.com/articles/222833",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 11:49:14 +0800",
-      "content": "发行商Gamirror Games今日宣布，像素风Roguelike策略战棋游戏《天外来袭》今日在Steam平台正式推出。操控三个勇士，步步为营，迎战天外大军！ &lt;内嵌内容，请前往机核查看&gt;本作由Hewer's Workshop开发，游戏把回合制战斗压缩成了一道道战术谜题 —— 玩家操控3名勇士上阵，移动本身就是攻击：勇士经过其他单位会与其交换位置，抵达终点后自动发动范围攻击。 走位既能救下友方，也能把敌人逼进死角，每个回合都是一套三步走完的流畅连招！ 《天外来袭》的世界观设定在一次覆盖全境的入侵：英雄、恶徒与传奇人物这些原本隔着天涯的角勇士，为了迎战天外来敌而团结御敌。 每解放一个区域，勇士就会获得若干新能力；与此同时，天外大军也会吸收战败方的力量，此后的战斗中每回合都会出现新的仆从，为它们的主宰助阵。重开一局时对手构成也随之改变。 试玩版在10月新品节中累计评价虽仅 48 条，却始终保持着 100% 的好评率，扎实的策略性与耐玩的重玩价值赢得玩家一致认可。正式版将带来更丰富的角色阵容、技能选择与难度挑战，为热衷策略思考的玩家提供持续进阶的烧脑乐趣。 &lt;内嵌内容，请前往机核查看&gt;",
-      "comments": []
-    },
-    {
       "title": "「黑五」值得买：不容错过的 App 和服务优惠",
       "link": "https://sspai.com/post/119601",
       "source": "少数派",
       "time": "Fri, 27 Nov 2026 11:48:17 +0800",
       "content": "先预祝大家买得愉快、用得舒心。查看全文",
-      "comments": []
-    },
-    {
-      "title": "《枪火重生》全新DLC“月海弦音”定档12月8日",
-      "link": "https://www.gcores.com/articles/222836",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 11:43:47 +0800",
-      "content": "11月27日，《枪火重生》开发团队公开了全新DLC“月海弦音”的最新宣传片。该DLC将于12月8日上线，带来浪谣、胧两位新英雄和四把新武器。同时，第九赛季“玄符造化”也将在同日通过本体免费更新开启。往Steam添加愿望单：https://store.steampowered.com/app/5301730/_/ 前往官网预约：https://qh.duoyi.com/dlc/yhxy/?f=gwzswtzxqy DLC“月海弦音”：新伙伴，新火力“月海弦音”目前已进入上线前的最后打磨阶段。两位新英雄各有不同的战斗方式，四把新武器也带来了新玩法。两位新英雄：浪谣弹指破阵，胧驾云挥月浪谣可以弹指射出穿透敌阵的音符，亦能拍手释放音符气泡，还可以将音律融入蓄力武器，让射击随着节拍律动。 胧可以驾云升空，从高处攻击敌人。她可以掷出耳佩化作幻月，并引动星辰降下成片星辉。 四把新武器烛萤（喷射器） 用蓄力激光命中敌人积攒能量，能量集满后召出流萤，织成光网攻击敌群。赤擎（狙击武器） 由枪体与浮游炮同时开火，能量充盈时，两者可合体为一门重炮。苍毫（法杖） 能唤出苍狼将军协同作战，能量蓄满后，苍狼将军会发动强力攻击，并强化其他召唤物。溶彩（冲锋枪） 射击时将颜料积攒进弹夹，换弹时掷出的弹夹会炸出彩色弹道，飞向敌人。 第九赛季“玄符造化”：搭配符术与云箓，拓展新构筑玄符降世，道衍造化。大道玄力落于世间，传闻其落纸为符，具有种种妙处；若得以寻获云箓，两者搭配更可衍化出玄奇伟力……玩家可以组合符术与云箓，进而搭配出丰富的战斗效果。 【05-第九赛季主宣图】冒险途中，玩家会遇到新加入的符术商人。他会提供各类符术和云箓，帮助玩家在局内成长。进入新房间时，还有机会触发特殊挑战，玩家需要尽快击败出现的特殊敌人，从而获得神秘奖励。 赛季奖励方面，本赛季将推出示缺与极光之蛊的专属皮肤。 【07-赛季皮肤-示缺】 此外，第五幕新地图“古燧烛洲”也将随此次更新开放。穿过终北雪山，玩家将在熔岩纵横的荒原上遭遇身披岩铠的怪物，并在云上浮岛迎战破云而出的紫金巨龙。现在前往Steam商店页将DLC加入愿望单或是在官网进行预约，在DLC上线后玩家将会收到第一时间通知。如果想获取更多关于新DLC或游戏最新消息，可留意枪火重生官方账号资讯动态！",
-      "comments": []
-    },
-    {
-      "title": "《巫师3：狂猎》重制版黑五促销现已开启，限时 4 折",
-      "link": "https://www.gcores.com/articles/222831",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 11:04:14 +0800",
-      "content": "《巫师3：狂猎》重制版已于北京时间 11 月 27 日凌晨 2 点正式开启黑五促销，玩家现可享 4 折优惠。所有已拥有《巫师3：狂猎》玩家均可免费升级，体验这款传奇角色扮演游戏的一系列现代化升级与改进。 内容速览 《巫师3：狂猎 — 重制版》带来全面升级与改进，包括：增强的画面与性能表现、改进后的战斗系统、重新设计的技能系统、全面升级的动画、跨平台模组支持，以及更多。 PC 版加入路径追踪技术，并针对 PS5 Pro 提供专属支持；同时推出原生 Nintendo Switch 2 版本，并支持 Nintendo Switch 2 的多项特色功能。 已在 GOG、Steam、Epic Games Store、PlayStation 5 和 Xbox Series X|S 平台拥有《巫师3：狂猎》的玩家均可免费升级。已在初代 Nintendo Switch 上拥有《巫师3：狂猎》的玩家，也可免费升级至 Nintendo Switch 2 版本。 《巫师3：狂猎 — 重制版》现也已登陆 Battle.net 和 Microsoft Store，其中 Microsoft Store 版本支持 Xbox Play Anywhere。 游戏包含广受好评的两部资料片——《石之心》与《血与酒》。 &lt;内嵌内容，请前往机核查看&gt;在屡获殊荣的《巫师3：狂猎》推出十余年后，玩家如今可以在《巫师3：狂猎》重制版中再次踏上旅程。重制版从画面与性能、游戏玩法、角色成长等多个方面对游戏进行了全面升级与现代化改进。现有玩家可免费升级至这一版本。无论是重温经典，还是首次踏上利维亚的杰洛特的史诗冒险，这都是绝佳的机会——并为即将在 2027 年推出的新资料片《旧时曲》做好准备。《巫师3：狂猎》重制版为《巫师3：狂猎》及两部广受好评的资料片《石之心》和《血与酒》带来了一系列升级与改进。即使此前仅拥有游戏本体的玩家，也可通过本次升级免费获得两部资料片。完整改动内容请参阅完整的更新说明。以下是重制版部分重要更新内容： 增强画面与性能表现：提升环境、NPC 与怪物的材质表现，大幅改善植被效果，并重新调整光照、渲染与光线追踪效果。 PC 路径追踪：结合《巫师3：狂猎》重制版的其他画面升级，路径追踪技术将带来迄今视觉表现最出色的《巫师3》体验。 PS5 Pro 支持：借助 PlayStation Spectral Super Resolution（PSSR）技术，开启光线追踪后仍可实现流畅的 60 帧游戏体验，呈现出色的视觉效果。性能模式搭配 VRR 时，帧率最高可达 90 FPS。 重新设计的技能系统：重新平衡能力与技能，并全面调整技能树，让角色成长系统更加现代化，为玩家提供更灵活的构筑选择，同时让不同技能对玩法产生更加显著的影响。 改进战斗系统：重新制作战斗动画，加入全新的终结技与自适应镜头，让战斗更加灵活、更具沉浸感与动感。 全面升级动画：杰洛特与萝卜均加入全新动画，为移动和探索带来更具动态感的表现。翻越障碍、攀爬梯子等动作也经过全面更新，整体体验更加流畅、自然。 跨平台模组支持：主机平台现已集成 Mod.io，让玩家能够通过跨平台模组创作并体验丰富的自定义内容。从全新任务、武器与装备，到平衡性调整等内容，模组将为玩家打造独一无二的《巫师3》体验提供更多可能。 焕新的用户界面：更新后的菜单让玩家可以更快捷地使用关键功能；任务与教程通知也经过重新设计，让新信息更加清晰简洁。 Nintendo Switch 2 特色功能：原生 Nintendo Switch 2 版本支持多种平台特色功能。玩家可通过体感操作瞄准十字弩、投掷炸弹、施放猎魔人法印、饮用魔药，以及控制萝卜加速或减速。陀螺仪瞄准进一步提升战斗中的操作精度，鼠标操作则提供了另一种游玩方式。此外，触摸屏功能可用于浏览地图和游戏菜单，也可用于游玩昆特牌。 上市预告片中使用、并专为《巫师3：狂猎》重制版推出而录制的《巫师3：狂猎》重制版管弦乐组曲也已正式发布。该组曲由 CD PROJEKT RED 的 P.T. Adamczyk 编曲，并由Vienna Synchron Orchestra演奏，将《巫师3：狂猎》中深受玩家喜爱的音乐重新编排为一首气势恢宏的管弦乐组曲。目前，该曲目及其音乐视频均已上线。《巫师3：狂猎》重制版由 CD PROJEKT RED 与 Yigsoft 团队紧密合作开发。已在 GOG、Steam、Epic Games Store、PlayStation 5 和 Xbox Series X|S 平台拥有《巫师3：狂猎》的玩家均可免费升级。Nintendo Switch 2 平台方面，所有已在初代 Nintendo Switch 上拥有《巫师3：狂猎》的玩家均可免费升级。《巫师3：狂猎》重制版",
-      "comments": []
-    },
-    {
-      "title": "多人合作狩猎模拟《嘎嘎猎杀组》试玩版现已开放",
-      "link": "https://www.gcores.com/articles/222829",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 11:01:21 +0800",
-      "content": "多人合作恶搞狩猎模拟游戏《嘎嘎猎杀组》试玩版今日开放！这款由Vampire Squid开发、Polden Publishing发行的物理狩猎模拟游戏，支持1-4人在线组队。预告片同步公开，镜头一路拍到森林最深处那些举着火把的家伙身上。 当鸭子终于端起枪，会发生什么？外星人绑走了爷爷心爱的山羊，还顺手辐射了整片森林，里面所有动物都失去了理智。而《嘎嘎猎杀组》讲的就是一群乡下鸭子开着皮卡车进山打猎的故事。爷爷的仇人还在森林里等着被追杀，问题是，谁先被自己的队友撞死。规则简单到近乎粗暴。一只鸭子负责开车，一只坐副驾举枪，一只站在车斗里扫射，第四只跑来跑去把猎物往车斗里装。油门踩下去，所有比你慢的东西都会被碾过，包括你的朋友。更妙的是战利品可以互相抛接着，一脚踢进车斗就算入账，但路上一个颠簸就可能让它飞出去，散落一地等你回头去捡。 每带回一只动物都变成现金，钱再变成火力，枪械和卡车都能一路升级。三种武器类型各有改装空间，普通的小型猎物轻松解决，真正的大猎物和辐射变异的Boss就得靠队友齐心协力。核心特色上车就猎：狩猎直接从卡车上开始，随进度推进逐步升级载具。路上撞个坑太猛，车斗里的战利品就会飞出去，所以一脚油门下去之前，先看看你的货还在不在。装货上车：把打到的猎物抛给队友，再一脚踢进车斗。小型猎物是快活的小事，大型猎物就得靠配合，谁负责追、谁负责打、谁负责装，得当场商量好。猎物换枪：每带回来一只动物都会变成现金，每一分钱都能换成火力。本次试玩版本提供三种武器类型，每一种都可以自由改装，钱该往哪儿花由你决定。 备战Boss：被辐射的Boss出手很重，开打之前先备好装备，再叫上队友一起收拾。试玩版本里有两个必须击败的Boss，外加一个可选的，挑战量刚好够小队热一次身。 鸭子胡闹：对队友嘎嘎叫两声，踹他们一脚，开车从他们身上碾过去，或者顺手点一根炸药棍。友情在这片森林里很脆弱，但狩猎的乐趣也因此变得难以言喻。本次试玩版本内容森林场景：试玩版本开放了游戏的首个地点森林。林中狩猎与林地载具驾驶的整套流程都能体验，走上一趟就知道这帮鸭子是怎么折腾这片林子的。武器与载具：试玩版本提供三种可自定义的武器类型，卡车载具同样可随进度升级，升级后的火力与运货能力直接决定你能带回多少猎物。Boss挑战：试玩版本包含两个必须击败的辐射Boss，以及一个可选Boss。分头准备，合围出手，一支鸭队能不能拿下，得看配合到不到位。",
-      "comments": []
-    },
-    {
-      "title": "【会员抽奖】物品修复游戏《拾光修复》现已正式发售",
-      "link": "https://www.gcores.com/articles/222784",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 09:20:00 +0800",
-      "content": "独立游戏工作室 Quite OK Games 欣然宣布，旗下温馨治愈的物品修复游戏《拾光修复》（Reshine）现已正式登陆 PC（Steam）、Nintendo Switch、Xbox Series X|S 及 PlayStation 5 平台。 在《拾光修复》中，玩家将亲身体验让被遗忘的古董重焕新生的完整过程。拆解物品，清除经年累积的污垢、锈迹与尘垢，修复各个零部件，再小心翼翼地将它们重新组装起来。 《拾光修复》旨在让玩家按照自己的节奏，尽情享受物品修复的过程。游戏没有需要取悦的顾客，没有需要经营的商店，没有需要反复刷取的技能树，也没有必须赶上的截止时间。你只需面对一件件被遗忘的旧物，亲自动手修复它们，享受看着旧物重新焕发光彩的满足感。 《拾光修复》由一支三人独立开发团队倾力打造，是一款凝聚了团队创造力、匠心与投入的作品。从画面中的细节设计，到富有真实操作感的修复机制，游戏的每一处体验都体现了团队自身的创作与构想。 在正式发售前，《拾光修复》在 Steam 上的愿望单数量已突破20万份。游戏公开试玩版也获得了玩家的热烈好评，累计收获近 500 条评测，好评率高达 97%，并在 Steam 新品节期间跻身试玩版游玩人数排行榜前 50 名。 《拾光修复》现已登陆以下平台： Steam (PC) PlayStation 5 Nintendo Switch Xbox Quite OK Games 是一家独立游戏工作室，致力于打造富有巧思、轻松惬意的游戏体验。《拾光修复》是团队的最新作品，以修复被遗忘的旧物、赋予它们第二次生命为核心，为玩家带来简单而纯粹的成就感。",
-      "comments": []
-    },
-    {
-      "title": "《战锤40K：战争黎明4》涂装工具试玩版现已在Steam免费上线",
-      "link": "https://www.gcores.com/articles/222820",
-      "source": "Gaming | 机核网",
-      "time": "Fri, 27 Nov 2026 09:10:00 +0800",
-      "content": "Deep Silver与KING Art Games今日在Steam免费推出了《战争黎明》系列迄今功能最强大的自定义工具。通过《战锤40K：战争黎明4》涂装工具试玩版，玩家可以尽情发挥创意，自由定制四大标志性阵营的各类单位，打造独一无二的专属军队。所有涂装作品均可保存、分享，并直接导入将于12月3日发售的完整版游戏中。 高级涂装工具将桌面战棋的模型涂装乐趣带入数字战场，以前所未有的自由度，让你亲手打造每一个独具特色的单位，甚至连底漆都不用喷！本作首次在系列中实现了逐件自定义功能，玩家可以对每一件护甲和装备进行个性化调整，自由设置色彩、材质、贴花及战损效果。绝大多数单位均由100至200个独立部件构成，每一个部件都可自由定制，让每一处细节都由你掌控。 如果你希望更快地完成涂装，可以从数十种官方预设方案中选择心仪的涂装，也可以创建自己的专属配色方案，轻点几下，即可将其应用至整支军队。是让崭新的金属动力装甲闪耀着帝皇的荣光，还是让每一道划痕与磨损见证浴血奋战后的荣耀？一切由你决定。立即前往Steam免费下载《战锤40K：战争黎明4》涂装工具试玩版，与社区玩家分享你的杰作，为12月3日即将打响的战争做好准备！ 《战锤40K：战争黎明4》将于2026年12月3日发售，购买指挥官版的玩家可通过3天抢先体验资格，于11月30日提前部署。两个版本现已开放预购，并享9折优惠。",
       "comments": []
     },
     {
@@ -387,6 +387,1030 @@
       "source": "阮一峰的网志",
       "time": "Fri, 06 Nov 2026 07:43:55 +0800",
       "content": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 雄安新区正在建设的雄安大剧院，它的幕墙采用 3D 打印装饰板拼贴而成，是世界最大的 3D 打印建筑幕墙。（via） 如果科技停止在21世纪初 （1） 网上流行一道题目，大家应该都见过：\"如果可以穿越，你愿意生活在哪个朝代？\" 我觉得，这个题目有点侮辱智商，因为答案显而易见。正常人肯定只愿意生活在现代，而且越现代越好。 理由很简单，古人没有科技，生活之艰难，现代人难以想象，更不要说亲身体验了。我随便说几点：食物调料只有盐，其他调料很少，更没有糖；没有冰箱保存食物，只能腌制和烟熏来长期保存；晚上点油灯或柴火照明；平均寿命30多岁。这样的生活，你愿意过吗？ （2） 但是，前几天读到一篇文章，却让我陷入了沉思。 作者明确希望，回到21世纪开始的那几年，而且人类文明就停在那里，不要再向前发展了。 他认为，技术并不是越现代越好，而是需要与人类平衡。21世纪初才是科技与现实生活的完美平衡点，人类既能生活得足够轻松方便，又能有生活的主导权。 再往后发展，到了现在，技术完全占据了主导，控制了社会，人类反倒成了附庸，自主权几乎丧失。 （3） 具体来说，就是他想回到2007年6月29日之前，最佳时期是2003年左右。 那一天，苹果公司发布了 iPhone，标志人类进入智能手机时代。 在此之前，大部分人都用功能手机，那种手机有一些智能功能，但又不足够智能。 它可以打电话、发短信、玩贪吃蛇、浏览简单的网页，日常通信足够用了，但想用它做更多的事情就不行了。它的摄像头很烂，但拍出的照片也能看。 更重要的是，用这样的手机，你不会上瘾，不会每隔几十秒就忍不住低头滑一下屏幕。正因为它不那么智能，社会的主流依然是人与人的互动，而不是人与机器的互动，更不是机器与机器的互动。 那时，你想找人聊聊，就要打电话，而不是用聊天软件；想结识某人，就要去跟这个人见面，而不是访问他的社交媒体账户。 人类的生活还是实体的，而不是数字化的。科技的主要作用还依然是辅助真实世界，而不是建立线上的虚拟世界，开始取代真实世界。 （4） 那时，上网只是一种选择，你可以不上，完全离线的生活毫无问题。现在不行了，你已经不能离线了，人类的生活完全在线化了。 那时，世界还是实体的，聊天、约会、购物、娱乐、地图，都是一件件具体的事情或东西。现在，它们都是一款 App，不管你要做什么事，都需要先打开对应的 App。 以前，技术只是工具，不是生活方式。 （5） 人类的最佳生活时期，会不会就在刚刚过去的21世纪初：足够现代化，足够便利，但又不是那么现代化，那么便利。 你无需时刻接触科技，也能体验到科技带来的好处。大部分的生活没有被数字化，这意味着很多事情你通过互联网做不到，不得不亲自去做。 20年过去了，科技让一切变得更方便容易，提供更多可能性，我们回首才发现，曾经的生活是如此不同，缓慢生活和各种不便利，也有让人怀念的一面。 现在的科技永久改变了人类的生活方式，实体生活变得不那么重要了，大部分事情都转移到线上了。 尤其是 AI，创造了超越人类的智慧机器，让大多数人类技能都变得没有价值，但愿它能把我们带到一个更好的地方。 [本周软件] MonkeyAI（百智办公） 本周介绍一个开源的企业 AI 工作台 MonKeyAI（中文名\"百智办公\"），GitHub 已有5000颗星。 它可以私有化部署，所有员工通过它统一使用 AI，方便进行管理。 它允许指定模型，共享知识库、技能、MCP 等资源，所有数据保留在本地，并且提供强大的管理后台，进行权限管理和使用统计。 它本身提供一个单独的窗口，支持办公（处理文件、文档、表格、PPT 等）、编程、设计（平面设计、交互设计、短剧制作）三个核心场景，可以直接使用，不需要外部工具。 它提供各种客户端，包括 Web、iOS、安卓、Mac/Win/Linux，甚至还支持鸿蒙。服务器端也非常轻量化，仅需单核 CPU + 1G 内存的 Linux 服务器即可部署。 它免费使用，但如果团队超过10个人，则需要购买授权。 大家可以访问 Demo 进行试用，详细用法参考官方文档。 太空机房 谷歌本周宣布，它的太空机房实验成功。 它在太空部署了4颗 TPU 芯片，预装了Gemma 4 模型。工程师向卫星发出提示词： 请以一块绕地球飞行的 TPU 的视角，写一首俳句。 卫星成功返回了结果： 蓝色星球在下方，数据静静流淌，星光滋养着我的核心。 但是，这个实验很可能表明\"太空机房\"不那么可行。 因为这颗实验卫星每小时只能发1度电，且受散热限制，TPU 每次只能连续工作大约20分钟，就要停机散热。 可以推算，即使卫星的太阳板增大",
+      "comments": []
+    },
+    {
+      "title": "[FOR HIRE] Game Music Composer – Open for New Projects | 100% Human, No AI | From $120/min",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1y93kef/for_hire_game_music_composer_open_for_new/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2026-11-30T09:07:08",
+      "content": "https://www.voicstudio.com/",
+      "comments": []
+    },
+    {
+      "title": "AWS Launches Quick Docs, Sheets and Slides",
+      "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source": "HN | aboutamazon.com",
+      "time": "2026-11-30T09:02:38",
+      "content": "Score: 8 | Comments: 2",
+      "comments": []
+    },
+    {
+      "title": "GOTOGRA is the title of my indie game, and the demo is on Steam now!",
+      "link": "https://www.reddit.com/r/indiegames/comments/1y930wl/gotogra_is_the_title_of_my_indie_game_and_the/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-11-30T08:32:30",
+      "content": "https://v.redd.it/flc3vlrnnp4i1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        }
+      ]
+    },
+    {
+      "title": "FearFlip | A First-Person Psychological Horror Maze Game",
+      "link": "https://www.reddit.com/r/indiegames/comments/1y92h4d/fearflip_a_firstperson_psychological_horror_maze/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-11-30T07:58:00",
+      "content": "https://v.redd.it/tnjai863gp4i1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        }
+      ]
+    },
+    {
+      "title": "Android IAP \"Query for Owned In-App Products\" fails unless the player is signed into Play Games (bug report)",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1y924pu/android_iap_query_for_owned_inapp_products_fails/",
+      "source": "Reddit | unrealengine",
+      "time": "2026-11-30T07:35:47",
+      "content": "I'm adding a one-time \"Remove Ads\" purchase to a Blueprint-only Android game with the stock Online Subsystem Google Play plugin, and I've hit what looks like an engine bug. **The problem** The Blueprint node **Query for Owned In-App Products** fails immediately with: `UInAppPurchaseCallbackProxy:",
+      "comments": []
+    },
+    {
+      "title": "Fast procedural scattering tool + path/river creation for Terrain3d",
+      "link": "https://www.reddit.com/r/godot/comments/1y91o58/fast_procedural_scattering_tool_pathriver/",
+      "source": "Reddit | godot",
+      "time": "2026-11-30T07:07:08",
+      "content": "https://www.youtube.com/embed/2tz4V3_g2u4?si=_5Ut8PTfBdbloaZr",
+      "comments": [
+        {
+          "author": "Single_Swing1859",
+          "text": "Plugin: https://github.com/aL1-robot/terrain3d_scatter"
+        }
+      ]
+    },
+    {
+      "title": "I'm building a space MMO on my own. Here's the first cinematic trailer, all real in-game footage",
+      "link": "https://www.reddit.com/r/godot/comments/1y90sfj/im_building_a_space_mmo_on_my_own_heres_the_first/",
+      "source": "Reddit | godot",
+      "time": "2026-11-30T06:15:56",
+      "content": "https://v.redd.it/6o2918gizo4i1",
+      "comments": [
+        {
+          "author": "Kamatttis",
+          "text": "So basically, I play as a spaceship. I fly and collect rocks and trash."
+        },
+        {
+          "author": "Heavy_Extent_3863",
+          "text": "It's funny. I'm working on a very similar game. Even my jump animations look the same. The thing is though, you can land on planets in my game and wal"
+        },
+        {
+          "author": "ebookfrance",
+          "text": "Looks amazing, don’t mind the haters, ai broken Reddit these day with all those shitting on human creativity"
+        }
+      ]
+    },
+    {
+      "title": "A recent survey shows that only 8% of AAA game developers think AI has a positive impact on the industry.",
+      "link": "https://www.reddit.com/r/gamedev/comments/1y8zznb/a_recent_survey_shows_that_only_8_of_aaa_game/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-30T05:30:49",
+      "content": "https://substackcdn.com/image/fetch/$s_!1Tv5!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37ccfbad-ba26-45bc-b570-c7044ca91ec0_758x824.png",
+      "comments": [
+        {
+          "author": "Rabbitical",
+          "text": "As I've tried to tell other gamedevs and developers in general, AI is a labor issue, not a technology one. People keep arguing about whether it's \"goo"
+        },
+        {
+          "author": "ShazbotSimulator2012",
+          "text": "I'm surprised it's as many as 8%. Job security was incredibly bad *before* AI, and now it's even worse."
+        },
+        {
+          "author": "MaxwellHowl",
+          "text": "People didn't say they were \"happily\" using it. Just that they are all using it because it makes them more productive. Unfortunately, especially in AA"
+        }
+      ]
+    },
+    {
+      "title": "Why is there an animation in the sequencer even after a character is deleted?",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1y8zzf7/why_is_there_an_animation_in_the_sequencer_even/",
+      "source": "Reddit | unrealengine",
+      "time": "2026-11-30T05:30:27",
+      "content": "What I mean is that the type of animation is still in the track but is not showing up in the viewer. It would be better explained through a video, but I accidentally deleted a character from one of my levels. I can't go back to a previous version because Unreal does the autosave thing. However, t",
+      "comments": [
+        {
+          "author": "krojew",
+          "text": "Side answer - always use version control so you can go back to previous versions."
+        }
+      ]
+    },
+    {
+      "title": "We made a fantasy wildlife photography game",
+      "link": "https://www.reddit.com/r/indiegames/comments/1y8zr1a/we_made_a_fantasy_wildlife_photography_game/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-11-30T05:17:38",
+      "content": "https://v.redd.it/rlh6btynoo4i1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "littletreekingdom",
+          "text": "The creatures are very cute! I think it's worth developing further, but make sure to find your USP or add a unique story/narrative in the game since t"
+        },
+        {
+          "author": "playhappycake",
+          "text": "Observing and documenting creatures instead of hunting them is a lovely twist, and the chunky \"Wild Portrait\" logo looks great. I'd say a core loop bu"
+        }
+      ]
+    },
+    {
+      "title": "what's the one art problem that keeps making your game look \"off\"?",
+      "link": "https://www.reddit.com/r/gamedev/comments/1y8yr07/whats_the_one_art_problem_that_keeps_making_your/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-30T04:25:15",
+      "content": "been fixing sprites for indie devs for a while and its almost never the drawing itself thats the problem. its stuff like \\- sprites at different pixel scales sitting next to each other \\- every character using its own random shades \\- outlines that are 1px on some things and 2px on others \\- ani",
+      "comments": [
+        {
+          "author": "Gojira_Wins",
+          "text": "Already fixed my Art style and got it to where it needs to be. If you're curious, here's a screenshot of before it was fixed. I'm curious to know wha"
+        },
+        {
+          "author": "Hobbes______",
+          "text": "I'm curious how you manage pixel scales on things next to each other? I'm manually tweaking right now and it's gonna backfire. I have no idea how to g"
+        },
+        {
+          "author": "RiceVillageDev",
+          "text": "Not pixel art, but same root cause for us in 3D: assets from different sources sitting next to each other. Our characters, props and plants came from"
+        }
+      ]
+    },
+    {
+      "title": "MetaHuman Bridge",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1y8ylx0/metahuman_bridge/",
+      "source": "Reddit | unrealengine",
+      "time": "2026-11-30T04:17:43",
+      "content": "If anyone here regularly moves custom MetaHumans from Unreal Engine 5 into Blender (especially for custom outfits, posing, rendering in Blender 5.0, or exporting to Unity/Godot), you probably know how much time gets burned just fixing the export before you can even start working detached facial skel",
+      "comments": []
+    },
+    {
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "link": "https://unya.github.io/xl1200-emu/",
+      "source": "HN | unya.github.io",
+      "time": "2026-11-30T04:17:15",
+      "content": "Score: 29 | Comments: 4",
+      "comments": []
+    },
+    {
+      "title": "Hiring Steam capsule artist",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1y8yfsw/hiring_steam_capsule_artist/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2026-11-30T04:08:34",
+      "content": "/r/gameDevClassifieds/comments/1y8yfbw/hiring_steam_capsule_artist/",
+      "comments": [
+        {
+          "author": "ArtSeparate8051",
+          "text": "Hi, Check your DM."
+        },
+        {
+          "author": "lucas_renrd",
+          "text": "Hello! I'm a professional Illustrator with experience at Ubisoft + indie projects. Portfolio: [https://www.artstation.com/mister\\_fox](https://"
+        },
+        {
+          "author": "Longjumping-Use-8529",
+          "text": "Hello. I have done a few capsule artworks i would like to work on yours. Here is my portfolio https://www.artstation.com/azureartinc"
+        }
+      ]
+    },
+    {
+      "title": "Sudoku's Hidden Rule",
+      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "HN | cyrusjavan.com",
+      "time": "2026-11-30T03:49:48",
+      "content": "Score: 211 | Comments: 86",
+      "comments": []
+    },
+    {
+      "title": "Our small team launched our game on Steam, iOS and Android in the same month with a $0 marketing budget. Here's what actually happened.",
+      "link": "https://www.reddit.com/r/gamedev/comments/1y8xg5c/our_small_team_launched_our_game_on_steam_ios_and/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-30T03:16:58",
+      "content": "We're a small indie studio in Japan. Our first game is a reverse roguelike where you play the dungeon instead of the hero. It went into Steam Early Access in October, then came out on Android and iOS in November. Some honest notes for anyone planning something similar: **1. Shipping on three store",
+      "comments": [
+        {
+          "author": "RiceVillageDev",
+          "text": "Thanks for the Nominations tip, I had no idea that existed. One thing to add for anyone shipping on iOS as a solo dev or small team: the EU Digital S"
+        },
+        {
+          "author": "codehawk64",
+          "text": "Is it a paid game or free for mobile ?"
+        },
+        {
+          "author": "exec-nyan",
+          "text": "Did you hire an specialized agency for localization? Let's say I want to support CJK, do you have an estimate for the cost for something like Plants v"
+        }
+      ]
+    },
+    {
+      "title": "Question for Indie Devs, Where Do You Get Your Assets From?",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1y8wiu9/question_for_indie_devs_where_do_you_get_your/",
+      "source": "Reddit | unrealengine",
+      "time": "2026-11-30T02:31:23",
+      "content": "I'm currently working on my first horror game in UE5, completely on my own. Since I'm not an artist and I'm working with a pretty tight budget, I get most of my assets from FAB, Sketchfab, and other websites. In most cases, I download free assets from FAB, but I've also paid for a bunch of assets,",
+      "comments": [
+        {
+          "author": "MarcusBuer",
+          "text": "Humble bundle, itch.io, fab and unity asset store You don't have to give credit unless the asset license says so. For attribution: [https://wiki.cre"
+        },
+        {
+          "author": "PocketStudio",
+          "text": "Credit where the licence asks for it. The Fab EULA says you don't have to credit the publisher for assets under the Standard License. CC BY items, whe"
+        },
+        {
+          "author": "Shiznanners",
+          "text": "I highly suggest learning to make your own art, it’s an extraordinarily important aspect of game dev, and even more important in a world of asset flip"
+        }
+      ]
+    },
+    {
+      "title": "How to achieve a thick, viscous liquid pouring effect in Unity?",
+      "link": "https://www.reddit.com/r/gamedev/comments/1y8wb5o/how_to_achieve_a_thick_viscous_liquid_pouring/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-30T02:21:12",
+      "content": "I'm reposting this in hopes of gathering more insights. If anyone has experience with this, I’d really appreciate your advice! \\-------------------------------------------------------------------------------------------------------------- I'm trying to recreate the effect shown in this vide",
+      "comments": [
+        {
+          "author": "TheOtherZech",
+          "text": "If you're pouring the same amount of fluid into the same container at the same rate every time, you could probably use an Alembic cache. If you want t"
+        },
+        {
+          "author": "_KoingWolf_",
+          "text": "The cylinder must remain unharmed."
+        },
+        {
+          "author": "jl2l",
+          "text": "https://youtu.be/O7q52WxYZN8?is=j8uT4oOCK6ytIkEo"
+        }
+      ]
+    },
+    {
+      "title": "English → German & Native Hungarian Game Localization ($25 / 1,500 words | Fast Turnaround)",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1y8vqu4/english_german_native_hungarian_game_localization/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2026-11-30T01:53:32",
+      "content": "/r/gameDevClassifieds/comments/1y8vmko/english_german_native_hungarian_game_localization/",
+      "comments": []
+    },
+    {
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "source": "HN | umr.io",
+      "time": "2026-11-30T01:40:11",
+      "content": "Score: 77 | Comments: 23",
+      "comments": []
+    },
+    {
+      "title": "Building Capture The Flag and playing it in our game for the first time! (UE 5.3)",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1y8umqh/building_capture_the_flag_and_playing_it_in_our/",
+      "source": "Reddit | unrealengine",
+      "time": "2026-11-30T00:59:01",
+      "content": "https://www.youtube.com/watch?v=D6Mp2ALcZs4&t=",
+      "comments": []
+    },
+    {
+      "title": "Made a video explaining how the World Aligned Texture node works",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1y8umfb/made_a_video_explaining_how_the_world_aligned/",
+      "source": "Reddit | unrealengine",
+      "time": "2026-11-30T00:58:38",
+      "content": "A lot of people use the World Aligned Texture node as a black box, so I wanted to show what's actually going on inside. I rebuilt it from scratch in the material editor and animated some of the math with Manim to make it more visual. Short version: you use world position instead of UVs, it stretche",
+      "comments": []
+    },
+    {
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "link": "https://health.clevelandclinic.org/ozempic-babies",
+      "source": "HN | health.clevelandclinic.org",
+      "time": "2026-11-29T23:42:42",
+      "content": "Score: 210 | Comments: 173",
+      "comments": []
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "HN | joshuawolk.com",
+      "time": "2026-11-29T23:39:37",
+      "content": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...",
+      "comments": []
+    },
+    {
+      "title": "I missed 90s NetMech so much I started building a MechWarrior tribute in Godot",
+      "link": "https://www.reddit.com/r/godot/comments/1y8sw0j/i_missed_90s_netmech_so_much_i_started_building_a/",
+      "source": "Reddit | godot",
+      "time": "2026-11-29T23:38:33",
+      "content": "https://v.redd.it/3c0h6cen0n4i1",
+      "comments": [
+        {
+          "author": "F1B3R0PT1C",
+          "text": "I like big stompy robot!"
+        },
+        {
+          "author": "mofo_mojo",
+          "text": "nice! I'm doing something very similar! but not to this level yet. Looking forward to playing"
+        },
+        {
+          "author": "wizzard_rick",
+          "text": "https://reddit.com/link/19tejwgw8jgrk/video/lp7zoa491p4i1/player I like mechs too. I started building a prototype in the spring, but then I got swamp"
+        }
+      ]
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "source": "HN | bioengineer.org",
+      "time": "2026-11-29T23:36:54",
+      "content": "Score: 94 | Comments: 28",
+      "comments": []
+    },
+    {
+      "title": "Self-hosted software development factory",
+      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "source": "HN | kudmitry.com",
+      "time": "2026-11-29T23:36:19",
+      "content": "Score: 181 | Comments: 74",
+      "comments": []
+    },
+    {
+      "title": "Post-quantum encryption adoption",
+      "link": "https://radar.cloudflare.com/post-quantum",
+      "source": "HN | radar.cloudflare.com",
+      "time": "2026-11-29T23:31:48",
+      "content": "Score: 257 | Comments: 125",
+      "comments": []
+    },
+    {
+      "title": "[For Hire] I will sculpt you a 3D Character",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1y8sp0x/for_hire_i_will_sculpt_you_a_3d_character/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2026-11-29T23:29:24",
+      "content": "https://www.reddit.com/gallery/1y8sp0x",
+      "comments": []
+    },
+    {
+      "title": "Banned from Google?",
+      "link": "https://bannedfromgoogle.com/",
+      "source": "HN | bannedfromgoogle.com",
+      "time": "2026-11-29T23:02:27",
+      "content": "Score: 551 | Comments: 275",
+      "comments": []
+    },
+    {
+      "title": "So much 3D AI crap on the Asset Store",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1y8s1d9/so_much_3d_ai_crap_on_the_asset_store/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-29T22:58:34",
+      "content": "Most of the new 3D assets are AI (labeled or not). You gotta be very patient to explore all the new assets in hopes to find something good on the new releases. I force myself to do it in case a gem drops but it's getting more and more flooded with crap. Seriously still no AI filter?",
+      "comments": [
+        {
+          "author": "Wild_Caribou",
+          "text": "I don't buy from after 2024 just to be safe 🫤"
+        },
+        {
+          "author": "andreysc7",
+          "text": "Its 1:16 AM and still working on my next release (optimized mobile assets) :) made from scratch, of course The only frustrating thing for me is that"
+        },
+        {
+          "author": "DPTGames",
+          "text": "I've spent a good amount of time making an in depth firearms system package with 6 fully functional handmade models and then saw someone has made one"
+        }
+      ]
+    },
+    {
+      "title": "AVA - Angels vs Angels – Team Shooter in a Cathedral | Unreal Engine 5",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1y8qvdy/ava_angels_vs_angels_team_shooter_in_a_cathedral/",
+      "source": "Reddit | unrealengine",
+      "time": "2026-11-29T22:05:30",
+      "content": "https://youtube.com/watch?v=roAtvXgbYZc&si=8apLcJmQ6L8zVTt8",
+      "comments": []
+    },
+    {
+      "title": "Free Unity/Shader Tutorials",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1y8qmva/free_unityshader_tutorials/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-29T21:55:29",
+      "content": "https://i.redd.it/fzjv4d9dhm4i1.png",
+      "comments": [
+        {
+          "author": "Discordbothost",
+          "text": "A tutorial on debugging a magenta material would be handy. Start with a tiny URP scene and one custom shader, break it on purpose, then show where the"
+        },
+        {
+          "author": "actually_Championshi",
+          "text": "Bitpacking tutorials from someone who clearly knows their stuff, this is the kind of resource the Unity community has been starving for."
+        }
+      ]
+    },
+    {
+      "title": "how do i make this stupid shader transparent?",
+      "link": "https://www.reddit.com/r/godot/comments/1y8p5nw/how_do_i_make_this_stupid_shader_transparent/",
+      "source": "Reddit | godot",
+      "time": "2026-11-29T20:51:16",
+      "content": "https://i.redd.it/9769yggi6m4i1.png",
+      "comments": [
+        {
+          "author": "bean-d1p",
+          "text": "https://preview.redd.it/wbqnfcuf8m4i1.jpeg?width=410&format=pjpg&auto=webp&s=77f651bf672c6d83da922fb18a54f2b7a6696ddf"
+        },
+        {
+          "author": "Live-Common1015",
+          "text": "ALPHA = ALPHA \\* alpha\\_value?"
+        },
+        {
+          "author": "PaulStormChaser",
+          "text": "https://preview.redd.it/pzqvwmx1fm4i1.png?width=500&format=png&auto=webp&s=4754c5f375436b2f42a366c7f0b86ddbb604b6ec"
+        }
+      ]
+    },
+    {
+      "title": "[PAID] 14 Fresh GameDev Jobs – Voodoo, Nekki, Tripledot Studios, Joyteractive & more",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1y8ow94/paid_14_fresh_gamedev_jobs_voodoo_nekki_tripledot/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2026-11-29T20:40:18",
+      "content": "/r/gameDevClassifieds/comments/1y8otpj/paid_14_fresh_gamedev_jobs_voodoo_nekki_tripledot/",
+      "comments": []
+    },
+    {
+      "title": "Dynamic motion synthesis ragdoll",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1y8ohlz/dynamic_motion_synthesis_ragdoll/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-29T20:23:23",
+      "content": "https://v.redd.it/jap3v2aurl4i1",
+      "comments": [
+        {
+          "author": "JoeyMallat",
+          "text": "Are you selling this as an asset? It looks amazing"
+        },
+        {
+          "author": "MattTreck",
+          "text": "“We have Euphoria at home” jk - this looks dope!"
+        },
+        {
+          "author": "Agitated_Dirt6665",
+          "text": "Game or asset? impressive either way"
+        }
+      ]
+    },
+    {
+      "title": "I’m making a physics puzzle game where you can literally steal properties like bounciness, weight, or slipperiness from one object and give them to another.",
+      "link": "https://www.reddit.com/r/indiegames/comments/1y8oboi/im_making_a_physics_puzzle_game_where_you_can/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-11-29T20:16:32",
+      "content": "https://v.redd.it/peglp54wzl4i1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "FermiumOoze",
+          "text": "I love the idea, clever."
+        },
+        {
+          "author": "OkSuggestion6525",
+          "text": "**Game:** Project: Rewrite **Steam:** [https://store.steampowered.com/app/4825830/Project\\_Rewrite/](https://store.steampowered.com/app/4825830/Proj"
+        }
+      ]
+    },
+    {
+      "title": "How could I stop this from happening when I play a scene?",
+      "link": "https://www.reddit.com/r/godot/comments/1y8o1g3/how_could_i_stop_this_from_happening_when_i_play/",
+      "source": "Reddit | godot",
+      "time": "2026-11-29T20:04:46",
+      "content": "https://v.redd.it/qle1t4sjwl4i1",
+      "comments": [
+        {
+          "author": "Ry645",
+          "text": "Save and apply the transform information of the bones via the remote inspector on the left, after they’ve settled. If this doesn’t work then the best"
+        },
+        {
+          "author": "BrastenXBL",
+          "text": "You could try waiting on assigning the SkeletonModificationStack2D . But `$Skeleton2D.get_modification_stack().enable = false` should stop it from exe"
+        },
+        {
+          "author": "NatiM6",
+          "text": "So I know nothing about jiggle bones, but this looks like a post-initialization transform, that is, you spawn the object in some origin coordinates, c"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "HN | twitter.com",
+      "time": "2026-11-29T19:54:02",
+      "content": "Score: 431 | Comments: 376",
+      "comments": []
+    },
+    {
+      "title": "Did you wondering what will be if someone add tank in a horror game?",
+      "link": "https://www.reddit.com/r/indiegames/comments/1y8mtz0/did_you_wondering_what_will_be_if_someone_add/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-11-29T19:14:49",
+      "content": "https://v.redd.it/oh4p19chpl4i1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "Exotic-Log8022",
+          "text": "is that a leopard 2a4?"
+        },
+        {
+          "author": "OMFGames-",
+          "text": "snakes? on a plane?"
+        }
+      ]
+    },
+    {
+      "title": "[FOR HIRE] Hard Surface artist available for freelance work or or long term projects in games and animation. If you're interested reply on thread or DM me.",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1y8mk7p/for_hire_hard_surface_artist_available_for/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2026-11-29T19:03:58",
+      "content": "https://www.reddit.com/gallery/1y8mk7p",
+      "comments": []
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "HN | jannis.io",
+      "time": "2026-11-29T18:35:02",
+      "content": "Score: 830 | Comments: 357",
+      "comments": []
+    },
+    {
+      "title": "Underrated reasons to be thankful VI",
+      "link": "https://dynomight.net/thanks-6/",
+      "source": "HN | dynomight.net",
+      "time": "2026-11-29T18:03:47",
+      "content": "Score: 183 | Comments: 60",
+      "comments": []
+    },
+    {
+      "title": "I looked up the most-watched YouTube video for each of 2026's 100 most-reviewed indie games. 38 weren't in English, and 7 of the top 10 don't even say the game's name.",
+      "link": "https://www.reddit.com/r/gamedev/comments/1y8l2pq/i_looked_up_the_mostwatched_youtube_video_for/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-29T18:03:35",
+      "content": "I make small web games and I'm about to send Steam keys to YouTubers for the first time. Every guide says \"contact creators\". None of them says which creators, or what those creators actually upload. So I checked what happened for the indie games that did well this year. This took way longer than I",
+      "comments": [
+        {
+          "author": "Robotism",
+          "text": "This may be more useful for streamers than gamedevs"
+        },
+        {
+          "author": "Ok_Giraffe3416",
+          "text": "the 10 day median matches what ive seen, the video that mattered usually came after launch not before. the non english part is the underrated bit imo,"
+        },
+        {
+          "author": "Streamerloom",
+          "text": "This is really useful data, especially your finding that 38 of the 98 top videos weren't in English. That's a strong argument for adding Spanish, Port"
+        }
+      ]
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "HN | expressvpn.com",
+      "time": "2026-11-29T17:26:09",
+      "content": "Score: 242 | Comments: 127",
+      "comments": []
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "source": "HN | arxiv.org",
+      "time": "2026-11-29T17:12:02",
+      "content": "Score: 230 | Comments: 73",
+      "comments": []
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "HN | bencane.com",
+      "time": "2026-11-29T17:02:54",
+      "content": "Score: 401 | Comments: 96",
+      "comments": []
+    },
+    {
+      "title": "My friend secretly made a physics-based horse in our game and revealed it to me",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1y8fahk/my_friend_secretly_made_a_physicsbased_horse_in/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-29T13:57:34",
+      "content": "https://v.redd.it/16ku84004k4i1",
+      "comments": [
+        {
+          "author": "Wigs123455",
+          "text": "I like the eyes, they're very realistic"
+        },
+        {
+          "author": "Roll-Roll-Roll",
+          "text": "![gif](giphy|jyZHrwwVJZRGU)"
+        },
+        {
+          "author": "ARKdb",
+          "text": "Im not a ragdoll physics lover but man does that horse look like stupid fun. Im pretty sure theres a game right there without anything else"
+        }
+      ]
+    },
+    {
+      "title": "How to control speed over time ?",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1y8a12w/how_to_control_speed_over_time/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-29T08:46:53",
+      "content": "https://i.redd.it/xyaqdb8ili4i1.png",
+      "comments": [
+        {
+          "author": "KptEmreU",
+          "text": "Honestly I enjoyed seeing this naive question being asked here , this day and age. Reminded me of old good days."
+        },
+        {
+          "author": "Molehole",
+          "text": "Time.deltaTime gives you time since last Update(). You can in an update function add Time.deltaTime in a float variable and then that tells you how m"
+        },
+        {
+          "author": "Soraphis",
+          "text": "Create a variable of type \"AnimationCurve\" use it's evaluation function to pass in time and read out it's value and use it as speed. Now you have al"
+        }
+      ]
+    },
+    {
+      "title": "Why MySQL OR is slower than IN",
+      "link": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
+      "source": "HN | percona.com",
+      "time": "2026-11-28T12:21:31",
+      "content": "Score: 18 | Comments: 8",
+      "comments": []
+    },
+    {
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "link": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "source": "HN | cetra3.github.io",
+      "time": "2026-11-28T09:42:09",
+      "content": "Score: 83 | Comments: 15",
+      "comments": []
+    },
+    {
+      "title": "So, how fast is numerical computation in Lean?",
+      "link": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+      "source": "HN | robertboy18.github.io",
+      "time": "2026-11-28T07:28:36",
+      "content": "Score: 12 | Comments: 0",
+      "comments": []
+    },
+    {
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "link": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "source": "HN | maritime-executive.com",
+      "time": "2026-11-28T01:08:30",
+      "content": "Score: 18 | Comments: 5",
+      "comments": []
+    },
+    {
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "link": "https://hyperties.org/machine/games/zork/",
+      "source": "HN | hyperties.org",
+      "time": "2026-11-28T00:25:06",
+      "content": "Score: 44 | Comments: 3",
+      "comments": []
+    },
+    {
+      "title": "So, I rewrote my game in C3",
+      "link": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "source": "HN | madrigalgames.com",
+      "time": "2026-11-27T20:29:30",
+      "content": "Score: 118 | Comments: 25",
+      "comments": []
+    },
+    {
+      "title": "Release candidate: Godot 4.8 RC 1",
+      "link": "https://www.reddit.com/r/godot/comments/1y714zs/release_candidate_godot_48_rc_1/",
+      "source": "Reddit | godot",
+      "time": "2026-11-27T19:00:16",
+      "content": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1/",
+      "comments": [
+        {
+          "author": "isaelsky21",
+          "text": "Noice!"
+        },
+        {
+          "author": "sry295",
+          "text": "Melvor Idle 2? I play this game. didn't know it made with godot. godot is so popular now."
+        },
+        {
+          "author": "bingeboy",
+          "text": "It’s out? Nice. 👍 props to all the contributors and code reviewers"
+        }
+      ]
+    },
+    {
+      "title": "How to Brew Solar Powered Coffee",
+      "link": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "source": "HN | solar.lowtechmagazine.com",
+      "time": "2026-11-27T17:07:31",
+      "content": "Score: 65 | Comments: 36",
+      "comments": []
+    },
+    {
+      "title": "Post Mortem: My first Steam release, 10,000 copies sold, and lessons learned in the first two weeks",
+      "link": "https://www.reddit.com/r/gamedev/comments/1y5tpun/post_mortem_my_first_steam_release_10000_copies/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-26T06:08:56",
+      "content": "I released my first Steam game two weeks ago. I've made a few free browser games over the years, but this was my first attempt at actually selling one. The game is a long-form incremental auto-battler, developed solo and released in Early Access. I went into the release with very little knowledge o",
+      "comments": [
+        {
+          "author": "MrChau1",
+          "text": "Congrats! 62h median playtime must be a great game!"
+        },
+        {
+          "author": "galantrixgames",
+          "text": "Congratulations for the successful launch! What you said here: \"I've seen several variations of this pattern. Players leave negative reviews and then"
+        },
+        {
+          "author": "couldgiveaflyingfck",
+          "text": "I have 2 games on Steam and have sold around 2800 units between the two title the last time I looked at the numbers yesterday afternoon. AI projectio"
+        }
+      ]
+    },
+    {
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "source": "HN | governor.ny.gov",
+      "time": "2026-11-24T21:49:50",
+      "content": "Score: 146 | Comments: 100",
+      "comments": []
+    },
+    {
+      "title": "Mass Destruction of Weapons",
+      "link": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "source": "HN | computer.rip",
+      "time": "2026-11-23T19:17:04",
+      "content": "Score: 72 | Comments: 31",
+      "comments": []
+    },
+    {
+      "title": "Indie Games Discord Server!",
+      "link": "https://www.reddit.com/r/indiegames/comments/1y2visb/indie_games_discord_server/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-11-22T18:00:13",
+      "content": "https://discord.gg/Ufs7DjnwQ2",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        }
+      ]
+    },
+    {
+      "title": "Godot Showreel 2026",
+      "link": "https://www.reddit.com/r/godot/comments/1y0bgwh/godot_showreel_2026/",
+      "source": "Reddit | godot",
+      "time": "2026-11-19T15:00:21",
+      "content": "https://godotengine.org/article/godot-showreel-2026/",
+      "comments": [
+        {
+          "author": "AdminClown",
+          "text": "Dirtnap disclose AI use. Are mods going to remove this post?"
+        },
+        {
+          "author": "Raagnaar",
+          "text": "Thanks for including our game, [Good Luck, Little Truck!](https://store.steampowered.com/app/2388350/Good_Luck_Little_Truck/)"
+        },
+        {
+          "author": "Fowl-Byte",
+          "text": "I submitted my game as well, but it didn't make it in. No hard feelings though, the games on display here are amazing. Good job to everyone involved!"
+        }
+      ]
+    },
+    {
+      "title": "We're looking for new moderators",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1xzd254/were_looking_for_new_moderators/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-18T11:36:38",
+      "content": "Hello everyone! Together, with you guys (thanks to all of your reports) we've tried our best to keep this sub as clean as we can from rule-breaking and toxicity. This past year, together with our updated automated systems we've taken (at the time of writing) over 23,000 moderator actions and sent",
+      "comments": [
+        {
+          "author": "SantaGamer",
+          "text": "I'd be interested. UTC +2"
+        },
+        {
+          "author": "Commercial-Piano-410",
+          "text": "Interested, UTC +1"
+        },
+        {
+          "author": "FrostWyrm98",
+          "text": "I would be interested, long time member and moderator of a 50K member sub going on 3-4 years now. All I do is review posts, mail, and comments for tha"
+        }
+      ]
+    },
+    {
+      "title": "Unite Tokyo Keynote and Roadmap are streaming live on YouTube (Nov 16 PT / Nov 17 JST)",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1xvcmvy/unite_tokyo_keynote_and_roadmap_are_streaming/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-13T16:37:58",
+      "content": "https://v.redd.it/llkl04c3re1i1",
+      "comments": [
+        {
+          "author": "Broken-Fog-2794",
+          "text": "very cool; let's hope they'll address the Saudi purchase fears"
+        },
+        {
+          "author": "timee_bot",
+          "text": "View in your timezone: [Monday, Nov 16 at 5:00 PM PST][1] [Monday, Nov 16 at 6:15 PM PST][2] [1]: https://timee.io/20261117T0100?tl=Unite+Tokyo"
+        }
+      ]
+    },
+    {
+      "title": "I interviewed the former Technical Director of Rockstar Games and the developer of the GTA games!",
+      "link": "https://www.reddit.com/r/gamedev/comments/1xq7u15/i_interviewed_the_former_technical_director_of/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-07T14:36:28",
+      "content": "https://x.com/andersonburak/status/2118984853412622466",
+      "comments": [
+        {
+          "author": "Klightgrove",
+          "text": "https://preview.redd.it/1sn4ol2j880i1.png?width=167&format=png&auto=webp&s=92e41ac3c607975bcca76a90b725efde1f56ccc7 Added to the highlights. Also poi"
+        },
+        {
+          "author": "cremvursti",
+          "text": "I feel like Obbe has already spoken at length about his time with Rockstar and we aren't really finding any new info from this type of interview. Gi"
+        },
+        {
+          "author": "Somepotato",
+          "text": "For an interview with a technical director on gamedev, very few of these questions actually talk about the technical aspects of the games."
+        }
+      ]
+    },
+    {
+      "title": "Please report all these AI slop posts",
+      "link": "https://www.reddit.com/r/indiegames/comments/1xip8l2/please_report_all_these_ai_slop_posts/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-10-29T16:46:09",
+      "content": "I’m not here to debate the ethics of AI. Games that use Generative ai for artwork, visuals, music, and capsule images are banned on this sub, and have been for quite a while. Every day there are dozens of low effort, AI slop “games” posted and downvoted to hell. Just downvoting does not stop this pr",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "TheLastCraftsman",
+          "text": "I just browsed through and reported a bunch of them earlier today. Was thinking to myself \"I wonder if I'm bothering the mods too much with all these"
+        },
+        {
+          "author": "Doomgriever",
+          "text": "![gif](giphy|11tRBTlIlmb10k) Me at least 50 times a day in all indie subs 👌 (and thank you for your service!)"
+        }
+      ]
+    },
+    {
+      "title": "- ATTENTION: READ ME - Job Board: Rules & Guidelines",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/xdpu98/attention_read_me_job_board_rules_guidelines/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2022-09-14T02:22:05",
+      "content": "***Scroll down to see the job board rules under the existing updates*** \\---- **UPDATE 2022-09-13** **ATTENTION ALL ARTISTS AND ASSET SELLERS/GAME PROMOTERS**. This is a job board for those looking for work in the game industry or posting jobs related to the game industry. **THIS IS NOT** [Starvi",
+      "comments": [
+        {
+          "author": "hsandt",
+          "text": "Hey, I'm new here and I noticed in Rule 3. that you mention \"gameDevClassifieds\" but the sentence makes it sound like you mean \"this subreddit\" aka \"g"
+        },
+        {
+          "author": "None",
+          "text": "[removed]"
+        },
+        {
+          "author": "OutrageousLadder7065",
+          "text": "Are indi game developers encouraged not to reach out to these artists? I'm just curious as a indie game developer looking for artists right now in the"
+        }
+      ]
+    },
+    {
+      "title": "翻开 2027， 值得入手的新年日历推荐",
+      "link": "https://sspai.com/post/119264",
+      "source": "少数派",
+      "time": "Wed, 25 Nov 2026 17:48:34 +0800",
+      "content": "按照中国的农历纪年法，2027年是羊年，《说文解字》说「羊，祥也」。《诗经・小雅・无羊》云「尔羊来思，其角濈濈」，写羊群缓缓归野，安然相聚，恰合丁未岁的平和气象。一只吉羊，一册日历，便是收纳这一年日常 ...查看全文",
+      "comments": []
+    },
+    {
+      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
+      "link": "https://sspai.com/post/119563",
+      "source": "少数派",
+      "time": "Thu, 26 Nov 2026 15:00:00 +0800",
+      "content": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。查看全文",
+      "comments": []
+    },
+    {
+      "title": "我用AI做了一张两千年的中国历史地图",
+      "link": "https://sspai.com/post/117510",
+      "source": "少数派",
+      "time": "Thu, 26 Nov 2026 11:13:53 +0800",
+      "content": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。查看全文",
+      "comments": []
+    },
+    {
+      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
+      "link": "https://sspai.com/post/119560",
+      "source": "少数派",
+      "time": "Thu, 26 Nov 2026 08:08:07 +0800",
+      "content": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文",
+      "comments": []
+    },
+    {
+      "title": "合力一击，无所不用其极 | 和薄彩生一起盘点《影之刃零》音乐的精彩瞬间",
+      "link": "https://www.gcores.com/videos/222855",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 18:23:55 +0800",
+      "content": "重轻老师对话《影之刃零》配乐薄彩生，逐轨剖开白赤练、榕树连战的 BOSS 战配乐，探讨乐谱如何平衡战斗压迫感与演奏可行性，细细梳理曲目里的编曲巧思与高能瞬间。咪咕游戏x机核x灵游坊联合出品，本期视频我们一同感受东方武侠配乐独有的张力，一次聊透创作取舍与幕后巧思！",
+      "comments": []
+    },
+    {
+      "title": "聊聊在北京租房的感受，录音笔VOL.835",
+      "link": "https://www.gcores.com/radios/222853",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 17:47:48 +0800",
+      "content": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+      "comments": []
+    },
+    {
+      "title": "合作经营模拟《鲨鱼超市》今日正式发售",
+      "link": "https://www.gcores.com/articles/222848",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 15:07:35 +0800",
+      "content": "《鲨鱼超市》今日正式发售！这款由stre1itzia与Andryash联合开发、Polden Publishing发行的多人合作经营模拟游戏，已于北京时间11月27日0:00在Steam正式解锁，支持最多4人在线组队。原价42元，首发8折特惠。售价21.39元的支持者礼包同步上线，内含3款外观皮肤。 珊瑚礁旁有一家破旧的水下超市，它的新主人有牙齿，也戴海豚面具。你和朋友们化身伪装成友好海豚的鲨鱼，一边招呼懵懂的小鱼顾客，一边在暗处计划另一件事。规矩简单得近乎荒诞。一只鲨鱼守收银台，一只负责补货上架，一只给路过的鲸鱼刷洗肚皮和鱼鳍，直到它们闪闪发光。货架上的贝壳、海藻和鱼虫摆得越满，桌子上的收获就越多。而当鱼警的鼻子凑近你的生意，你总有办法让他们闭嘴。 各司其职的掩护之下，真正的主菜在地下室。掳走顾客，用球棒和鱼竿处理掉多余的麻烦，再把战利品做成珍馐佳肴。楼上照常营业，楼下照常开席。多人合作需要联机服务器撑腰，单人模式则能完整通关，一个人也能把这家店开起来。核心特色深海伪装：戴上海豚面具，挑顶帽子，抹上迷彩漆，然后对每一条游过的小鱼露出营业微笑。在这片卡通化的珊瑚礁上，小鱼们信海豚，信得毫无戒心。分工合作：和同伴把班次排开。一只鲨鱼守着收银台，顺手把货架补满；一只负责打扫，给鲸鱼刷洗得干干净净；总得有人抽空出去，带点货回来。鱼摊生意：用球棒或鱼竿把顾客请到一边，找零时递出假钞。等虎鲸警察开始疑神疑鬼，就往他们身上塞点违禁品，让他们自己把注意力挪开。 贿赂大鱼：接下任务，去打点这片海域最有分量的几条鱼，把鲨鱼家族的势力一步步撑起来。名单上的人越多，这门生意就越稳。 自动化扩张：重新刷墙，挂上霓虹灯，一路升级鲸鱼洗浴设备，直到它自己就能转起来。螃蟹会替你捡垃圾，剩下的时间全留给狩猎。当洗浴装置自己转起来，后厨的产能才跟得上。《鲨鱼超市》现已正式登陆Steam，首发8折特惠。支持者礼包同步上线，内含3款外观皮肤，其中那把皮革握柄铂金球棒，用途写得很清楚：客户关系维护。想要撑起门面，那套烫金桃花心木办公桌也一并备好。现在就前往Steam商店页购买，拉上好友一起把这家超市开起来。游戏现已支持简体中文界面，无论是四人组队还是独自solo，都能在这片珊瑚礁上玩上一阵。和朋友分工轮班，你负责招呼客人，他负责后厨，剩下那位去应付鱼警。 记得保持微笑，只是别笑得太开。牙齿露出来的那一刻，生意就换了一种做法。首发8折还在，叫上朋友，今晚这桌客人就等你们上菜了。",
+      "comments": []
+    },
+    {
+      "title": "多人深海恐怖生存游戏《潜渊症》“港以为家”DLC将于12.2发布",
+      "link": "https://www.gcores.com/articles/222842",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 12:46:44 +0800",
+      "content": "Daedalic Entertainment 欣然宣布，《潜渊症》即将推出的“港以为家”DLC第三期开发者日志现已上线。DLC将于12月2日推出，开发者 FakeFish 与 Undertow Games 将带玩家进一步了解神秘的“遗族”派系，以及他们的故事、外观设计与技术。 《潜渊症》Steam地址：https://store.steampowered.com/app/602960/《潜渊症》“港以为家”DLC Steam地址：https://store.steampowered.com/app/3714450/Barotrauma__Home__Harbor_Expansion/观看《潜渊症》“港以为家”DLC第三期开发者日志： &lt;内嵌内容，请前往机核查看&gt;“遗族”是欧罗巴最初的派系之一，与木星人民运动和欧罗巴联盟齐名。他们在地球失联前后神秘消失，没有留下尸体，也没有任何暴力冲突的迹象。而在“港以为家”DLC中，他们突然重现，玩家也因此被卷入其中。本期开发者日志还介绍了该派系背后的设计理念，包括其 NASA 朋克风格的美术方向、全新的高风险高回报能源装置“奇点反应堆”，以及他们用于强化自身和役使生物的赛博格技术。奇点反应堆能够为“遗族”耗能更高的设备提供动力。 “港以为家”DLC将为这款广受好评的科幻潜艇模拟游戏加入玩家专属前哨站。玩家可以拥有、建造、定制、管理并保卫自己的家园。DLC还将引入神秘的技术官僚派系“遗族”，带来全新的故事、玩法、背景设定、武器与潜艇。“港以为家”DLC将于12月2日推出。面向所有玩家的免费更新将于今日上线，为游戏本体增加更多故事内容与玩法选择。",
+      "comments": []
+    },
+    {
+      "title": "《Hela：鼠鼠奇旅》\"游乐场\"深度解析视频发布",
+      "link": "https://www.gcores.com/articles/222841",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 12:42:47 +0800",
+      "content": "由 Windup Games 开发、Knights Peak 全球发行、Boltray Games 中国市场发行的治愈系冒险游戏《Hela：鼠鼠奇旅》近日发布全新深度解析视频，本期内容将聚焦游戏中充满乐趣的\"游乐场\"式玩法——除了通过微小善举恢复大地和谐的暖心故事之外，游戏还呈现为一个广阔的开放式游乐场，遍布任务、趣味挑战和互动物件，等待玩家尽情探索。 &lt;内嵌内容，请前往机核查看&gt;《Hela：鼠鼠奇旅》将于 2026年12月1日 正式发售，PC平台将推出数字版，玩家可通过Steam和Epic平台体验这场充满温情与奇幻色彩的冒险。 一封求助信寄到女巫小屋，或许就会让她的微型鼠鼠魔宠们穿越森林，赶去帮助需要援手的生灵。一路上，哪怕只是一根低垂的树枝，对背着魔法青蛙背包的小鼠来说，也能变成一条捷径。在《Hela》里，用来赶路、完成任务的道具，都能衍生出全新的玩法。 搭配好友、唤出魔法灰影，再添一点奇思妙想，寻常动作也能充满新意。就拿滑翔来说吧——独自滑翔时，你可以悠哉漫游，饱览风光；不过，何不抓住好友或是自己的灰影，搭上一程？想来一场冒险？不妨大胆走上两位好友滑翔时拉紧的高空绳索！ 至于荡跃：这也是你借助青蛙背包四处探索的一种方式。若是约上几位好友，算准时机一起出动，那场面可就壮观了！吹泡泡本来是件挺悠闲的事儿……可当一只小鼠同时旋转，周围就变成了泡泡障碍赛场！踩着滑板下坡，简直不要太稳妥……什么？滑板竟然还能腾空飞起？你可以坐上木筏，顺流而下，欣赏美景……也能和好友在开阔水面上来一场速度与激情！ 这便是《Hela》这片鲜活乐园的绝妙之处：世界予你工具，好奇由你造趣。无论你是独自出发、借助创新的灰影系统召唤魔法分身来克服挑战，还是与朋友全程结伴同行——每一次踏上旅程，都是一份邀请。大胆尝试，随意发挥，静待惊喜发生！一段关于善意与陪伴的奇幻旅程在《Hela：鼠鼠奇旅》中，你将化身一只灵活小巧的老鼠，陪在一位善良而谨慎的女巫身边，守护她世代照料的土地。森林、草地、湿地与洞穴——各种环境，既可以独自探索，也可以结伴同行。女巫会为你备好一只注入魔力的背包。有了它，小鼠能走到更远、爬得更高，和世界互动的方式也会更新奇、也更惬意。 正式版支持四人跨平台联机，完整剧情均可合作体验场景探索、谜题挑战、完整剧情——所有冒险内容都支持合作，最多四人同行。本地分屏可以并肩同玩，线上也能跨平台联机。从旅程的第一程到最后一程，全程都有人相伴。 喜欢独自探索的玩家，也有专属玩法——独特的灰影系统。你可以召唤出自己的魔法分身，让它协助你解开谜题、跨过障碍。单人上路，同样有伴。2026年12月1日正式发售《Hela：鼠鼠奇旅》将于 2026年12月1日 正式发售，PC平台将推出数字版。登陆PC平台包括：Steam和Epic Games Store",
+      "comments": []
+    },
+    {
+      "title": "【会员抽奖】走位就是进攻！Roguelike策略战棋游戏《天外来袭》今日发售",
+      "link": "https://www.gcores.com/articles/222833",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 11:49:14 +0800",
+      "content": "发行商Gamirror Games今日宣布，像素风Roguelike策略战棋游戏《天外来袭》今日在Steam平台正式推出。操控三个勇士，步步为营，迎战天外大军！ &lt;内嵌内容，请前往机核查看&gt;本作由Hewer's Workshop开发，游戏把回合制战斗压缩成了一道道战术谜题 —— 玩家操控3名勇士上阵，移动本身就是攻击：勇士经过其他单位会与其交换位置，抵达终点后自动发动范围攻击。 走位既能救下友方，也能把敌人逼进死角，每个回合都是一套三步走完的流畅连招！ 《天外来袭》的世界观设定在一次覆盖全境的入侵：英雄、恶徒与传奇人物这些原本隔着天涯的角勇士，为了迎战天外来敌而团结御敌。 每解放一个区域，勇士就会获得若干新能力；与此同时，天外大军也会吸收战败方的力量，此后的战斗中每回合都会出现新的仆从，为它们的主宰助阵。重开一局时对手构成也随之改变。 试玩版在10月新品节中累计评价虽仅 48 条，却始终保持着 100% 的好评率，扎实的策略性与耐玩的重玩价值赢得玩家一致认可。正式版将带来更丰富的角色阵容、技能选择与难度挑战，为热衷策略思考的玩家提供持续进阶的烧脑乐趣。 &lt;内嵌内容，请前往机核查看&gt;",
+      "comments": []
+    },
+    {
+      "title": "《枪火重生》全新DLC“月海弦音”定档12月8日",
+      "link": "https://www.gcores.com/articles/222836",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 11:43:47 +0800",
+      "content": "11月27日，《枪火重生》开发团队公开了全新DLC“月海弦音”的最新宣传片。该DLC将于12月8日上线，带来浪谣、胧两位新英雄和四把新武器。同时，第九赛季“玄符造化”也将在同日通过本体免费更新开启。往Steam添加愿望单：https://store.steampowered.com/app/5301730/_/ 前往官网预约：https://qh.duoyi.com/dlc/yhxy/?f=gwzswtzxqy DLC“月海弦音”：新伙伴，新火力“月海弦音”目前已进入上线前的最后打磨阶段。两位新英雄各有不同的战斗方式，四把新武器也带来了新玩法。两位新英雄：浪谣弹指破阵，胧驾云挥月浪谣可以弹指射出穿透敌阵的音符，亦能拍手释放音符气泡，还可以将音律融入蓄力武器，让射击随着节拍律动。 胧可以驾云升空，从高处攻击敌人。她可以掷出耳佩化作幻月，并引动星辰降下成片星辉。 四把新武器烛萤（喷射器） 用蓄力激光命中敌人积攒能量，能量集满后召出流萤，织成光网攻击敌群。赤擎（狙击武器） 由枪体与浮游炮同时开火，能量充盈时，两者可合体为一门重炮。苍毫（法杖） 能唤出苍狼将军协同作战，能量蓄满后，苍狼将军会发动强力攻击，并强化其他召唤物。溶彩（冲锋枪） 射击时将颜料积攒进弹夹，换弹时掷出的弹夹会炸出彩色弹道，飞向敌人。 第九赛季“玄符造化”：搭配符术与云箓，拓展新构筑玄符降世，道衍造化。大道玄力落于世间，传闻其落纸为符，具有种种妙处；若得以寻获云箓，两者搭配更可衍化出玄奇伟力……玩家可以组合符术与云箓，进而搭配出丰富的战斗效果。 【05-第九赛季主宣图】冒险途中，玩家会遇到新加入的符术商人。他会提供各类符术和云箓，帮助玩家在局内成长。进入新房间时，还有机会触发特殊挑战，玩家需要尽快击败出现的特殊敌人，从而获得神秘奖励。 赛季奖励方面，本赛季将推出示缺与极光之蛊的专属皮肤。 【07-赛季皮肤-示缺】 此外，第五幕新地图“古燧烛洲”也将随此次更新开放。穿过终北雪山，玩家将在熔岩纵横的荒原上遭遇身披岩铠的怪物，并在云上浮岛迎战破云而出的紫金巨龙。现在前往Steam商店页将DLC加入愿望单或是在官网进行预约，在DLC上线后玩家将会收到第一时间通知。如果想获取更多关于新DLC或游戏最新消息，可留意枪火重生官方账号资讯动态！",
+      "comments": []
+    },
+    {
+      "title": "《巫师3：狂猎》重制版黑五促销现已开启，限时 4 折",
+      "link": "https://www.gcores.com/articles/222831",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 11:04:14 +0800",
+      "content": "《巫师3：狂猎》重制版已于北京时间 11 月 27 日凌晨 2 点正式开启黑五促销，玩家现可享 4 折优惠。所有已拥有《巫师3：狂猎》玩家均可免费升级，体验这款传奇角色扮演游戏的一系列现代化升级与改进。 内容速览 《巫师3：狂猎 — 重制版》带来全面升级与改进，包括：增强的画面与性能表现、改进后的战斗系统、重新设计的技能系统、全面升级的动画、跨平台模组支持，以及更多。 PC 版加入路径追踪技术，并针对 PS5 Pro 提供专属支持；同时推出原生 Nintendo Switch 2 版本，并支持 Nintendo Switch 2 的多项特色功能。 已在 GOG、Steam、Epic Games Store、PlayStation 5 和 Xbox Series X|S 平台拥有《巫师3：狂猎》的玩家均可免费升级。已在初代 Nintendo Switch 上拥有《巫师3：狂猎》的玩家，也可免费升级至 Nintendo Switch 2 版本。 《巫师3：狂猎 — 重制版》现也已登陆 Battle.net 和 Microsoft Store，其中 Microsoft Store 版本支持 Xbox Play Anywhere。 游戏包含广受好评的两部资料片——《石之心》与《血与酒》。 &lt;内嵌内容，请前往机核查看&gt;在屡获殊荣的《巫师3：狂猎》推出十余年后，玩家如今可以在《巫师3：狂猎》重制版中再次踏上旅程。重制版从画面与性能、游戏玩法、角色成长等多个方面对游戏进行了全面升级与现代化改进。现有玩家可免费升级至这一版本。无论是重温经典，还是首次踏上利维亚的杰洛特的史诗冒险，这都是绝佳的机会——并为即将在 2027 年推出的新资料片《旧时曲》做好准备。《巫师3：狂猎》重制版为《巫师3：狂猎》及两部广受好评的资料片《石之心》和《血与酒》带来了一系列升级与改进。即使此前仅拥有游戏本体的玩家，也可通过本次升级免费获得两部资料片。完整改动内容请参阅完整的更新说明。以下是重制版部分重要更新内容： 增强画面与性能表现：提升环境、NPC 与怪物的材质表现，大幅改善植被效果，并重新调整光照、渲染与光线追踪效果。 PC 路径追踪：结合《巫师3：狂猎》重制版的其他画面升级，路径追踪技术将带来迄今视觉表现最出色的《巫师3》体验。 PS5 Pro 支持：借助 PlayStation Spectral Super Resolution（PSSR）技术，开启光线追踪后仍可实现流畅的 60 帧游戏体验，呈现出色的视觉效果。性能模式搭配 VRR 时，帧率最高可达 90 FPS。 重新设计的技能系统：重新平衡能力与技能，并全面调整技能树，让角色成长系统更加现代化，为玩家提供更灵活的构筑选择，同时让不同技能对玩法产生更加显著的影响。 改进战斗系统：重新制作战斗动画，加入全新的终结技与自适应镜头，让战斗更加灵活、更具沉浸感与动感。 全面升级动画：杰洛特与萝卜均加入全新动画，为移动和探索带来更具动态感的表现。翻越障碍、攀爬梯子等动作也经过全面更新，整体体验更加流畅、自然。 跨平台模组支持：主机平台现已集成 Mod.io，让玩家能够通过跨平台模组创作并体验丰富的自定义内容。从全新任务、武器与装备，到平衡性调整等内容，模组将为玩家打造独一无二的《巫师3》体验提供更多可能。 焕新的用户界面：更新后的菜单让玩家可以更快捷地使用关键功能；任务与教程通知也经过重新设计，让新信息更加清晰简洁。 Nintendo Switch 2 特色功能：原生 Nintendo Switch 2 版本支持多种平台特色功能。玩家可通过体感操作瞄准十字弩、投掷炸弹、施放猎魔人法印、饮用魔药，以及控制萝卜加速或减速。陀螺仪瞄准进一步提升战斗中的操作精度，鼠标操作则提供了另一种游玩方式。此外，触摸屏功能可用于浏览地图和游戏菜单，也可用于游玩昆特牌。 上市预告片中使用、并专为《巫师3：狂猎》重制版推出而录制的《巫师3：狂猎》重制版管弦乐组曲也已正式发布。该组曲由 CD PROJEKT RED 的 P.T. Adamczyk 编曲，并由Vienna Synchron Orchestra演奏，将《巫师3：狂猎》中深受玩家喜爱的音乐重新编排为一首气势恢宏的管弦乐组曲。目前，该曲目及其音乐视频均已上线。《巫师3：狂猎》重制版由 CD PROJEKT RED 与 Yigsoft 团队紧密合作开发。已在 GOG、Steam、Epic Games Store、PlayStation 5 和 Xbox Series X|S 平台拥有《巫师3：狂猎》的玩家均可免费升级。Nintendo Switch 2 平台方面，所有已在初代 Nintendo Switch 上拥有《巫师3：狂猎》的玩家均可免费升级。《巫师3：狂猎》重制版",
+      "comments": []
+    },
+    {
+      "title": "多人合作狩猎模拟《嘎嘎猎杀组》试玩版现已开放",
+      "link": "https://www.gcores.com/articles/222829",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 11:01:21 +0800",
+      "content": "多人合作恶搞狩猎模拟游戏《嘎嘎猎杀组》试玩版今日开放！这款由Vampire Squid开发、Polden Publishing发行的物理狩猎模拟游戏，支持1-4人在线组队。预告片同步公开，镜头一路拍到森林最深处那些举着火把的家伙身上。 当鸭子终于端起枪，会发生什么？外星人绑走了爷爷心爱的山羊，还顺手辐射了整片森林，里面所有动物都失去了理智。而《嘎嘎猎杀组》讲的就是一群乡下鸭子开着皮卡车进山打猎的故事。爷爷的仇人还在森林里等着被追杀，问题是，谁先被自己的队友撞死。规则简单到近乎粗暴。一只鸭子负责开车，一只坐副驾举枪，一只站在车斗里扫射，第四只跑来跑去把猎物往车斗里装。油门踩下去，所有比你慢的东西都会被碾过，包括你的朋友。更妙的是战利品可以互相抛接着，一脚踢进车斗就算入账，但路上一个颠簸就可能让它飞出去，散落一地等你回头去捡。 每带回一只动物都变成现金，钱再变成火力，枪械和卡车都能一路升级。三种武器类型各有改装空间，普通的小型猎物轻松解决，真正的大猎物和辐射变异的Boss就得靠队友齐心协力。核心特色上车就猎：狩猎直接从卡车上开始，随进度推进逐步升级载具。路上撞个坑太猛，车斗里的战利品就会飞出去，所以一脚油门下去之前，先看看你的货还在不在。装货上车：把打到的猎物抛给队友，再一脚踢进车斗。小型猎物是快活的小事，大型猎物就得靠配合，谁负责追、谁负责打、谁负责装，得当场商量好。猎物换枪：每带回来一只动物都会变成现金，每一分钱都能换成火力。本次试玩版本提供三种武器类型，每一种都可以自由改装，钱该往哪儿花由你决定。 备战Boss：被辐射的Boss出手很重，开打之前先备好装备，再叫上队友一起收拾。试玩版本里有两个必须击败的Boss，外加一个可选的，挑战量刚好够小队热一次身。 鸭子胡闹：对队友嘎嘎叫两声，踹他们一脚，开车从他们身上碾过去，或者顺手点一根炸药棍。友情在这片森林里很脆弱，但狩猎的乐趣也因此变得难以言喻。本次试玩版本内容森林场景：试玩版本开放了游戏的首个地点森林。林中狩猎与林地载具驾驶的整套流程都能体验，走上一趟就知道这帮鸭子是怎么折腾这片林子的。武器与载具：试玩版本提供三种可自定义的武器类型，卡车载具同样可随进度升级，升级后的火力与运货能力直接决定你能带回多少猎物。Boss挑战：试玩版本包含两个必须击败的辐射Boss，以及一个可选Boss。分头准备，合围出手，一支鸭队能不能拿下，得看配合到不到位。",
+      "comments": []
+    },
+    {
+      "title": "【会员抽奖】物品修复游戏《拾光修复》现已正式发售",
+      "link": "https://www.gcores.com/articles/222784",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 09:20:00 +0800",
+      "content": "独立游戏工作室 Quite OK Games 欣然宣布，旗下温馨治愈的物品修复游戏《拾光修复》（Reshine）现已正式登陆 PC（Steam）、Nintendo Switch、Xbox Series X|S 及 PlayStation 5 平台。 在《拾光修复》中，玩家将亲身体验让被遗忘的古董重焕新生的完整过程。拆解物品，清除经年累积的污垢、锈迹与尘垢，修复各个零部件，再小心翼翼地将它们重新组装起来。 《拾光修复》旨在让玩家按照自己的节奏，尽情享受物品修复的过程。游戏没有需要取悦的顾客，没有需要经营的商店，没有需要反复刷取的技能树，也没有必须赶上的截止时间。你只需面对一件件被遗忘的旧物，亲自动手修复它们，享受看着旧物重新焕发光彩的满足感。 《拾光修复》由一支三人独立开发团队倾力打造，是一款凝聚了团队创造力、匠心与投入的作品。从画面中的细节设计，到富有真实操作感的修复机制，游戏的每一处体验都体现了团队自身的创作与构想。 在正式发售前，《拾光修复》在 Steam 上的愿望单数量已突破20万份。游戏公开试玩版也获得了玩家的热烈好评，累计收获近 500 条评测，好评率高达 97%，并在 Steam 新品节期间跻身试玩版游玩人数排行榜前 50 名。 《拾光修复》现已登陆以下平台： Steam (PC) PlayStation 5 Nintendo Switch Xbox Quite OK Games 是一家独立游戏工作室，致力于打造富有巧思、轻松惬意的游戏体验。《拾光修复》是团队的最新作品，以修复被遗忘的旧物、赋予它们第二次生命为核心，为玩家带来简单而纯粹的成就感。",
+      "comments": []
+    },
+    {
+      "title": "《战锤40K：战争黎明4》涂装工具试玩版现已在Steam免费上线",
+      "link": "https://www.gcores.com/articles/222820",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 27 Nov 2026 09:10:00 +0800",
+      "content": "Deep Silver与KING Art Games今日在Steam免费推出了《战争黎明》系列迄今功能最强大的自定义工具。通过《战锤40K：战争黎明4》涂装工具试玩版，玩家可以尽情发挥创意，自由定制四大标志性阵营的各类单位，打造独一无二的专属军队。所有涂装作品均可保存、分享，并直接导入将于12月3日发售的完整版游戏中。 高级涂装工具将桌面战棋的模型涂装乐趣带入数字战场，以前所未有的自由度，让你亲手打造每一个独具特色的单位，甚至连底漆都不用喷！本作首次在系列中实现了逐件自定义功能，玩家可以对每一件护甲和装备进行个性化调整，自由设置色彩、材质、贴花及战损效果。绝大多数单位均由100至200个独立部件构成，每一个部件都可自由定制，让每一处细节都由你掌控。 如果你希望更快地完成涂装，可以从数十种官方预设方案中选择心仪的涂装，也可以创建自己的专属配色方案，轻点几下，即可将其应用至整支军队。是让崭新的金属动力装甲闪耀着帝皇的荣光，还是让每一道划痕与磨损见证浴血奋战后的荣耀？一切由你决定。立即前往Steam免费下载《战锤40K：战争黎明4》涂装工具试玩版，与社区玩家分享你的杰作，为12月3日即将打响的战争做好准备！ 《战锤40K：战争黎明4》将于2026年12月3日发售，购买指挥官版的玩家可通过3天抢先体验资格，于11月30日提前部署。两个版本现已开放预购，并享9折优惠。",
       "comments": []
     },
     {
@@ -1031,27 +2055,6 @@
       ]
     },
     {
-      "title": "Release candidate: Godot 4.8 RC 1",
-      "link": "https://www.reddit.com/r/godot/comments/1y714zs/release_candidate_godot_48_rc_1/",
-      "source": "Reddit | godot",
-      "time": "2026-11-27T19:00:16",
-      "content": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1/",
-      "comments": [
-        {
-          "author": "isaelsky21",
-          "text": "Noice!"
-        },
-        {
-          "author": "sry295",
-          "text": "Melvor Idle 2? I play this game. didn't know it made with godot. godot is so popular now."
-        },
-        {
-          "author": "bingeboy",
-          "text": "It’s out? Nice. 👍 props to all the contributors and code reviewers"
-        }
-      ]
-    },
-    {
       "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
       "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
       "source": "HN | spectrum.ieee.org",
@@ -1074,27 +2077,6 @@
       "time": "2026-11-26T15:34:06",
       "content": "Score: 43 | Comments: 27",
       "comments": []
-    },
-    {
-      "title": "Post Mortem: My first Steam release, 10,000 copies sold, and lessons learned in the first two weeks",
-      "link": "https://www.reddit.com/r/gamedev/comments/1y5tpun/post_mortem_my_first_steam_release_10000_copies/",
-      "source": "Reddit | gamedev",
-      "time": "2026-11-26T06:08:56",
-      "content": "I released my first Steam game two weeks ago. I've made a few free browser games over the years, but this was my first attempt at actually selling one. The game is a long-form incremental auto-battler, developed solo and released in Early Access. I went into the release with very little knowledge o",
-      "comments": [
-        {
-          "author": "MrChau1",
-          "text": "Congrats! 62h median playtime must be a great game!"
-        },
-        {
-          "author": "galantrixgames",
-          "text": "Congratulations for the successful launch! What you said here: \"I've seen several variations of this pattern. Players leave negative reviews and then"
-        },
-        {
-          "author": "couldgiveaflyingfck",
-          "text": "I have 2 games on Steam and have sold around 2800 units between the two title the last time I looked at the numbers yesterday afternoon. AI projectio"
-        }
-      ]
     },
     {
       "title": "Doug Lea's Malloc",
@@ -1143,141 +2125,6 @@
       "time": "2026-11-24T15:43:52",
       "content": "Score: 14 | Comments: 0",
       "comments": []
-    },
-    {
-      "title": "Indie Games Discord Server!",
-      "link": "https://www.reddit.com/r/indiegames/comments/1y2visb/indie_games_discord_server/",
-      "source": "Reddit | IndieGames",
-      "time": "2026-11-22T18:00:13",
-      "content": "https://discord.gg/Ufs7DjnwQ2",
-      "comments": [
-        {
-          "author": "AutoModerator",
-          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
-        }
-      ]
-    },
-    {
-      "title": "Godot Showreel 2026",
-      "link": "https://www.reddit.com/r/godot/comments/1y0bgwh/godot_showreel_2026/",
-      "source": "Reddit | godot",
-      "time": "2026-11-19T15:00:21",
-      "content": "https://godotengine.org/article/godot-showreel-2026/",
-      "comments": [
-        {
-          "author": "AdminClown",
-          "text": "Dirtnap disclose AI use. Are mods going to remove this post?"
-        },
-        {
-          "author": "Raagnaar",
-          "text": "Thanks for including our game, [Good Luck, Little Truck!](https://store.steampowered.com/app/2388350/Good_Luck_Little_Truck/)"
-        },
-        {
-          "author": "Fowl-Byte",
-          "text": "I submitted my game as well, but it didn't make it in. No hard feelings though, the games on display here are amazing. Good job to everyone involved!"
-        }
-      ]
-    },
-    {
-      "title": "We're looking for new moderators",
-      "link": "https://www.reddit.com/r/Unity3D/comments/1xzd254/were_looking_for_new_moderators/",
-      "source": "Reddit | Unity3D",
-      "time": "2026-11-18T11:36:38",
-      "content": "Hello everyone! Together, with you guys (thanks to all of your reports) we've tried our best to keep this sub as clean as we can from rule-breaking and toxicity. This past year, together with our updated automated systems we've taken (at the time of writing) over 23,000 moderator actions and sent",
-      "comments": [
-        {
-          "author": "SantaGamer",
-          "text": "I'd be interested. UTC +2"
-        },
-        {
-          "author": "Commercial-Piano-410",
-          "text": "Interested, UTC +1"
-        },
-        {
-          "author": "FrostWyrm98",
-          "text": "I would be interested, long time member and moderator of a 50K member sub going on 3-4 years now. All I do is review posts, mail, and comments for tha"
-        }
-      ]
-    },
-    {
-      "title": "Unite Tokyo Keynote and Roadmap are streaming live on YouTube (Nov 16 PT / Nov 17 JST)",
-      "link": "https://www.reddit.com/r/Unity3D/comments/1xvcmvy/unite_tokyo_keynote_and_roadmap_are_streaming/",
-      "source": "Reddit | Unity3D",
-      "time": "2026-11-13T16:37:58",
-      "content": "https://v.redd.it/llkl04c3re1i1",
-      "comments": [
-        {
-          "author": "Broken-Fog-2794",
-          "text": "very cool; let's hope they'll address the Saudi purchase fears"
-        },
-        {
-          "author": "timee_bot",
-          "text": "View in your timezone: [Monday, Nov 16 at 5:00 PM PST][1] [Monday, Nov 16 at 6:15 PM PST][2] [1]: https://timee.io/20261117T0100?tl=Unite+Tokyo"
-        }
-      ]
-    },
-    {
-      "title": "I interviewed the former Technical Director of Rockstar Games and the developer of the GTA games!",
-      "link": "https://www.reddit.com/r/gamedev/comments/1xq7u15/i_interviewed_the_former_technical_director_of/",
-      "source": "Reddit | gamedev",
-      "time": "2026-11-07T14:36:28",
-      "content": "https://x.com/andersonburak/status/2118984853412622466",
-      "comments": [
-        {
-          "author": "Klightgrove",
-          "text": "https://preview.redd.it/1sn4ol2j880i1.png?width=167&format=png&auto=webp&s=92e41ac3c607975bcca76a90b725efde1f56ccc7 Added to the highlights. Also poi"
-        },
-        {
-          "author": "cremvursti",
-          "text": "I feel like Obbe has already spoken at length about his time with Rockstar and we aren't really finding any new info from this type of interview. Gi"
-        },
-        {
-          "author": "Somepotato",
-          "text": "For an interview with a technical director on gamedev, very few of these questions actually talk about the technical aspects of the games."
-        }
-      ]
-    },
-    {
-      "title": "Please report all these AI slop posts",
-      "link": "https://www.reddit.com/r/indiegames/comments/1xip8l2/please_report_all_these_ai_slop_posts/",
-      "source": "Reddit | IndieGames",
-      "time": "2026-10-29T16:46:09",
-      "content": "I’m not here to debate the ethics of AI. Games that use Generative ai for artwork, visuals, music, and capsule images are banned on this sub, and have been for quite a while. Every day there are dozens of low effort, AI slop “games” posted and downvoted to hell. Just downvoting does not stop this pr",
-      "comments": [
-        {
-          "author": "AutoModerator",
-          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
-        },
-        {
-          "author": "TheLastCraftsman",
-          "text": "I just browsed through and reported a bunch of them earlier today. Was thinking to myself \"I wonder if I'm bothering the mods too much with all these"
-        },
-        {
-          "author": "Doomgriever",
-          "text": "![gif](giphy|11tRBTlIlmb10k) Me at least 50 times a day in all indie subs 👌 (and thank you for your service!)"
-        }
-      ]
-    },
-    {
-      "title": "- ATTENTION: READ ME - Job Board: Rules & Guidelines",
-      "link": "https://www.reddit.com/r/gameDevJobs/comments/xdpu98/attention_read_me_job_board_rules_guidelines/",
-      "source": "Reddit | gamedevjobs",
-      "time": "2022-09-14T02:22:05",
-      "content": "***Scroll down to see the job board rules under the existing updates*** \\---- **UPDATE 2022-09-13** **ATTENTION ALL ARTISTS AND ASSET SELLERS/GAME PROMOTERS**. This is a job board for those looking for work in the game industry or posting jobs related to the game industry. **THIS IS NOT** [Starvi",
-      "comments": [
-        {
-          "author": "hsandt",
-          "text": "Hey, I'm new here and I noticed in Rule 3. that you mention \"gameDevClassifieds\" but the sentence makes it sound like you mean \"this subreddit\" aka \"g"
-        },
-        {
-          "author": "None",
-          "text": "[removed]"
-        },
-        {
-          "author": "OutrageousLadder7065",
-          "text": "Are indi game developers encouraged not to reach out to these artists? I'm just curious as a indie game developer looking for artists right now in the"
-        }
-      ]
     },
     {
       "title": "生化危机 - 爆发夜",

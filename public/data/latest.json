@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T07:50:30.016559",
-    "total_count": 20933,
+    "last_updated": "2027-01-02T07:26:49.433044",
+    "total_count": 20995,
     "ai_summary": "§ SYSTEM_ERROR: AI_LINK_UNAVAILABLE (Key Missing)"
   },
   "items": [
@@ -27,14 +27,6 @@
       "source": "少数派",
       "time": "Wed, 30 Dec 2026 17:00:14 +0800",
       "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-      "comments": []
-    },
-    {
-      "title": "今年再也不录酒桌会了，《真是购了》第三期，录音笔VOL.858",
-      "link": "https://www.gcores.com/radios/224198",
-      "source": "Gaming | 机核网",
-      "time": "Wed, 30 Dec 2026 17:00:00 +0800",
-      "content": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
       "comments": []
     },
     {
@@ -78,14 +70,6 @@
       "comments": []
     },
     {
-      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
-      "link": "https://sspai.com/post/121914",
-      "source": "少数派",
-      "time": "Wed, 30 Dec 2026 07:54:14 +0800",
-      "content": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文",
-      "comments": []
-    },
-    {
       "title": "没看够终末地的2小时前瞻？我玩了6个小时，发现其实也不够",
       "link": "https://www.yystv.cn/p/14824",
       "source": "Gaming | 游研社",
@@ -99,22 +83,6 @@
       "source": "Gaming | 游研社",
       "time": "Wed, 30 Dec 2026 00:00:00 +0800",
       "content": "最近有关AI的新闻，要么在鼓吹给游戏开发带来的便利，要么就是在警示它所造成的种种乱象。但无论如何，AI确实在一点点降低做游戏的门槛，顺带也降低了做Mod的门槛——当然，还有给游戏投毒的门槛。12月23日，《土豆兄弟》的开发团队Evil Empire（以下简称EE）就因为这件事让自家的Steam创意工坊陷入了停滞。他们发布公告称，由于近期《土豆兄弟》Mod社区里突然出现了大量恶意Mod，在他们多次向V社举报后，V社最终决定暂时关停他们创意工坊的上传功能。这里的“恶意Mod”，并不是什么掺杂私货或是塞了几个低俗模型的Mod，而是实打实的木马病毒，以及包含恶意DLL文件、能擅自连接外部服务器的伪装程序。按照EE的说法，AI技术的快速发展让制作这类Mod的难度越来越低，每天新增的“毒Mod”已经多到了让他们招架不住的地步。从这份公告里，我们也能看出他们面对泛滥的恶意Mod有些心力交瘁，才会说出“怕早上一到公司炸缸”这样的话。暂时关停创意工坊的上传功能后，他们给出的临时解决方案，是之后所有玩家的Mod都需要先经过开发团队的人工审核，通过人力筛查后，才能进入创意工坊供玩家下载。尽管《土豆兄弟》的玩法只是简单的“吸血鬼幸存者like”，但在游戏发售的这三年多里，Mod已经成了这款游戏不得不品的重要一环。目前，《土豆兄弟》的Steam创意工坊里已经攒下了近1500个条目。其中有从底层改变幸存者like基础玩法的Mod，把这类游戏中仅剩的操作——控制主角走位——都交给了电脑，硬生生把游戏变成一个验证Build的模拟器；也有些Mod纯粹是为了整活而生，比如一个解决“土豆兄弟长得不像土豆”难题的奇葩Mod，就获得了不少玩家的喜爱。但对于EE来说，最糟糕的是他们遭遇这起恶性事件的时间点，恰好是欧美地区的圣诞假期。正因如此，就算大本营位于法国的EE给出了人工审核方案，也要等开发团队放假归来后才能开始执行。在此期间，《土豆兄弟》的Mod社区不得不保持停滞，作者无法发布新Mod，现有Mod也无法更新。而对于V社来说，这已经是最近一个月里，他们第二次为创意工坊的病毒问题头疼了。本月初，国内玩家熟悉的“小红车”《Wallpaper Engine》也遭遇了一轮大规模的恶意壁纸投放。攻击者通过刷好评等方式，把带有“4K 60FPS”标签的恶意程序伪装成热门动态壁纸。就算只谈“小红车”这一款软件，这就是它今年遇到的第二次攻击了。早在今年6月，为了防止有人借壁纸传播病毒，V社就已经要求“小红车”团队永久移除了创意工坊里的整个应用程序壁纸分类。结果半年不到，攻击者就找到了新的门路。所以在12月10日再次遭受攻击后，V社和“小红车”团队宣布将合作推出新的创意工坊扫描机制，以此避免此类事件再次发生。《土豆兄弟》的遭遇，正好说明这样的机制或许早就该在更多包含创意工坊的游戏里推广了。毕竟，玩家不能指望每个游戏的开发商都像EE一样，专门安排人手挨个审核玩家的Mod。这过于费时费力，也过于“费人”了——毕竟很多独立游戏团队，满打满算也就一个人。如果AI发展给人类创造的就业岗位，最后是这样的“人工审核员”，那也太地狱笑话了。",
-      "comments": []
-    },
-    {
-      "title": "卡牌店，正在成为菲律宾的“洗钱窝点”",
-      "link": "https://www.yystv.cn/p/14820",
-      "source": "Gaming | 游研社",
-      "time": "Wed, 30 Dec 2026 00:00:00 +0800",
-      "content": "喜欢皮卡丘的，也不一定是好人。随着宝可梦卡牌的收藏市场的逐年升温，水涨船高的除了它的价格，还有它和犯罪新闻的关联度。两周前，菲律宾国家调查局（可以简单理解为菲律宾的FBI）就展开了一场围绕宝可梦卡牌的洗钱调查。据菲律宾《询问者报》报道，菲律宾国家调查局怀疑有多名政治人物靠着和宝可梦卡牌有关的交易藏匿通过腐败活动获得的财富。调查局局长Melvin Matibag接受采访时表示，这些卡牌往往在日本、新加坡和香港等地完成交易，部分卡牌的价格可能高达1700万菲律宾比索，约合178万人民币。但他并没有透露被调查政治人物的姓名，只表示涉及的人不止一位。 Melvin Matibag就在调查开始的一周后，菲律宾司法部于12月11日对15人发布了“移民监控通告令”——其中有不少是当地的卡店经营人员。但司法部尚未披露每个人被列入名单的具体依据。上了这份名单的人，在调查结束前不会受到太多限制，但是一旦有人尝试离开菲律宾，为了防止他们通过离境规避法律惩治，菲律宾移民局会及时通知司法部。 菲律宾马尼拉的一家奢侈品交易店的老板被列入名单自打宝可梦卡牌收藏市场快速扩大，各种皮卡丘也成了盗抢和诈骗的目标。据新加坡警方的数据，仅2026年的上半年，和宝可梦卡牌有关的电商诈骗案就有605起，损失约120万新加坡元（约合618万人民币），而去年同期只有279起。就在两个月前，美国加州的圣安娜市也发生了一起货车失窃案。货车当时停在知名卡牌评级机构PSA附近，车上大批包括宝可梦卡牌在内的收藏卡被盗，警方估计价值约96.3万美元。与此同时，菲律宾也并非第一个调查宝可梦卡牌洗钱问题的国家。今年8月，瑞典警方就公开表示曾在多起刑事案件和边境检查中发现大量卡牌，认为有犯罪团伙正在利用高价宝可梦卡牌洗钱；4月，西班牙媒体报道称，当地警方在一次行动中发现一个贩毒团伙涉嫌利用宝可梦卡牌交易洗白他们的贩毒所得；再往前追溯到2024年，日媒也曾报道有当地黑帮利用宝可梦卡牌进行洗钱活动。 这些案例中的监管部门都提到，宝可梦卡牌之所以会被盯上，是因为高价卡牌体积小、易携带，但在安保和交易规范等方面却依然落后。虽然卡牌的单价上去了，但是私人的卡牌交易仍缺乏统一监管，一些交易甚至连可靠的收款凭据都没有。特别是抽卡结果的随机性，给了犯罪分子可趁之机。他们花费黑钱买到卡牌后，只要宣称是自己“运气好”抽到了高价卡牌，之后再把卡牌卖出就能将这笔钱的来历洗白。不过就在几天前，菲律宾国家调查局又向司法部提出了暂时撤回通告令的请求。调查局局长解释称，他们发现名单中的部分人士确实是在正常经营宝可梦卡牌生意，还需要进一步核实他们与相关交易的关系，而针对政治人物的调查仍在继续。这个调查局“紧急撤回”，其实也反映出了宝可梦卡牌洗钱案在调查上的难处：对于一张动辄价值几十上百万元的卡牌，正常的收藏交易和涉嫌洗钱的交易，在表面上可能并没有多大的区别。过去几年里，宝可梦卡牌市场一直在刷新人们对一张小卡片究竟值多少钱的认知。只不过谁也没想到，随着宝可梦卡牌收藏市场的日益壮大，如今需要研究卡牌稀有度和市场行情的，除了玩家、收藏家和卡牌商，还有各国的反洗钱部门。",
-      "comments": []
-    },
-    {
-      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-      "link": "https://sspai.com/post/121846",
-      "source": "少数派",
-      "time": "Tue, 29 Dec 2026 17:03:00 +0800",
-      "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
       "comments": []
     },
     {
@@ -139,6 +107,14 @@
       "source": "Gaming | 游研社",
       "time": "Thu, 31 Dec 2026 20:00:00 +0800",
       "content": "感觉不对，那就对了。上个月《三国志：王道天下》（以下简称《三王》）在广州塔开定档品鉴会时，主办方设了个写扇子的小摊位，我要了把扇子，题了“换了人间”四个字。 我个人的一点小心思在于：B站的《三国：谋定天下》之前，手游SLG，尤其是三国SLG品类，竞争一直激烈，但游戏的底层玩法逻辑始终大差不差。而《三国：谋定天下》的出现，相当程度改变了玩家对这类游戏又肝又氪的印象，同时也影响了大批后来的手游SLG产品——有这样的战绩在前，难免对同是一家的《三王》抱有期待，想要看看它又能如何改换三国SLG的竞争格局。从商业成绩看，12月24日公测当天，游戏直接冲上了iOS免费榜第一、畅销榜第二，开局声势足够大；但就我的初期游玩体验看，《三王》倒是显得有些循规蹈矩。 游戏开局就是玩家最熟悉不过的开荒流程：领系统送的武将、搜攻略抄开荒队、按部就班打地升城建。除了光荣特库摩正版授权的3D建模和立体大沙盘显得规格高一些，初上手确实没有当年进《三谋》那种一眼可见的“变革感”。 然而，当你自以为老手，能够再次轻松驾驭这款三国SLG时，又会突然发现事情变得有些不对。熬过“熟悉”的开荒期，等到主力开始转型、同盟陆续接火，游戏这套把重心押在中后期策略和细节体验上的设计终于开始显露出后劲。玩得越久，《三王》反而越让我感到一种久违的“陌生”。1传统三国SLG的配将乐趣，其实已经卡在瓶颈期很久了。拿《三王》自己来讲，刚开服那会儿，玩家能够依靠各种福利活动很便捷地获得乐进、甄姬等强势开荒武将，照着攻略轻松就能把前期资源地打完，自然也就没心思、也不需要怎么研究《三王》特殊的“站位”机制。我在玩家社区就看到部分刚接触游戏的玩家，觉得游戏队伍搭配比较死板，缺少配将的乐趣。 我最开始的开荒阵容，直接照抄“作业”这其实也是《三王》这套战斗机制很吃亏的地方：开荒前期，你几乎感受不到“站位”的重要性。往往直到中期打高级地吃瘪，或者跟其他玩家打架之后，《三王》和同类游戏在玩法层面的区别才开始越拉越大。展开来讲，传统三国SLG研究配将，基本都局限在“武将+战法”这两个平面维度里。随着赛季拉长，数据被吃透，阵容最优解往往会收敛到少数几套“国家队”模板上。打起架来像两张数值表格互相撞概率，赢了爽一下，输了一般就怪对面红度高，或是自己脸黑没触发技能，普通玩家很少有回头复盘的欲望。《三王》战斗层面最核心的变化，就是在每场双方各三名武将的交锋里，塞进了一张六边形的微缩棋盘，把前后排站位、部队移速、攻击射程、地格阻挡和召唤物全变成了实打实的变量。过去在同类游戏中仅靠技能词条描述出来战场态势，在这里被拆解成了直观的物理空间关系。 比较典型的例子是“嘲讽”。以前想让前排肉盾护住后排输出，往往得硬占一个宝贵的战法格去带嘲讽技能；但在《三王》的棋盘上，前排只要卡在对手的射程和进攻路线上，就能天然把火力吸在自己身上，把战法格省出来做反击或控制。再比如高机动的骑兵（像赵云、张辽）可以直接从侧翼绕开正面防线去切后排脆皮，而反制这套切后排的办法也很直接——比如用张角撒豆成兵召唤黄巾小兵，或者用袁绍的箭塔提前把关键格子占死，硬生生卡住骑兵的迂回路线。 赵云这样的高机动角色尤其考验站位随着游戏进程的推进，可以发现玩家社区已经自然出现“风筝流”“迂回流”等等具备战术想象的打法称呼。拿我自己来讲，现阶段最感兴趣的就是玩家社区的各种站位讲解视频，一旦理解经常给人一种“一通百通”的感觉。 输了能看明白问题在哪，改完下一把立刻见效，这种反馈对于传统三国SLG是很难得的。随着玩家对游戏战斗机制的理解越发深入，也可以看到玩家社区不少人开始关注站位和站法的组合搭配，研究的热情攀升。 玩家自己科研新阵容、晒战报的帖子数不胜数当然，客观来讲，三维棋盘也带来了新的适应成本，有时候甚至会换队后忘记调整站位导致出门白给。但只要跨过最初的习惯门槛，其战斗体验无疑还是比“黑盒抽签”带劲得多。顺着这个思路，再看12月31日刚刚放开的“风云演武”，也能明白制作组为什么把这套玩法放在这个节点上。按照官方规则，风云演武是一个剥离了玩家自身卡池和练度的1V1实时对决：双方从系统给的随机共享武将池里轮流选将、互相抢将，各自凑出三支队伍、调好兵种和站位（战法固定不可改），再结合每局随机的“天时地利”增益，打三队一对一车轮战，赢下来的队伍保留当前兵力继续接下一场。 从设计意图上看，它一箭双雕：一方面填补了SLG大地图战事之余和长草期的空白，随时能开一局高密度的真人博弈；另一方面，它也是三维战场的一块低成本“试验田”。测试期间就有玩家反馈，轮抽使得你需要根据当局拿到的牌去补前排和辅助，补全自身阵容的过程中还需要尽可能破坏对手的构筑，注意阵容克制关系，微调走位，多轮博弈下来，确实能加深对整个游戏机制的理解，也很容易上头。而在激发同盟群友讨论欲这点上，它又和《三谋》的“演",
+      "comments": []
+    },
+    {
+      "title": "2026全球动漫年终盘点丨这一年，动漫世界发生了什么？",
+      "link": "https://www.gcores.com/radios/224295",
+      "source": "Gaming | 机核网",
+      "time": "Thu, 31 Dec 2026 19:18:39 +0800",
+      "content": "这期太厉害了，你就听吧～新年快乐！",
       "comments": []
     },
     {
@@ -318,6 +294,14 @@
       "comments": []
     },
     {
+      "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "link": "https://sspai.com/post/121503",
+      "source": "少数派",
+      "time": "Sat, 02 Jan 2027 11:02:27 +0800",
+      "content": "怎么让两块不同的屏幕在日常调节时，观感始终同步？查看全文",
+      "comments": []
+    },
+    {
       "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
       "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
       "source": "阮一峰的网志",
@@ -366,11 +350,27 @@
       "comments": []
     },
     {
-      "title": "机核主播“关系网”",
-      "link": "https://www.gcores.com/articles/224284",
+      "title": "《哈利·波特》新剧观后闲聊，核市奇谭Vol.133",
+      "link": "https://www.gcores.com/radios/224007",
       "source": "Gaming | 机核网",
-      "time": "Fri, 01 Jan 2027 10:09:48 +0800",
-      "content": "先叠个甲：本文纯属娱乐向数据统计。播客的主持关系，只反映栏目排班、分工和凑局，完全不代表线下真实关系。图一乐，切勿过度解读！平时听机核电台到一定数量，多少有一些朦胧的体感，比如感觉四十二哪儿都能聊，某些主播似乎从来没有一起录过节目，或者有哪位录的越来越少了（并没有特指希易欧）。这两天用机核公开的API接口，把从 2010 年 5 月第一期 GADIO 到 2026 年底的所有官方播客元数据拉了下来，用Antigravity搓了个项目，把播客主播的共同出场数据可视化成了（伪）主播关系网，不少是一致结论（错觉）的可视化，也可能有一些有趣发现。网址在这里，欢迎大家随意玩耍。 一、统计范围 只算机核自己的播客：站内的“入驻播客”全排除了。像重轻老师虽然不是机核内部编辑，但他在机核自己节目里录的 133 期都在统计里。 把《录音笔》和会员节目算进去了：这几年大量日常闲聊都在《录音笔》（共 1,402 期付费/会员限定节目）。 排除了有声书和机构子账号：单人朗读的有声书（1,966 期）不算；像 暴造喵、吉考斯工业、玩的核WonderCores 这种栏目/品牌子账号也摘出去了。 最后一共留下 4,620 期有效官方播客（占全部非有声书节目的 97.5%；截止2026.12.31），涉及 621 位主播和嘉宾。 二、诸侯割据让社区发现算法（Louvain）根据“谁平时最常跟谁一块录节目”自己聚堆，聚出了几个和日常认知差不多的圈子。 (割据) (图例) 主站铁三角 &amp; 知识线（蓝圈，34 人）：核电波加西总布带队，外加麦教授、重轻、朱博士这批老核与知识向嘉宾。 核市奇谭 &amp; 新生代（橙圈，26 人）：以《核市奇谭》班底安老师、鼠鼠、搞搞、Jerry为中心，连着柏亚舟、蛙子、8号等这几年高频出镜的新核。 老登整活 &amp; 专题线（紫圈，23 人）：四十二（1,597 期，全站第一劳模）和 白广大（1,053 期）这一条线，加上萝卜（这组油吗？）、引擎以及各种历史/奇幻/冷知识专题嘉宾。 天天ACG &amp; 二次元线（绿圈，10 人）：雪豆、大巴车司机、日天嗷、猫牧师、雨川翼、小五_Klaus……（男默女泪） 三、一些insights 1. 2026 年存在感飙升的组合：安老师 × 鼠鼠从《女子酒桌会》入的坑买的pass，今年安鼠陶组合听爽了： 2024 年：鼠刚上来录（7 期），两人 0 次同框； 2025 年：两人合体录了 27 期； 2026 年直接翻倍冲到 64 期，排进了 2026 全年合作榜第 4 名（仅次于龙马× Nadya 的 99 期、四十二 × Jerry 的 72 期、四十二 × 萝卜的 65 期）。 2. 全站第一“串场王”：四十二不管怎么算，四十二都是整个网络里核心的黏合剂。他和登圈白老师一起录了 417 期，同时又跟龙马（440 期）、Nadya（300 期）、西蒙（270 期），以及另一圈的萝卜（314 期）、Jerry（278 期）全保持着超高合作量。从热力图上能直观感受到42海豹那一行的耀眼高亮： (Top 24 主播邻接矩阵热力图)这家没了你要散（bushi）！ 3. “我和重轻关系很好”重轻老师在机核官方录了 133 期节目，其中 98 期（73.7%） 都有龙马，其次是西蒙（69 期）。 (咱俩谁跟谁) 4. 几个图表 (GillBoard) (师傅领进门) (最熟悉的陌生人) (死去的什么东西在攻击我) 四、工具开源，感兴趣可以自己去搜着玩整个项目做成了一个纯静态网页（每周自动从机核公开接口同步一次新节目），支持各种节目筛选、主播中心查询或其他探索。 网页 GitHub 仓库 欢迎大家上去看看感兴趣的网络圈子，切换数据范围看看历年变化，等等。",
+      "time": "Fri, 01 Jan 2027 23:00:00 +0800",
+      "content": "本期时间轴制作：老斧子本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！",
+      "comments": []
+    },
+    {
+      "title": "钻咖和她的朋友们，2026年都在读什么？",
+      "link": "https://www.yystv.cn/p/14835",
+      "source": "Gaming | 游研社",
+      "time": "Fri, 01 Jan 2027 17:25:00 +0800",
+      "content": "钻咖写在前面的话 ：又是一年。对我来说，每年一到十二月，我就开始期待和琢磨着今年要为游研社的读者朋友们推荐点什么书。这已经成了一种挺温暖的期待，参与推书的各位想来也都这么想。2027年，希望大家坏消息少，好消息多，平静而安稳的日子越来越多。在这些日子里，也都要有好书可读。附：2025年书单&nbsp;&nbsp;2024年书单&nbsp;&nbsp;2023年书单钻咖 《十一个时区之旅》 卡普钦斯基是我最喜欢的非虚构作家，没有之一。这本书我之前买过两遍，译名各不一样，每次买的时候心中都充满“原来他的书我还有一本没看过”的喜悦；到今年，它又换了个译名，我又买了第三本……书中记录了卡普钦斯基游历苏联各地的见闻，时间跨度很大，思想的深度和广度也很惊人。这几年我一直断断续续地在读俄罗斯史，从伊戈尔出征记的时代开始，一直到叶卡捷列纳和波将金，再到斯大林；卡普钦斯基的观察确实深入这个国家和民族的骨髓，能够帮助我串联起许多想法。比如：“俄罗斯人陷入了一个悖论：为了维持广袤的国土，他们必须维持一个巨大的国家；而为了维持这个巨大的国家，他们耗尽了自己的全部精力，以至于没有精力做其他任何事了。他们把精力花在一个国家上，而这个国家却束缚他们、压抑他们。”总之，我推荐卡普钦斯基的所有作品，尤其推荐给那些有志于非虚构写作的朋友。 《希腊别传》 陈老师在网上似乎很有名，但这是我第一次读他的作品。一本从哲学思想入手的希腊简史，流畅、清晰、有很浓郁的个人观点，也因此会显得比一般的史书更动人。因为它读起来轻松，读完觉得愉快，所以我买了几本送身边的年轻朋友，趁年轻多看看历史——尤其是能看得进去的那些——总没错。“你们希腊人永远是孩子，没有年老的希腊人——一位埃及祭司对梭伦说” 《后院观鸟》 我在自己家空调外机上粘了一个塑料盒子，每天三次地往里往带壳黄谷子，由此成了整个小区鸟类最喜欢的食堂。工作间隙的时候，我经常和两只猫一起躲在窗户后面窥视鸟们吃饭，它们其实已经看腻了，但我真的是百看不腻。而写《喜福会》的谭恩美老师显然也这么想，只不过她的手笔比我大许多：她家房子外面有几颗古老的大树，树上已经形成了完整的生态系统，而她则负责每天提供面包虫——活的虫子！她真了不起！——和谷物喂鸟，顺带还从零开始地掌握了给鸟类画素描的本事。这本书就是她的观鸟笔记和素描集，作为一个作家，她的素描本身当然算不得特别出色（这方面我推荐《野鸟形态图鉴》，画的那是真好）；但是作为一个作家的，她的文字非常好，每件小事都被她描述得津津有味。这本书一定能为各位带来几个小时的快乐时光。白北五作为美食（读物）小能手，今次还是应该惯例地以美食书作为起手，不过这次起手几本虽然放在食品书分类架子上，但却不太算是狭义的美食书了。 《魔鬼的野餐——环球禁忌美食之旅》 必须说标题有一定的欺诈性，本书更多地讨论个人自由和社会边界的冲突，只是角度都是以摄入品展开而已。作者很有胆地在特意触犯所旅行地点的法律——对于秩序爱好者来说也可以斥责其“傲慢”甚至是犯罪者。作者对禁忌物的立场倾向于“治疗而非打击”，在某几个论点上并不能获取我的全部认同，相信罗新老师亦知道其论点（至少在中国）属少数派，因此在序言里只是说“对基本立场有一定同情”而非更多认可。就我看来，作者基本立场有二，除了抨击滥用治理权（包括跨国干涉）的政府，另一个是“知情自愿的成人有自由处置自己身体的权利”，包括但不限于烟酒咖啡因成瘾药物以及安乐死。对，这书递进到最后一章写的是安乐死药物，也是他唯一没当场试下去的“美食”。人对自己身体的自由权利是否包括自杀，以及衍生出的协助自杀是否道德，这是几千年来的严肃的终极问题，因为它本身，和它滥用之后的危险都触及伦理原则，所以才一直是争议。总而言之，这本书能在中国出其实也很难得，把原标题的禁果forbidden fruit翻译成禁忌美食，恐怕也是一种消解和保护。今年看的以食品为切入点的比较有印象的还有《餐桌上的加勒比》和《国菜》，两本书都有明显的进步倾向，而以至于由于立场先行，在采访对象上会显得有点偏好。但，我必须强调，我支持有立场的写作，同时对“有私货”这种评价方式嗤之以鼻——除了对数表、日历和宣传通稿这种任何作者写出来都一样的东西，所有的创作本身就一定是“私货”。国菜这本相比加勒比那本而言谈食物本身更多一些，但作者就几乎完全没有一个看好的模式，非常尖锐猛烈地同时抨击跨国资本和地方保守主义以及被宣传构建的大国认同。例子都很充分，就是对当地自豪的主流认知都不太客气。 《上古中国的神——先秦时期的彼岸世界》 这本更像是个论文集（特别是三四章），而且可以说挺老派的，也就是说它更偏重文献分析。虽然并没有什么惊人巨大创见，但胜在脉络清晰，并不是在列个神谱给短视频们提供一些吹逼关键字，而是主要在按时间阐述从商到先秦的古人们对神鬼的认知流变。",
+      "comments": []
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "link": "https://sspai.com/post/122079",
+      "source": "少数派",
+      "time": "Fri, 01 Jan 2027 17:00:00 +0800",
+      "content": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文",
       "comments": []
     },
     {
@@ -390,6 +390,971 @@
       "comments": []
     },
     {
+      "title": "Will the GAS system still exist in Unreal Engine 6?",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1yzftej/will_the_gas_system_still_exist_in_unreal_engine_6/",
+      "source": "Reddit | unrealengine",
+      "time": "2027-01-02T06:08:55",
+      "content": "Is GAS likely to be deprecated and replaced by a different system?",
+      "comments": [
+        {
+          "author": "zandr0id",
+          "text": "Hopefully not, as it has only a moderate amount of interface with the actor system (AbilitySystemComponent) that's going away. That mechanism could be"
+        },
+        {
+          "author": "Melodic_Wedding_4096",
+          "text": "No, epic is working on new framework, it is confirm in the forum."
+        },
+        {
+          "author": "Kentaiga",
+          "text": "It will certainly be deprecated, but I doubt there will be a proper replacement for it for a good while. Epic tends to drag their feet with anything r"
+        }
+      ]
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "HN | gist.github.com",
+      "time": "2027-01-02T05:49:21",
+      "content": "Score: 19 | Comments: 7",
+      "comments": []
+    },
+    {
+      "title": "[FOR HIRE] 3D Character Modeler/Animator or Creating your game from scratch until shipped!",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1yzerdb/for_hire_3d_character_modeleranimator_or_creating/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2027-01-02T05:09:52",
+      "content": "https://www.artstation.com/lighthrone",
+      "comments": []
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "source": "HN | csb.gov",
+      "time": "2027-01-02T04:43:15",
+      "content": "Score: 30 | Comments: 18",
+      "comments": []
+    },
+    {
+      "title": "Utter Chaos",
+      "link": "https://www.reddit.com/r/godot/comments/1yzdvkj/utter_chaos/",
+      "source": "Reddit | godot",
+      "time": "2027-01-02T04:21:26",
+      "content": "https://v.redd.it/4ddldl47x7bi1",
+      "comments": [
+        {
+          "author": "Marwheel",
+          "text": "First-person Beat'em-up?"
+        },
+        {
+          "author": "Huge-Price-1818",
+          "text": "looks awesome"
+        },
+        {
+          "author": "yakeinpoonia",
+          "text": "What these two vectors do (represents)?? And why didn't you hide them??"
+        }
+      ]
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build",
+      "source": "HN | ghost.hack.build",
+      "time": "2027-01-02T04:13:42",
+      "content": "Score: 110 | Comments: 32",
+      "comments": []
+    },
+    {
+      "title": "[HIRING] Voice Actors ~1900 Male Words, ~230 Female Words",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1yzcc1t/hiring_voice_actors_1900_male_words_230_female/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2027-01-02T02:58:51",
+      "content": "Hey all, Looking to hire two voice actors that can do a couple variants of male and female voices for my upcoming game. Look forward to hearing from all, shoot me a dm.",
+      "comments": []
+    },
+    {
+      "title": "Trailer for my game Mow my Grass , a short cozy game about mowing grass and managing an antique shop!",
+      "link": "https://www.reddit.com/r/indiegames/comments/1yzc7js/trailer_for_my_game_mow_my_grass_a_short_cozy/",
+      "source": "Reddit | IndieGames",
+      "time": "2027-01-02T02:52:02",
+      "content": "https://v.redd.it/nufj6kf7h7bi1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "RogueTacoArt",
+          "text": "reminds of stardew valley"
+        },
+        {
+          "author": "pawprintsstay",
+          "text": "Mowing lawns to fund an antique shop is such an oddly perfect loop — the tidy, repetitive outdoor work paying for a room full of cluttered treasures."
+        }
+      ]
+    },
+    {
+      "title": "I want to export a level from outlast but there’s some problems",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1yzc2jy/i_want_to_export_a_level_from_outlast_but_theres/",
+      "source": "Reddit | unrealengine",
+      "time": "2027-01-02T02:44:39",
+      "content": "It all exports in separate parts and the textures aren’t attached. I’ve done it 3 times before. It takes a week or more to assemble it all and I’m so tired of it.",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "If you are looking for help, don‘t forget to check out the [official Unreal Engine forums](https://forums.unrealengine.com/) or [Unreal Slackers](http"
+        }
+      ]
+    },
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "HN | nytimes.com",
+      "time": "2027-01-02T02:42:33",
+      "content": "https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra..., https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ",
+      "comments": []
+    },
+    {
+      "title": "Kingdoms of Marazia Classic - a free co-op hex RTS my wife and I made",
+      "link": "https://www.reddit.com/r/indiegames/comments/1yzbzat/kingdoms_of_marazia_classic_a_free_coop_hex_rts/",
+      "source": "Reddit | IndieGames",
+      "time": "2027-01-02T02:40:04",
+      "content": "https://v.redd.it/pzfpd06pe7bi1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "Siedgex",
+          "text": "Steam: [https://store.steampowered.com/app/672310](https://store.steampowered.com/app/672310) Discord: [https://discord.gg/rztMyFK](https://discord."
+        },
+        {
+          "author": "hauchou",
+          "text": "hex grid + longer winters sounds like a nice slow burn. co-op rts that isnt just sweaty ranked is rare, respect for keeping it relaxing"
+        }
+      ]
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "HN | petervijeh.com",
+      "time": "2027-01-02T01:59:26",
+      "content": "Score: 237 | Comments: 133",
+      "comments": []
+    },
+    {
+      "title": "[ForHire] Cheap VGM composer!",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1yzb1x4/forhire_cheap_vgm_composer/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2027-01-02T01:52:39",
+      "content": "/r/INAT/comments/1yzajyq/forhire_cheap_vgm_composer/",
+      "comments": []
+    },
+    {
+      "title": "Free Vector based Minimap/Map generation plugin",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1yzav0s/free_vector_based_minimapmap_generation_plugin/",
+      "source": "Reddit | unrealengine",
+      "time": "2027-01-02T01:42:55",
+      "content": "https://www.youtube.com/watch?v=7jvjkftJ3Yw",
+      "comments": [
+        {
+          "author": "Infinite-Evidence299",
+          "text": "Hell yeah cool"
+        }
+      ]
+    },
+    {
+      "title": "[FOR HIRE] Game Programmer / Technical Generalist (Multiplayer, XR, Web, Unity, Godot)",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1yzauky/for_hire_game_programmer_technical_generalist/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2027-01-02T01:42:19",
+      "content": "Hello! I'm a game programmer / technical generalist with experience shipping 3D, XR, and multiplayer games, building backend/game-server infrastructure, and contributing to browser engines like Chromium and Servo. I'm looking primarily for **paid programming work**, ideally contract or full-time. I'",
+      "comments": []
+    },
+    {
+      "title": "Lets just be real on this AI rule",
+      "link": "https://www.reddit.com/r/indiegames/comments/1yzaq6i/lets_just_be_real_on_this_ai_rule/",
+      "source": "Reddit | IndieGames",
+      "time": "2027-01-02T01:35:48",
+      "content": "https://i.redd.it/ridzhtxq37bi1.jpeg",
+      "comments": [
+        {
+          "author": "Zebrakiller",
+          "text": "So why not just pls post on r/aigames or some other subreddit and leave us alone?"
+        },
+        {
+          "author": "mrwishart",
+          "text": "Transparency and the honour system would be my suggestion. Yes, some devs will lie, but I'd rather give the space to be honest about it"
+        },
+        {
+          "author": "Fair-Station-3145",
+          "text": "A game has to be fun. AI or no AI. Gamers will reject games that are boring. Simple"
+        }
+      ]
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "HN | simonwillison.net",
+      "time": "2027-01-02T01:14:47",
+      "content": "Score: 188 | Comments: 87",
+      "comments": []
+    },
+    {
+      "title": "Running 12 separate UE 5.8 worlds off one shared core, one Armory, and a persistent modular character (early concept walkthrough)",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1yza4jj/running_12_separate_ue_58_worlds_off_one_shared/",
+      "source": "Reddit | unrealengine",
+      "time": "2027-01-02T01:05:16",
+      "content": "https://youtu.be/9H7J5qori0M",
+      "comments": []
+    },
+    {
+      "title": "Composer: Capped rev-share, $0 upfront - is this worth it?",
+      "link": "https://www.reddit.com/r/gamedev/comments/1yza0yf/composer_capped_revshare_0_upfront_is_this_worth/",
+      "source": "Reddit | gamedev",
+      "time": "2027-01-02T01:00:29",
+      "content": "An indie dev offered me this pay structure for a game OST. Nothing upfront, fully deferred fee paid out of game sales with a cap. My normal rate is around $300/min of finished music (recorded, mixed, mastered & implemented). Their example used a $100 USD/min rate (60 minutes = $6000 cap). I’d",
+      "comments": [
+        {
+          "author": "florodude",
+          "text": "In what world wouldn't it be a clear pass right now? Unless they're a wildly established studio in which case they should pay you"
+        },
+        {
+          "author": "gctaylor",
+          "text": "\"But think of all of the exposure you'll get\" /s Heck no."
+        },
+        {
+          "author": "SadisNecros",
+          "text": "Bad deal imo. Youre taking a lot of up front risk (no guarantee the game makes any money, let alone enough to pay out what they're offering) and even"
+        }
+      ]
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "source": "HN | openaudible.org",
+      "time": "2027-01-02T00:52:42",
+      "content": "Score: 71 | Comments: 35",
+      "comments": []
+    },
+    {
+      "title": "How do you find a good way to buy/make sounds and music for your game?",
+      "link": "https://www.reddit.com/r/gamedev/comments/1yz9ssi/how_do_you_find_a_good_way_to_buymake_sounds_and/",
+      "source": "Reddit | gamedev",
+      "time": "2027-01-02T00:49:20",
+      "content": "Hi, I am a solo dev and have been working on a game that's meant to be \"made of paper\". Right now I'm just using AI generated sounds while developing it but I really want to replace them with quality human sounds and music before anyone ever plays the game. How do people usually solve this issue if",
+      "comments": [
+        {
+          "author": "Arkenhammer",
+          "text": "I collect SFX packs when I see them on sale. I'll also make some either with synthesizer or by recording stuff around the house. You'll need some dece"
+        },
+        {
+          "author": "KarmaVHS",
+          "text": "Honestly, you picked the single best art style on earth for DIY foley 😂 Grab a cheap mic (or even your phone under a blanket to kill room echo), sit d"
+        },
+        {
+          "author": "SchalkLBI",
+          "text": "Why generate placeholder sounds? You could always record them yourself. It adds charm and allows you to honestly say you didn't use generative AI duri"
+        }
+      ]
+    },
+    {
+      "title": "URP Sun rays + some area visual effects",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1yz9hf7/urp_sun_rays_some_area_visual_effects/",
+      "source": "Reddit | Unity3D",
+      "time": "2027-01-02T00:33:41",
+      "content": "https://v.redd.it/umgx1qbbs6bi1",
+      "comments": [
+        {
+          "author": "Far-Relationship1226",
+          "text": "The atmosphere is really nice, it gives me Souls vibes. Cool that you made the god rays yourself! Since it's screen space, how do you handle it when t"
+        }
+      ]
+    },
+    {
+      "title": "Real-Time Facial Emotion System in Godot",
+      "link": "https://www.reddit.com/r/godot/comments/1yz90ke/realtime_facial_emotion_system_in_godot/",
+      "source": "Reddit | godot",
+      "time": "2027-01-02T00:11:30",
+      "content": "https://v.redd.it/xrfdhxnyn6bi1",
+      "comments": [
+        {
+          "author": "OmegaFoamy",
+          "text": "The mouth isn’t really mouthing that well, might want to fix that for a showcase. Looks decent otherwise."
+        },
+        {
+          "author": "Davey_Kay",
+          "text": "the mouth shape not matching the model's lips is a weird oversight for something you're putting so much time into."
+        },
+        {
+          "author": "bearbeard427",
+          "text": "Oh man good job! github open source, mit license perhaps?"
+        }
+      ]
+    },
+    {
+      "title": "Finally feel ready to show off my first ever video game project!",
+      "link": "https://www.reddit.com/r/godot/comments/1yz7e3q/finally_feel_ready_to_show_off_my_first_ever/",
+      "source": "Reddit | godot",
+      "time": "2027-01-01T23:00:14",
+      "content": "https://v.redd.it/q2o0mkdqb6bi1",
+      "comments": [
+        {
+          "author": "KarmaVHS",
+          "text": "That CRT glow and those chunky pixel borders look super clean for a first project!! 🔥 Honestly getting past that \"keep bouncing off gamedev\" wall unti"
+        },
+        {
+          "author": "Purple-Income-4598",
+          "text": "the focus animation removes spacing making it look weird cuz the borders touch https://preview.redd.it/l0u57p9r67bi1.jpeg?width=212&format=pjpg&auto="
+        },
+        {
+          "author": "toxicNautilus",
+          "text": "If there's no AI I'll buy it twice. Did you use any?"
+        }
+      ]
+    },
+    {
+      "title": "[for hire] Free style drawings and whatever you ask for",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1yz6y1t/for_hire_free_style_drawings_and_whatever_you_ask/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2027-01-01T22:40:05",
+      "content": "https://www.reddit.com/gallery/1yz6y1t",
+      "comments": []
+    },
+    {
+      "title": "Unity Burst BOiDs Simulation",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1yz6sno/unity_burst_boids_simulation/",
+      "source": "Reddit | Unity3D",
+      "time": "2027-01-01T22:33:05",
+      "content": "https://v.redd.it/y9rqmut376bi1",
+      "comments": [
+        {
+          "author": "Individual_Guest_323",
+          "text": "Your PC is a potato or your implementation need a looot of optimizations. I can reach more than 1 million of BOIDs in 10 fps in the scene with mine f"
+        },
+        {
+          "author": "GradientOGames",
+          "text": "You could optimise more and have even more boids. Wouldn't that be nice? more boids?"
+        }
+      ]
+    },
+    {
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "source": "HN | quantamagazine.org",
+      "time": "2027-01-01T22:25:11",
+      "content": "Score: 88 | Comments: 139",
+      "comments": []
+    },
+    {
+      "title": "[FOR HIRE] Fantasy Illustrator for Indie Games. Concept art, Characters, Game assets. DM me to discuss details and get started!",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/1yz6kfx/for_hire_fantasy_illustrator_for_indie_games/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2027-01-01T22:22:48",
+      "content": "https://www.reddit.com/gallery/1yz6kfx",
+      "comments": []
+    },
+    {
+      "title": "Hidden rule on Steam has blocked the release of my game's soundtrack",
+      "link": "https://www.reddit.com/r/gamedev/comments/1yz5umk/hidden_rule_on_steam_has_blocked_the_release_of/",
+      "source": "Reddit | gamedev",
+      "time": "2027-01-01T21:50:42",
+      "content": "My game came out on Nov 11, and I had planned to release the soundtrack alongside it, but I was a bit late in submitting the store page and build, so I hoped it would be up by Nov 16. The soundtrack build was submitted on Nov 4. On Nov 16, Steam failed the build: Your soundtrack has failed rev",
+      "comments": [
+        {
+          "author": "KarmaVHS",
+          "text": "Ugh, Steam review limbo over an undocumented rule is the worst :( One quick thing to double-check just in case it wasn't mentioned yet: Steam's built-"
+        },
+        {
+          "author": "CompetentMirth",
+          "text": "this kind of hidden checklist is the real dev hell, not the code"
+        },
+        {
+          "author": "None",
+          "text": "[removed]"
+        }
+      ]
+    },
+    {
+      "title": "We spent 2 years making a co-op horror game about bunkers, beer and spells",
+      "link": "https://www.reddit.com/r/indiegames/comments/1yz5hvb/we_spent_2_years_making_a_coop_horror_game_about/",
+      "source": "Reddit | IndieGames",
+      "time": "2027-01-01T21:34:55",
+      "content": "https://v.redd.it/040eebvkw5bi1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "Lowdown_Cobra",
+          "text": "Wishlisted! Looking good! I hope you add 1. crossplay 2. the intensity of atmosphere/ suspension like movies like Aliens, The Thing or Christine. (Or"
+        },
+        {
+          "author": "NonConRon",
+          "text": "Okay well this looks sic. I'm in."
+        }
+      ]
+    },
+    {
+      "title": "I’m not worried about AI in game dev anymore.",
+      "link": "https://www.reddit.com/r/gamedev/comments/1yz4nt0/im_not_worried_about_ai_in_game_dev_anymore/",
+      "source": "Reddit | gamedev",
+      "time": "2027-01-01T20:58:41",
+      "content": "There seems to be this feeling of unrest amongst people, as though AI is going to replace developers and creatives altogether. But now that we’ve had a fair amount of time with the technology, it’s becoming increasingly clear that you cannot use AI to make a great game if you yourself lack creativit",
+      "comments": [
+        {
+          "author": "Klightgrove",
+          "text": "We normally take these down since they are repetitive posts but this one is taking off. As a reminder to be civil to others here, we also want to remi"
+        },
+        {
+          "author": "samwise970",
+          "text": ">Creative people will use AI to do their tedious tasks, and tedious people will use AI to do their creative tasks, and it absolutely shows. Love thi"
+        },
+        {
+          "author": "Deathmister",
+          "text": "Watching xQc vibe code a bunch of “games” gave me a large confidence boost. Essentially we just watched him put together some prototypes that he got b"
+        }
+      ]
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "source": "HN | arxiv.org",
+      "time": "2027-01-01T20:54:03",
+      "content": "Score: 206 | Comments: 32",
+      "comments": []
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "HN | blog.archive.org",
+      "time": "2027-01-01T20:14:16",
+      "content": "Score: 213 | Comments: 70",
+      "comments": []
+    },
+    {
+      "title": "My horse was ice skating. Same horse, same speed, new gallop (before / after)",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1yz1s39/my_horse_was_ice_skating_same_horse_same_speed/",
+      "source": "Reddit | Unity3D",
+      "time": "2027-01-01T18:56:21",
+      "content": "https://v.redd.it/vd3528p635bi1",
+      "comments": [
+        {
+          "author": "Jaxkr",
+          "text": "The claudeslop captions in your video bother me"
+        },
+        {
+          "author": "ImReformedImNormal",
+          "text": "My god dude just type out the changes yourself. You can't even do that?"
+        },
+        {
+          "author": "IAmSkyrimWarrior",
+          "text": "All that's left is to add particles to the running animation, and it'll be perfect."
+        }
+      ]
+    },
+    {
+      "title": "I went in a pond to promote my indie game",
+      "link": "https://www.reddit.com/r/indiegames/comments/1yz1s2a/i_went_in_a_pond_to_promote_my_indie_game/",
+      "source": "Reddit | IndieGames",
+      "time": "2027-01-01T18:56:20",
+      "content": "https://v.redd.it/2fl537ct35bi1",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "RoastedGarlicStudios",
+          "text": "I respect the hustle."
+        },
+        {
+          "author": "Lubbafromsmg2",
+          "text": "ooh i am very interested"
+        }
+      ]
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "source": "HN | HN",
+      "time": "2027-01-01T18:48:35",
+      "content": "I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&#x2F;CD solutions.The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI&#x2F;CD platform.The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.",
+      "comments": []
+    },
+    {
+      "title": "Ask HN: Print magazines worth supporting?",
+      "link": "https://news.ycombinator.com/item?id=51149801",
+      "source": "HN | HN",
+      "time": "2027-01-01T18:06:48",
+      "content": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.",
+      "comments": []
+    },
+    {
+      "title": "The only TRUE potential of Godot (According to this sub)",
+      "link": "https://www.reddit.com/r/godot/comments/1yz0hcr/the_only_true_potential_of_godot_according_to/",
+      "source": "Reddit | godot",
+      "time": "2027-01-01T18:02:45",
+      "content": "https://v.redd.it/nd1qeyh8q4bi1",
+      "comments": [
+        {
+          "author": "Brauny74",
+          "text": "Please don't equate procedural generation with AI producer assets. That's disingenuous. Making the computer iterate on an algorithm you control is ver"
+        },
+        {
+          "author": "itsthebando",
+          "text": "Am I a loser for unironically liking this style?"
+        },
+        {
+          "author": "benjamarchi",
+          "text": "Maybe we should think about adding a rule against metadrama on this sub."
+        }
+      ]
+    },
+    {
+      "title": "Indie Games Discord Server!",
+      "link": "https://www.reddit.com/r/indiegames/comments/1yz0esz/indie_games_discord_server/",
+      "source": "Reddit | IndieGames",
+      "time": "2027-01-01T18:00:15",
+      "content": "https://discord.gg/Ufs7DjnwQ2",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        }
+      ]
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "HN | microsoft.github.io",
+      "time": "2027-01-01T17:06:58",
+      "content": "Score: 774 | Comments: 248",
+      "comments": []
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "HN | lesswrong.com",
+      "time": "2027-01-01T16:38:30",
+      "content": "Score: 293 | Comments: 106",
+      "comments": []
+    },
+    {
+      "title": "Plugin for filtering sellers on FAB Marketplace",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1yyxvnj/plugin_for_filtering_sellers_on_fab_marketplace/",
+      "source": "Reddit | unrealengine",
+      "time": "2027-01-01T16:13:27",
+      "content": "For some time now, this seller named IAMPOPO Studio has been flooding FAB with these horrid looking low quality assets. Some free, others with ludicrous prices. I wanted to remind you that there is a browser extension created by u/MarcusBuer hide specific sellers. Links in Marcus's original post:",
+      "comments": [
+        {
+          "author": "Pileisto",
+          "text": "its really sad that Epic does not provide that functionality and left the filtering on Fab on stoneage"
+        },
+        {
+          "author": "mhskull",
+          "text": "thanks !"
+        },
+        {
+          "author": "Dohm-Labs",
+          "text": "The seller filter alone would already help, but honestly the filter I miss most isn't by seller — it's by consistency. As a solo dev I can live with a"
+        }
+      ]
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "HN | codemanship.wordpress.com",
+      "time": "2027-01-01T15:43:02",
+      "content": "Score: 567 | Comments: 498",
+      "comments": []
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "source": "HN | timjansen.id",
+      "time": "2027-01-01T15:42:20",
+      "content": "Score: 357 | Comments: 220",
+      "comments": []
+    },
+    {
+      "title": "Just dropped a modular WWII British bolt-action service rifle on Fab (native UE 5.8, 0 plugins/C++)",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1yywe95/just_dropped_a_modular_wwii_british_boltaction/",
+      "source": "Reddit | unrealengine",
+      "time": "2027-01-01T15:07:11",
+      "content": "https://www.fab.com/listings/6bed0349-f213-437b-befb-6a2522cfc9df",
+      "comments": []
+    },
+    {
+      "title": "Happy New Year - r/gamedev 2026 Releases Megathread",
+      "link": "https://www.reddit.com/r/gamedev/comments/1yyw3jm/happy_new_year_rgamedev_2026_releases_megathread/",
+      "source": "Reddit | gamedev",
+      "time": "2027-01-01T14:53:37",
+      "content": "Hey r/gamedev and Happy New Year! As none of the other mods seem to be doing a new year post... I'll claim the honor. And I thought we should make it a bit of a celebration. There's been a fun bit of up and downs in the community this year, but ultimately we're all here for the same thing. Making",
+      "comments": [
+        {
+          "author": "SkyTech6",
+          "text": "Also, yes I'm shameless. I'm going to highlight my releases as well :D This year I released a card game! Actually was quite excited for it because 1"
+        },
+        {
+          "author": "Nooberling",
+          "text": "I released OneMore! OneMore is a word game about meaning and commonality. In single player, players try to make the most common words in English poss"
+        },
+        {
+          "author": "gari692",
+          "text": "Launched my first solo title this year after 15 years in the industry. It also went better than expected peaking at over 600 concurrent players after"
+        }
+      ]
+    },
+    {
+      "title": "Is it normal to get more wishlists than sales AFTER release?",
+      "link": "https://www.reddit.com/r/gamedev/comments/1yyvy7p/is_it_normal_to_get_more_wishlists_than_sales/",
+      "source": "Reddit | gamedev",
+      "time": "2027-01-01T14:46:31",
+      "content": "hey! i released my game 3 days ago and something kinda surprised me. even with a 25% launch discount ($3.74), i'm getting more new wishlists every day than actual sales lol i thought it would be the other way around after release. how was it for u guys?",
+      "comments": [
+        {
+          "author": "DreamBigGamesReddit",
+          "text": "From my experience, Wishlists after release are a sign of users waiting for sale prices."
+        },
+        {
+          "author": "LutimoDancer3459",
+          "text": "Some people use a wishlist as an \"remember for later\". They already have a big backlog of games. No time to play the next one now. And why buy a game"
+        },
+        {
+          "author": "mattyb_uk",
+          "text": "Yep. Wishlists will keep growing as the game gets shown to price sensitive players who will wait for a specific discount threshold"
+        }
+      ]
+    },
+    {
+      "title": "Another year, another ray marching test",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1yyvxi7/another_year_another_ray_marching_test/",
+      "source": "Reddit | Unity3D",
+      "time": "2027-01-01T14:45:33",
+      "content": "https://v.redd.it/g4bp02pru3bi1",
+      "comments": [
+        {
+          "author": "SuperChick1705",
+          "text": "completely necessary sound btw"
+        },
+        {
+          "author": "Far-Relationship1226",
+          "text": "Happy new year! The little faces on the 27 are so cute, and the blending looks super smooth. How does it run on a normal GPU?"
+        }
+      ]
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "source": "HN | HN",
+      "time": "2027-01-01T14:12:19",
+      "content": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there&#x27;s talk of banning open weight models and then there&#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.With all of that in mind, what tools and models are you using to avoid vendor lock in?",
+      "comments": []
+    },
+    {
+      "title": "Godot is awesome",
+      "link": "https://www.reddit.com/r/godot/comments/1yyv487/godot_is_awesome/",
+      "source": "Reddit | godot",
+      "time": "2027-01-01T14:05:37",
+      "content": "https://v.redd.it/p1v7ftxko3bi1",
+      "comments": [
+        {
+          "author": "FeistyCandy1516",
+          "text": "I don't know why, but I expected a big meteor ripping up the clouds as it crushes down."
+        },
+        {
+          "author": "Stormreachseven",
+          "text": "This looks sick! One small critique is that it does look kind of odd that the clouds all behave as one solid mass, I would expect them to steadily dec"
+        },
+        {
+          "author": "Aethveil_Vaelor",
+          "text": "The clouds look amazing, especially the way the light catches the edges. The lightning is fine for a first try, honestly the clouds carry the whole sh"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/",
+      "source": "HN | ooopsie.dev",
+      "time": "2027-01-01T13:29:19",
+      "content": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...AI Disclaimer: site was written with heavy AI assistance (https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie has more details)",
+      "comments": []
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "source": "HN | HN",
+      "time": "2027-01-01T13:04:49",
+      "content": "Last time I posted this, 11 months ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
+      "comments": []
+    },
+    {
+      "title": "Car exit animation in my psychological horror game - Then vs Now",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1yyri7e/car_exit_animation_in_my_psychological_horror/",
+      "source": "Reddit | Unity3D",
+      "time": "2027-01-01T10:30:35",
+      "content": "https://v.redd.it/a6tp0kz4m2bi1",
+      "comments": [
+        {
+          "author": "FORCOS",
+          "text": "would be pretty creepy if at some point in the game you try to get out and the door just refuses to open for a few seconds"
+        },
+        {
+          "author": "GameWorldShaper",
+          "text": "Honestly great animation, it is rare to see people actually use the Unity tools for this type of thing, not to mention the high quality of the final a"
+        },
+        {
+          "author": "Prateek-GameDesigner",
+          "text": "Nice"
+        }
+      ]
+    },
+    {
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51144935",
+      "source": "HN | HN",
+      "time": "2027-01-01T10:08:26",
+      "content": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.That&#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.So this thread is for people to shout about any lesser-known projects that sunk off &#x2F;newest without troubling the front page. Show me your hidden gems!",
+      "comments": []
+    },
+    {
+      "title": "HNY you filthy animals! Here's a how-to for building Unreal games for a jb PS5",
+      "link": "https://www.reddit.com/r/unrealengine/comments/1yyogff/hny_you_filthy_animals_heres_a_howto_for_building/",
+      "source": "Reddit | unrealengine",
+      "time": "2027-01-01T07:06:19",
+      "content": "https://github.com/pibblesdev/UnrealProspero/blob/ps5-14.23/setup/README.md",
+      "comments": []
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "source": "HN | river.ai",
+      "time": "2026-12-31T18:35:42",
+      "content": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254",
+      "comments": []
+    },
+    {
+      "title": "The Art of Spying",
+      "link": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "source": "HN | engelsbergideas.com",
+      "time": "2026-12-31T10:40:51",
+      "content": "Score: 43 | Comments: 0",
+      "comments": []
+    },
+    {
+      "title": "Turn your Mermaid architecture into claymotion",
+      "link": "https://suvirbhargav.github.io/claymaid/",
+      "source": "HN | suvirbhargav.github.io",
+      "time": "2026-12-31T08:43:21",
+      "content": "Score: 86 | Comments: 9",
+      "comments": []
+    },
+    {
+      "title": "3D printing: How we print our own server parts",
+      "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "source": "HN | hetzner.com",
+      "time": "2026-12-30T18:55:50",
+      "content": "Score: 50 | Comments: 20",
+      "comments": []
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "source": "HN | github.com",
+      "time": "2026-12-28T19:09:21",
+      "content": "https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...",
+      "comments": []
+    },
+    {
+      "title": "Dev snapshot: Godot 4.9 dev 1",
+      "link": "https://www.reddit.com/r/godot/comments/1yry9sz/dev_snapshot_godot_49_dev_1/",
+      "source": "Reddit | godot",
+      "time": "2026-12-23T17:00:16",
+      "content": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+      "comments": [
+        {
+          "author": "SleepyTonia",
+          "text": "I'm so thankful for the AI filter in the asset library. Setting aside my increasing distaste for it, I have absolutely no faith in the average vibe co"
+        },
+        {
+          "author": "blooblahguy",
+          "text": "The quality of life stuff is great, but I really would love you all to take bigger bets on the PRs you let in during early dev builds. Godot is still"
+        },
+        {
+          "author": "abcdefghij0987654",
+          "text": "Wait I don't see the traits"
+        }
+      ]
+    },
+    {
+      "title": "Godot 4.8 – Putting all the pieces together!",
+      "link": "https://www.reddit.com/r/godot/comments/1yhx2n6/godot_48_putting_all_the_pieces_together/",
+      "source": "Reddit | godot",
+      "time": "2026-12-10T23:45:55",
+      "content": "https://godotengine.org/releases/4.8/",
+      "comments": [
+        {
+          "author": "thussy-obliterator",
+          "text": "excellent, waiting for Godot 4.9 begins!"
+        },
+        {
+          "author": "Hanodev_",
+          "text": "YOOOOOO WE FINALLY HAVE IT [https://godotengine.org/storage/releases/4.8/images/drag\\_toggle\\_visibility.webm](https://godotengine.org/storage/releas"
+        },
+        {
+          "author": "Budget-Ad9671",
+          "text": "oh! it seems it can do 3d now! /s"
+        }
+      ]
+    },
+    {
+      "title": "Unity 6.7 is now available",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1ygu9wq/unity_67_is_now_available/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-12-09T16:32:42",
+      "content": "https://v.redd.it/xbchzgwo9k6i1",
+      "comments": [
+        {
+          "author": "PushDeep9980",
+          "text": "Wake me up when 6.9"
+        },
+        {
+          "author": "spaceminer2077",
+          "text": "bro I just spent a bit of time changing all my game objects to entities, now you telling me I did this for nothing? lol GG"
+        },
+        {
+          "author": "srelyt",
+          "text": "Hey Trey! Just wanted to say I like the way you engaged with the community since you arrived, putting transparency first and listening to the communi"
+        }
+      ]
+    },
+    {
+      "title": "Post Mortem: My first Steam release, 10,000 copies sold, and lessons learned in the first two weeks",
+      "link": "https://www.reddit.com/r/gamedev/comments/1y5tpun/post_mortem_my_first_steam_release_10000_copies/",
+      "source": "Reddit | gamedev",
+      "time": "2026-11-26T06:08:56",
+      "content": "I released my first Steam game two weeks ago. I've made a few free browser games over the years, but this was my first attempt at actually selling one. The game is a long-form incremental auto-battler, developed solo and released in Early Access. I went into the release with very little knowledge o",
+      "comments": [
+        {
+          "author": "MrChau1",
+          "text": "Congrats! 62h median playtime must be a great game!"
+        },
+        {
+          "author": "galantrixgames",
+          "text": "Congratulations for the successful launch! What you said here: \"I've seen several variations of this pattern. Players leave negative reviews and then"
+        },
+        {
+          "author": "None",
+          "text": "[deleted]"
+        }
+      ]
+    },
+    {
+      "title": "We're looking for new moderators",
+      "link": "https://www.reddit.com/r/Unity3D/comments/1xzd254/were_looking_for_new_moderators/",
+      "source": "Reddit | Unity3D",
+      "time": "2026-11-18T11:36:38",
+      "content": "Hello everyone! Together, with you guys (thanks to all of your reports) we've tried our best to keep this sub as clean as we can from rule-breaking and toxicity. This past year, together with our updated automated systems we've taken (at the time of writing) over 23,000 moderator actions and sent",
+      "comments": [
+        {
+          "author": "SantaGamer",
+          "text": "I'd be interested. UTC +2"
+        },
+        {
+          "author": "Rabidowski",
+          "text": "How much does it pay?"
+        },
+        {
+          "author": "unitcodes",
+          "text": "GMT +4 \\- not employed by unity \\- account is atleast 3 years old \\- frequent user with 600+ streak and also have helped as a developer before a"
+        }
+      ]
+    },
+    {
+      "title": "Please report all these AI slop posts",
+      "link": "https://www.reddit.com/r/indiegames/comments/1xip8l2/please_report_all_these_ai_slop_posts/",
+      "source": "Reddit | IndieGames",
+      "time": "2026-10-29T16:46:09",
+      "content": "I’m not here to debate the ethics of AI. Games that use Generative ai for artwork, visuals, music, and capsule images are banned on this sub, and have been for quite a while. Every day there are dozens of low effort, AI slop “games” posted and downvoted to hell. Just downvoting does not stop this pr",
+      "comments": [
+        {
+          "author": "AutoModerator",
+          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
+        },
+        {
+          "author": "TheLastCraftsman",
+          "text": "I just browsed through and reported a bunch of them earlier today. Was thinking to myself \"I wonder if I'm bothering the mods too much with all these"
+        },
+        {
+          "author": "Doomgriever",
+          "text": "![gif](giphy|11tRBTlIlmb10k) Me at least 50 times a day in all indie subs 👌 (and thank you for your service!)"
+        }
+      ]
+    },
+    {
+      "title": "- ATTENTION: READ ME - Job Board: Rules & Guidelines",
+      "link": "https://www.reddit.com/r/gameDevJobs/comments/xdpu98/attention_read_me_job_board_rules_guidelines/",
+      "source": "Reddit | gamedevjobs",
+      "time": "2022-09-14T02:22:05",
+      "content": "***Scroll down to see the job board rules under the existing updates*** \\---- **UPDATE 2022-09-13** **ATTENTION ALL ARTISTS AND ASSET SELLERS/GAME PROMOTERS**. This is a job board for those looking for work in the game industry or posting jobs related to the game industry. **THIS IS NOT** [Starvi",
+      "comments": [
+        {
+          "author": "hsandt",
+          "text": "Hey, I'm new here and I noticed in Rule 3. that you mention \"gameDevClassifieds\" but the sentence makes it sound like you mean \"this subreddit\" aka \"g"
+        },
+        {
+          "author": "None",
+          "text": "[removed]"
+        },
+        {
+          "author": "OutrageousLadder7065",
+          "text": "Are indi game developers encouraged not to reach out to these artists? I'm just curious as a indie game developer looking for artists right now in the"
+        }
+      ]
+    },
+    {
+      "title": "今年再也不录酒桌会了，《真是购了》第三期，录音笔VOL.858",
+      "link": "https://www.gcores.com/radios/224198",
+      "source": "Gaming | 机核网",
+      "time": "Wed, 30 Dec 2026 17:00:00 +0800",
+      "content": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+      "comments": []
+    },
+    {
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+      "link": "https://sspai.com/post/121914",
+      "source": "少数派",
+      "time": "Wed, 30 Dec 2026 07:54:14 +0800",
+      "content": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文",
+      "comments": []
+    },
+    {
+      "title": "卡牌店，正在成为菲律宾的“洗钱窝点”",
+      "link": "https://www.yystv.cn/p/14820",
+      "source": "Gaming | 游研社",
+      "time": "Wed, 30 Dec 2026 00:00:00 +0800",
+      "content": "喜欢皮卡丘的，也不一定是好人。随着宝可梦卡牌的收藏市场的逐年升温，水涨船高的除了它的价格，还有它和犯罪新闻的关联度。两周前，菲律宾国家调查局（可以简单理解为菲律宾的FBI）就展开了一场围绕宝可梦卡牌的洗钱调查。据菲律宾《询问者报》报道，菲律宾国家调查局怀疑有多名政治人物靠着和宝可梦卡牌有关的交易藏匿通过腐败活动获得的财富。调查局局长Melvin Matibag接受采访时表示，这些卡牌往往在日本、新加坡和香港等地完成交易，部分卡牌的价格可能高达1700万菲律宾比索，约合178万人民币。但他并没有透露被调查政治人物的姓名，只表示涉及的人不止一位。 Melvin Matibag就在调查开始的一周后，菲律宾司法部于12月11日对15人发布了“移民监控通告令”——其中有不少是当地的卡店经营人员。但司法部尚未披露每个人被列入名单的具体依据。上了这份名单的人，在调查结束前不会受到太多限制，但是一旦有人尝试离开菲律宾，为了防止他们通过离境规避法律惩治，菲律宾移民局会及时通知司法部。 菲律宾马尼拉的一家奢侈品交易店的老板被列入名单自打宝可梦卡牌收藏市场快速扩大，各种皮卡丘也成了盗抢和诈骗的目标。据新加坡警方的数据，仅2026年的上半年，和宝可梦卡牌有关的电商诈骗案就有605起，损失约120万新加坡元（约合618万人民币），而去年同期只有279起。就在两个月前，美国加州的圣安娜市也发生了一起货车失窃案。货车当时停在知名卡牌评级机构PSA附近，车上大批包括宝可梦卡牌在内的收藏卡被盗，警方估计价值约96.3万美元。与此同时，菲律宾也并非第一个调查宝可梦卡牌洗钱问题的国家。今年8月，瑞典警方就公开表示曾在多起刑事案件和边境检查中发现大量卡牌，认为有犯罪团伙正在利用高价宝可梦卡牌洗钱；4月，西班牙媒体报道称，当地警方在一次行动中发现一个贩毒团伙涉嫌利用宝可梦卡牌交易洗白他们的贩毒所得；再往前追溯到2024年，日媒也曾报道有当地黑帮利用宝可梦卡牌进行洗钱活动。 这些案例中的监管部门都提到，宝可梦卡牌之所以会被盯上，是因为高价卡牌体积小、易携带，但在安保和交易规范等方面却依然落后。虽然卡牌的单价上去了，但是私人的卡牌交易仍缺乏统一监管，一些交易甚至连可靠的收款凭据都没有。特别是抽卡结果的随机性，给了犯罪分子可趁之机。他们花费黑钱买到卡牌后，只要宣称是自己“运气好”抽到了高价卡牌，之后再把卡牌卖出就能将这笔钱的来历洗白。不过就在几天前，菲律宾国家调查局又向司法部提出了暂时撤回通告令的请求。调查局局长解释称，他们发现名单中的部分人士确实是在正常经营宝可梦卡牌生意，还需要进一步核实他们与相关交易的关系，而针对政治人物的调查仍在继续。这个调查局“紧急撤回”，其实也反映出了宝可梦卡牌洗钱案在调查上的难处：对于一张动辄价值几十上百万元的卡牌，正常的收藏交易和涉嫌洗钱的交易，在表面上可能并没有多大的区别。过去几年里，宝可梦卡牌市场一直在刷新人们对一张小卡片究竟值多少钱的认知。只不过谁也没想到，随着宝可梦卡牌收藏市场的日益壮大，如今需要研究卡牌稀有度和市场行情的，除了玩家、收藏家和卡牌商，还有各国的反洗钱部门。",
+      "comments": []
+    },
+    {
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "link": "https://sspai.com/post/121846",
+      "source": "少数派",
+      "time": "Tue, 29 Dec 2026 17:03:00 +0800",
+      "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+      "comments": []
+    },
+    {
+      "title": "机核主播“关系网”",
+      "link": "https://www.gcores.com/articles/224284",
+      "source": "Gaming | 机核网",
+      "time": "Fri, 01 Jan 2027 10:09:48 +0800",
+      "content": "先叠个甲：本文纯属娱乐向数据统计。播客的主持关系，只反映栏目排班、分工和凑局，完全不代表线下真实关系。图一乐，切勿过度解读！平时听机核电台到一定数量，多少有一些朦胧的体感，比如感觉四十二哪儿都能聊，某些主播似乎从来没有一起录过节目，或者有哪位录的越来越少了（并没有特指希易欧）。这两天用机核公开的API接口，把从 2010 年 5 月第一期 GADIO 到 2026 年底的所有官方播客元数据拉了下来，用Antigravity搓了个项目，把播客主播的共同出场数据可视化成了（伪）主播关系网，不少是一致结论（错觉）的可视化，也可能有一些有趣发现。网址在这里，欢迎大家随意玩耍。 一、统计范围 只算机核自己的播客：站内的“入驻播客”全排除了。像重轻老师虽然不是机核内部编辑，但他在机核自己节目里录的 133 期都在统计里。 把《录音笔》和会员节目算进去了：这几年大量日常闲聊都在《录音笔》（共 1,402 期付费/会员限定节目）。 排除了有声书和机构子账号：单人朗读的有声书（1,966 期）不算；像 暴造喵、吉考斯工业、玩的核WonderCores 这种栏目/品牌子账号也摘出去了。 最后一共留下 4,620 期有效官方播客（占全部非有声书节目的 97.5%；截止2026.12.31），涉及 621 位主播和嘉宾。 二、诸侯割据让社区发现算法（Louvain）根据“谁平时最常跟谁一块录节目”自己聚堆，聚出了几个和日常认知差不多的圈子。 (割据) (图例) 主站铁三角 &amp; 知识线（蓝圈，34 人）：核电波加西总布带队，外加麦教授、重轻、朱博士这批老核与知识向嘉宾。 核市奇谭 &amp; 新生代（橙圈，26 人）：以《核市奇谭》班底安老师、鼠鼠、搞搞、Jerry为中心，连着柏亚舟、蛙子、8号等这几年高频出镜的新核。 老登整活 &amp; 专题线（紫圈，23 人）：四十二（1,597 期，全站第一劳模）和 白广大（1,053 期）这一条线，加上萝卜（这组油吗？）、引擎以及各种历史/奇幻/冷知识专题嘉宾。 天天ACG &amp; 二次元线（绿圈，10 人）：雪豆、大巴车司机、日天嗷、猫牧师、雨川翼、小五_Klaus……（男默女泪） 三、一些insights 1. 2026 年存在感飙升的组合：安老师 × 鼠鼠从《女子酒桌会》入的坑买的pass，今年安鼠陶组合听爽了： 2024 年：鼠刚上来录（7 期），两人 0 次同框； 2025 年：两人合体录了 27 期； 2026 年直接翻倍冲到 64 期，排进了 2026 全年合作榜第 4 名（仅次于龙马× Nadya 的 99 期、四十二 × Jerry 的 72 期、四十二 × 萝卜的 65 期）。 2. 全站第一“串场王”：四十二不管怎么算，四十二都是整个网络里核心的黏合剂。他和登圈白老师一起录了 417 期，同时又跟龙马（440 期）、Nadya（300 期）、西蒙（270 期），以及另一圈的萝卜（314 期）、Jerry（278 期）全保持着超高合作量。从热力图上能直观感受到42海豹那一行的耀眼高亮： (Top 24 主播邻接矩阵热力图)这家没了你要散（bushi）！ 3. “我和重轻关系很好”重轻老师在机核官方录了 133 期节目，其中 98 期（73.7%） 都有龙马，其次是西蒙（69 期）。 (咱俩谁跟谁) 4. 几个图表 (GillBoard) (师傅领进门) (最熟悉的陌生人) (死去的什么东西在攻击我) 四、工具开源，感兴趣可以自己去搜着玩整个项目做成了一个纯静态网页（每周自动从机核公开接口同步一次新节目），支持各种节目筛选、主播中心查询或其他探索。 网页 GitHub 仓库 欢迎大家上去看看感兴趣的网络圈子，切换数据范围看看历年变化，等等。",
+      "comments": []
+    },
+    {
       "title": "I spent the holidays getting Unreal Engine 5.8 to build games for a jb PS5. Here's a guide.",
       "link": "https://www.reddit.com/r/gamedev/comments/1yyoojc/i_spent_the_holidays_getting_unreal_engine_58_to/",
       "source": "Reddit | gamedev",
@@ -403,14 +1368,6 @@
       "source": "Reddit | gamedevjobs",
       "time": "2027-01-01T07:07:17",
       "content": "https://www.reddit.com/gallery/1yyogz8",
-      "comments": []
-    },
-    {
-      "title": "HNY you filthy animals! Here's a how-to for building Unreal games for a jb PS5",
-      "link": "https://www.reddit.com/r/unrealengine/comments/1yyogff/hny_you_filthy_animals_heres_a_howto_for_building/",
-      "source": "Reddit | unrealengine",
-      "time": "2027-01-01T07:06:19",
-      "content": "https://github.com/pibblesdev/UnrealProspero/blob/ps5-14.23/setup/README.md",
       "comments": []
     },
     {
@@ -874,14 +1831,6 @@
       "comments": []
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base",
-      "source": "HN | river.ai",
-      "time": "2026-12-31T18:35:42",
-      "content": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254",
-      "comments": []
-    },
-    {
       "title": "3D Movement Platformer With an Entirely Dynamically Generated Soundtrack",
       "link": "https://www.reddit.com/r/unrealengine/comments/1yy9mfc/3d_movement_platformer_with_an_entirely/",
       "source": "Reddit | unrealengine",
@@ -993,14 +1942,6 @@
       "comments": []
     },
     {
-      "title": "The Art of Spying",
-      "link": "https://engelsbergideas.com/essays/the-art-of-spying/",
-      "source": "HN | engelsbergideas.com",
-      "time": "2026-12-31T10:40:51",
-      "content": "Score: 25 | Comments: 0",
-      "comments": []
-    },
-    {
       "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
       "link": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
       "source": "HN | faroutmagazine.co.uk",
@@ -1091,27 +2032,6 @@
       "comments": []
     },
     {
-      "title": "Dev snapshot: Godot 4.9 dev 1",
-      "link": "https://www.reddit.com/r/godot/comments/1yry9sz/dev_snapshot_godot_49_dev_1/",
-      "source": "Reddit | godot",
-      "time": "2026-12-23T17:00:16",
-      "content": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
-      "comments": [
-        {
-          "author": "SleepyTonia",
-          "text": "I'm so thankful for the AI filter in the asset library. Setting aside my increasing distaste for it, I have absolutely no faith in the average vibe co"
-        },
-        {
-          "author": "blooblahguy",
-          "text": "The quality of life stuff is great, but I really would love you all to take bigger bets on the PRs you let in during early dev builds. Godot is still"
-        },
-        {
-          "author": "abcdefghij0987654",
-          "text": "Wait I don't see the traits"
-        }
-      ]
-    },
-    {
       "title": "Indie Games Discord Server!",
       "link": "https://www.reddit.com/r/indiegames/comments/1yj9pkq/indie_games_discord_server/",
       "source": "Reddit | IndieGames",
@@ -1121,90 +2041,6 @@
         {
           "author": "AutoModerator",
           "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
-        }
-      ]
-    },
-    {
-      "title": "Godot 4.8 – Putting all the pieces together!",
-      "link": "https://www.reddit.com/r/godot/comments/1yhx2n6/godot_48_putting_all_the_pieces_together/",
-      "source": "Reddit | godot",
-      "time": "2026-12-10T23:45:55",
-      "content": "https://godotengine.org/releases/4.8/",
-      "comments": [
-        {
-          "author": "thussy-obliterator",
-          "text": "excellent, waiting for Godot 4.9 begins!"
-        },
-        {
-          "author": "Hanodev_",
-          "text": "YOOOOOO WE FINALLY HAVE IT [https://godotengine.org/storage/releases/4.8/images/drag\\_toggle\\_visibility.webm](https://godotengine.org/storage/releas"
-        },
-        {
-          "author": "Budget-Ad9671",
-          "text": "oh! it seems it can do 3d now! /s"
-        }
-      ]
-    },
-    {
-      "title": "Unity 6.7 is now available",
-      "link": "https://www.reddit.com/r/Unity3D/comments/1ygu9wq/unity_67_is_now_available/",
-      "source": "Reddit | Unity3D",
-      "time": "2026-12-09T16:32:42",
-      "content": "https://v.redd.it/xbchzgwo9k6i1",
-      "comments": [
-        {
-          "author": "PushDeep9980",
-          "text": "Wake me up when 6.9"
-        },
-        {
-          "author": "spaceminer2077",
-          "text": "bro I just spent a bit of time changing all my game objects to entities, now you telling me I did this for nothing? lol GG"
-        },
-        {
-          "author": "srelyt",
-          "text": "Hey Trey! Just wanted to say I like the way you engaged with the community since you arrived, putting transparency first and listening to the communi"
-        }
-      ]
-    },
-    {
-      "title": "Post Mortem: My first Steam release, 10,000 copies sold, and lessons learned in the first two weeks",
-      "link": "https://www.reddit.com/r/gamedev/comments/1y5tpun/post_mortem_my_first_steam_release_10000_copies/",
-      "source": "Reddit | gamedev",
-      "time": "2026-11-26T06:08:56",
-      "content": "I released my first Steam game two weeks ago. I've made a few free browser games over the years, but this was my first attempt at actually selling one. The game is a long-form incremental auto-battler, developed solo and released in Early Access. I went into the release with very little knowledge o",
-      "comments": [
-        {
-          "author": "MrChau1",
-          "text": "Congrats! 62h median playtime must be a great game!"
-        },
-        {
-          "author": "galantrixgames",
-          "text": "Congratulations for the successful launch! What you said here: \"I've seen several variations of this pattern. Players leave negative reviews and then"
-        },
-        {
-          "author": "None",
-          "text": "[deleted]"
-        }
-      ]
-    },
-    {
-      "title": "We're looking for new moderators",
-      "link": "https://www.reddit.com/r/Unity3D/comments/1xzd254/were_looking_for_new_moderators/",
-      "source": "Reddit | Unity3D",
-      "time": "2026-11-18T11:36:38",
-      "content": "Hello everyone! Together, with you guys (thanks to all of your reports) we've tried our best to keep this sub as clean as we can from rule-breaking and toxicity. This past year, together with our updated automated systems we've taken (at the time of writing) over 23,000 moderator actions and sent",
-      "comments": [
-        {
-          "author": "SantaGamer",
-          "text": "I'd be interested. UTC +2"
-        },
-        {
-          "author": "Rabidowski",
-          "text": "How much does it pay?"
-        },
-        {
-          "author": "unitcodes",
-          "text": "GMT +4 \\- not employed by unity \\- account is atleast 3 years old \\- frequent user with 600+ streak and also have helped as a developer before a"
         }
       ]
     },
@@ -1226,48 +2062,6 @@
         {
           "author": "Somepotato",
           "text": "For an interview with a technical director on gamedev, very few of these questions actually talk about the technical aspects of the games."
-        }
-      ]
-    },
-    {
-      "title": "Please report all these AI slop posts",
-      "link": "https://www.reddit.com/r/indiegames/comments/1xip8l2/please_report_all_these_ai_slop_posts/",
-      "source": "Reddit | IndieGames",
-      "time": "2026-10-29T16:46:09",
-      "content": "I’m not here to debate the ethics of AI. Games that use Generative ai for artwork, visuals, music, and capsule images are banned on this sub, and have been for quite a while. Every day there are dozens of low effort, AI slop “games” posted and downvoted to hell. Just downvoting does not stop this pr",
-      "comments": [
-        {
-          "author": "AutoModerator",
-          "text": "Thanks for posting to r/IndieGames! Please take a look at the rules in our sidebar to ensure that your post abides by them! If you need any assistance"
-        },
-        {
-          "author": "TheLastCraftsman",
-          "text": "I just browsed through and reported a bunch of them earlier today. Was thinking to myself \"I wonder if I'm bothering the mods too much with all these"
-        },
-        {
-          "author": "Doomgriever",
-          "text": "![gif](giphy|11tRBTlIlmb10k) Me at least 50 times a day in all indie subs 👌 (and thank you for your service!)"
-        }
-      ]
-    },
-    {
-      "title": "- ATTENTION: READ ME - Job Board: Rules & Guidelines",
-      "link": "https://www.reddit.com/r/gameDevJobs/comments/xdpu98/attention_read_me_job_board_rules_guidelines/",
-      "source": "Reddit | gamedevjobs",
-      "time": "2022-09-14T02:22:05",
-      "content": "***Scroll down to see the job board rules under the existing updates*** \\---- **UPDATE 2022-09-13** **ATTENTION ALL ARTISTS AND ASSET SELLERS/GAME PROMOTERS**. This is a job board for those looking for work in the game industry or posting jobs related to the game industry. **THIS IS NOT** [Starvi",
-      "comments": [
-        {
-          "author": "hsandt",
-          "text": "Hey, I'm new here and I noticed in Rule 3. that you mention \"gameDevClassifieds\" but the sentence makes it sound like you mean \"this subreddit\" aka \"g"
-        },
-        {
-          "author": "None",
-          "text": "[removed]"
-        },
-        {
-          "author": "OutrageousLadder7065",
-          "text": "Are indi game developers encouraged not to reach out to these artists? I'm just curious as a indie game developer looking for artists right now in the"
         }
       ]
     },
